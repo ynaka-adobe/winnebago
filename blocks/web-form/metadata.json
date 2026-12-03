@@ -1,0 +1,64 @@
+{
+  "variantName": "web-form",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:48:09.953Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "field"
+  },
+  "contentPattern": {
+    "structure": "field rows (Label* | type [half] | options), single-cell rich text rows (disclaimer, consent), config rows Action, Submit, Success, Error",
+    "fieldCount": 3,
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_6654e7cf5c9e"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/about-us/copy-of-factory-tours",
+      "/about-us/form-test-factory-tours",
+      "/brochure",
+      "/contact-us",
+      "/lifestyle/winnebagolife/community/are-you-a-winnebago-towable-owner-check-out-the-annual-wintows-rally",
+      "/lifestyle/winnebagolife/community/benefits-of-being-part-of-a-model-specific-winnebago-owner-group",
+      "/lifestyle/winnebagolife/community/camp-ekko-is-back-this-summer-see-what-fun-is-in-store-for-attendees",
+      "/lifestyle/winnebagolife/community/celebrate-your-love-for-the-open-road-at-an-exciting-new-rver-rally-this-november",
+      "/lifestyle/winnebagolife/community/explore-connect-celebrate-diving-into-the-fun-at-camp-winnebago",
+      "/lifestyle/winnebagolife/community/get-to-know-winnebago-president-chris-west-on-a-bike-ride-through-iowa",
+      "/lifestyle/winnebagolife/community/great-ideas-for-winnebago-owner-events-from-the-mods-maintenance-and-merriment-meetup",
+      "/lifestyle/winnebagolife/community/highlights-from-camp-ekko-2026",
+      "/lifestyle/winnebagolife/community/how-the-winnebago-ekko-community-helped-one-couple-choose-their-next-rv",
+      "/lifestyle/winnebagolife/community/how-to-level-up-your-involvement-in-the-winnebago-owner-community",
+      "/lifestyle/winnebagolife/community/join-habitat-for-humanitys-rv-care-a-vanner-program-to-make-a-difference-while-traveling",
+      "/lifestyle/winnebagolife/community/join-winnebago-at-the-overland-expos-other-rver-events-in-2025",
+      "/lifestyle/winnebagolife/community/join-winnebago-at-these-2024-rv-shows-events",
+      "/lifestyle/winnebagolife/community/join-winnebago-at-these-rver-events-in-2026",
+      "/lifestyle/winnebagolife/community/map-out-your-owner-meetups-with-this-new-interactive-resource",
+      "/lifestyle/winnebagolife/community/newbies-no-more-insights-from-first-time-ekko-rally-attendees"
+    ],
+    "reuseCount": 1668,
+    "lastUsed": "2026-12-03T02:48:09.953Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "generic lead / signup field forms",
+      "forms with inline disclaimer and consent copy"
+    ],
+    "notSuitableFor": [
+      "dealer lookup (use dealer-search)",
+      "location search (use location-search)"
+    ]
+  }
+}

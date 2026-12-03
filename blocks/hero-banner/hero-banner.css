@@ -77,3 +77,466 @@
     padding: 64px 32px;
   }
 }
+
+/* ---- background video (additive; used by dark-grey-2) ---- */
+.hero-banner .hero-banner-video {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.hero-banner .hero-banner-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-banner .hero-banner-video iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, 177.78vh);
+  height: max(100%, 56.25vw);
+  border: 0;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/* own stacking context so negative z-index media paints above the section/page background */
+.hero-banner.hero-banner-has-video,
+.hero-banner.dark,
+.hero-banner.dark-2,
+.hero-banner.dark-grey-2 {
+  isolation: isolate;
+}
+
+/* the poster picture stays underneath the video as a fallback */
+.hero-banner.hero-banner-has-video picture {
+  z-index: -3;
+}
+
+.hero-banner .hero-banner-video-toggle {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.hero-banner .hero-banner-video-toggle::before,
+.hero-banner .hero-banner-video-toggle::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  width: 8px;
+  height: 24px;
+  background-color: currentcolor;
+}
+
+.hero-banner .hero-banner-video-toggle::before {
+  left: 10px;
+}
+
+.hero-banner .hero-banner-video-toggle::after {
+  right: 10px;
+}
+
+.hero-banner .hero-banner-video-toggle.is-paused::before {
+  left: 12px;
+  width: 0;
+  height: 0;
+  background: none;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 20px solid currentcolor;
+}
+
+.hero-banner .hero-banner-video-toggle.is-paused::after {
+  display: none;
+}
+
+/* ---- option: dark — darkened photo, centered logo/knockout text (source: image-filter--darken) ---- */
+.hero-banner.dark {
+  align-items: center;
+  height: 800px;
+  padding: 0;
+  color: var(--text-color);
+  text-align: start;
+}
+
+.hero-banner.dark::after {
+  background: rgb(0 0 0 / 55%);
+}
+
+.hero-banner.dark > div {
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.hero-banner.dark h1,
+.hero-banner.dark h2,
+.hero-banner.dark p {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.hero-banner.dark p {
+  max-width: none;
+  margin: 0 0 4.5px;
+  color: var(--background-color);
+  font-family: var(--heading-font-family);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+/* an inline logo/artwork image in the text row stays in flow (only row 1 is the background) */
+.hero-banner.dark > div + div picture {
+  position: static;
+  z-index: auto;
+}
+
+.hero-banner.dark > div + div img {
+  display: table;
+  width: 700px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+@media (width >= 900px) {
+  .hero-banner.dark {
+    height: 540px;
+    padding: 0;
+  }
+}
+
+/* ---- option: dark-2 — image-led, viewport-tall photo hero; the headline is part of the
+   artwork, so the authored heading stays for SEO/a11y but is visually hidden (as on source) ---- */
+.hero-banner.dark-2 {
+  height: 100vh;
+  padding: 0;
+  color: var(--text-color);
+}
+
+.hero-banner.dark-2::after {
+  content: none;
+}
+
+.hero-banner.dark-2 h1,
+.hero-banner.dark-2 h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0 0 20px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  color: var(--background-color);
+  font-size: 50px;
+  font-weight: 300;
+  line-height: 50px;
+}
+
+/* ---- option: dark-grey-2 — background video over a grey backdrop, left-aligned text
+   (source: image-filter--none, section background #7E7E7E behind the video) ---- */
+.hero-banner.dark-grey-2 {
+  height: 550px;
+  padding: 0;
+  color: var(--text-color);
+}
+
+.hero-banner.dark-grey-2::after {
+  content: none;
+}
+
+.hero-banner.dark-grey-2 .hero-banner-video {
+  max-width: none;
+  background-color: #7e7e7e;
+  container-type: size;
+}
+
+.hero-banner.dark-grey-2 .hero-banner-video iframe {
+  width: max(100%, 177.78cqh);
+  height: max(100%, 56.25cqw);
+}
+
+.hero-banner.dark-grey-2 > div:not(.hero-banner-video) {
+  max-width: none;
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+.hero-banner.dark-grey-2 > div:not(.hero-banner-video):has(h1, h2, p) {
+  padding-bottom: 10px;
+}
+
+.hero-banner.dark-grey-2 h1,
+.hero-banner.dark-grey-2 h2 {
+  max-width: 610px;
+  margin: 0;
+  color: var(--heading-color);
+  font-family: var(--heading-font-family);
+  font-size: 48px;
+  font-weight: 300;
+  line-height: 1.15;
+}
+
+.hero-banner.dark-grey-2 p {
+  max-width: 550px;
+  margin: 0;
+  padding: 24px 0;
+  color: var(--background-color);
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.hero-banner.dark-grey-2 .hero-banner-video-toggle {
+  left: 26px;
+  bottom: 14px;
+  height: 50px;
+  color: var(--background-color);
+}
+
+.hero-banner.dark-grey-2 .hero-banner-video-toggle::before,
+.hero-banner.dark-grey-2 .hero-banner-video-toggle::after {
+  top: 10px;
+  width: 12px;
+  height: 28px;
+}
+
+.hero-banner.dark-grey-2 .hero-banner-video-toggle::before {
+  left: 6px;
+}
+
+.hero-banner.dark-grey-2 .hero-banner-video-toggle::after {
+  right: 6px;
+}
+
+.hero-banner.dark-grey-2 .hero-banner-video-toggle.is-paused::before {
+  top: 10px;
+  left: 8px;
+  border-top-width: 14px;
+  border-bottom-width: 14px;
+  border-left-width: 24px;
+}
+
+@media (width >= 900px) {
+  .hero-banner .hero-banner-video-toggle {
+    left: 32px;
+    bottom: 40px;
+  }
+
+  .hero-banner.dark-grey-2 {
+    height: 550px;
+    padding: 0;
+  }
+
+  .hero-banner.dark-grey-2 > div:not(.hero-banner-video) {
+    padding: 0 40px;
+  }
+
+  .hero-banner.dark-grey-2 > div:not(.hero-banner-video):has(h1, h2, p) {
+    padding-top: 10px;
+    padding-bottom: 0;
+  }
+
+  .hero-banner.dark-grey-2 h1,
+  .hero-banner.dark-grey-2 h2 {
+    font-size: 56px;
+  }
+
+  .hero-banner.dark-grey-2 .hero-banner-video-toggle {
+    left: 35px;
+    bottom: 30px;
+  }
+}
+
+/* the option sections below target mutually exclusive block classes, so their
+   specificity order against earlier option rules never conflicts */
+/* stylelint-disable no-descending-specificity */
+
+/* ---- option: dark, headline layout (homepage) — left-aligned title, subtitle and
+   white pill CTA over the photo; set by JS as .hero-banner-headline. The text stack
+   ends at the vertical middle of the 550px banner (source: paragraphContainerDesignLayout1) ---- */
+.hero-banner.dark.hero-banner-headline {
+  box-sizing: border-box;
+  align-items: stretch;
+  justify-content: flex-end;
+  height: 550px;
+  padding: 0;
+  text-align: start;
+}
+
+.hero-banner.dark.hero-banner-headline::after {
+  content: none;
+}
+
+.hero-banner.dark.hero-banner-headline > div {
+  max-width: 1260px;
+  padding: 0 30px;
+}
+
+.hero-banner.dark.hero-banner-headline > div:has(h1, h2, h3, p) {
+  padding-bottom: 275px;
+}
+
+.hero-banner.dark.hero-banner-headline h1,
+.hero-banner.dark.hero-banner-headline h2 {
+  max-width: none;
+  margin: 0;
+  color: var(--background-color);
+  font-family: var(--heading-font-family);
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 1.15;
+  text-align: start;
+}
+
+.hero-banner.dark.hero-banner-headline p {
+  max-width: 550px;
+  margin: 0;
+  color: var(--background-color);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1.15px;
+  line-height: 28px;
+  text-align: start;
+}
+
+.hero-banner.dark.hero-banner-headline p.button-container {
+  display: block;
+  max-width: none;
+  margin: 20px 0 0;
+}
+
+main .hero-banner.dark.hero-banner-headline a.button:any-link {
+  box-sizing: border-box;
+  display: inline-block;
+  width: 100%;
+  border: 3px solid var(--background-color);
+  border-radius: 42px;
+  padding: 14px 23.8px;
+  background-color: var(--background-color);
+  color: #000;
+  font-family: var(--display-font-family);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1.4px;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+main .hero-banner.dark.hero-banner-headline a.button:hover,
+main .hero-banner.dark.hero-banner-headline a.button:focus {
+  border-color: var(--background-color);
+  background-color: transparent;
+  color: var(--background-color);
+}
+
+@media (width >= 900px) {
+  .hero-banner.dark.hero-banner-headline {
+    height: 550px;
+    padding: 0;
+  }
+
+  .hero-banner.dark.hero-banner-headline h1,
+  .hero-banner.dark.hero-banner-headline h2 {
+    font-size: 56px;
+  }
+
+  main .hero-banner.dark.hero-banner-headline a.button:any-link {
+    width: auto;
+  }
+}
+
+/* ---- plain (no option): logo + navy statement centred over a light line-pattern
+   artwork inset 10px top and bottom (source: image-filter--none, u-padding-top/bottom-80) ---- */
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) {
+  isolation: isolate;
+  height: auto;
+  padding: 0;
+  color: var(--text-color);
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2)::after {
+  content: none;
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) picture {
+  inset: 10px 0;
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) > div {
+  max-width: none;
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) > div:has(h1, h2, h3, h4, h5, h6, p) {
+  box-sizing: border-box;
+  padding: 90px 10px;
+  text-align: center;
+}
+
+/* the logo in the text row stays in flow (only row 1 is the background) */
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) > div + div picture {
+  position: static;
+  z-index: auto;
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) > div + div img {
+  display: table;
+  width: 277px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: fill;
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) p {
+  max-width: none;
+  margin: 0 0 5px;
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 30px;
+  text-align: center;
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) p:has(picture) {
+  padding-bottom: 2em;
+}
+
+.hero-banner:not(.dark, .dark-2, .dark-grey-2) :is(h1, h2, h3, h4, h5, h6) {
+  max-width: none;
+  margin: 0 0 20px;
+  color: var(--brand-navy);
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-m);
+  font-weight: 300;
+  line-height: 1.35;
+  text-align: center;
+}
+
+@media (width >= 900px) {
+  .hero-banner:not(.dark, .dark-2, .dark-grey-2) {
+    height: auto;
+    padding: 0;
+  }
+
+  .hero-banner:not(.dark, .dark-2, .dark-grey-2) > div:has(h1, h2, h3, h4, h5, h6, p) {
+    padding: 90px 20px;
+  }
+}

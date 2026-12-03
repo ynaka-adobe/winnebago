@@ -1,0 +1,44 @@
+.media-tabs .media-tabs-list {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+}
+
+.media-tabs .media-tabs-tab {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-transform: uppercase;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.media-tabs .media-tabs-tab[aria-selected="true"] {
+  border-bottom-color: currentcolor;
+  opacity: 1;
+}
+
+.media-tabs .media-tabs-panel[aria-hidden="true"] {
+  display: none;
+}
+
+.media-tabs .media-tabs-panel img,
+.media-tabs .media-tabs-panel iframe,
+.media-tabs .media-tabs-panel video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.media-tabs .media-tabs-panel iframe {
+  aspect-ratio: 16 / 9;
+  border: 0;
+}

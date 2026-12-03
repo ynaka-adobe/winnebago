@@ -15,7 +15,7 @@
     "imagePattern": "large"
   },
   "contentPattern": {
-    "structure": "background image + title + subheading + CTA",
+    "structure": "background image (or a video link for a background video) + title + subheading + CTA",
     "buttonCount": 1,
     "imageCount": 1
   },
@@ -23,7 +23,8 @@
     "suitableFor": [
       "homepage top banners",
       "landing pages with a full-bleed background photo",
-      "pages needing knockout heading + subheading + single CTA over an image"
+      "pages needing knockout heading + subheading + single CTA over an image",
+      "homepage photo hero with left-aligned title, subtitle and CTA (dark option, headline layout)"
     ],
     "notSuitableFor": [
       "text-only intros without a background image",
@@ -31,8 +32,38 @@
     ]
   },
   "usage": {
-    "pagesUsing": ["/en/catcorp"],
-    "reuseCount": 1,
-    "lastUsed": "2026-06-23T00:00:00.000Z"
+    "pagesUsing": [
+      "/en/catcorp",
+      "/index"
+    ],
+    "reuseCount": 2,
+    "lastUsed": "2026-12-03T17:09:09.000Z"
+  },
+  "options": [
+    {
+      "class": "dark",
+      "label": "Dark"
+    },
+    {
+      "class": "dark-2",
+      "label": "Dark 2"
+    },
+    {
+      "class": "dark-grey-2",
+      "label": "Dark Grey 2"
+    }
+  ],
+  "canonicalModel": "standalone",
+  "memberVariantIds": [
+    "v_ad329d5679f1",
+    "v_aae3a61e188f-1",
+    "v_fea53edf87ff-7",
+    "v_fea53edf87ff-8",
+    "v_fea53edf87ff-4"
+  ],
+  "variants": {
+    "dark": "uniform dark overlay with centered knockout heading/text (e.g. \"Visit Winnebago\")",
+    "dark-2": "tall image-led banner with a large left-aligned heading over the photo",
+    "dark-grey-2": "dark backdrop with a muted, looping background video (mp4/YouTube/Vimeo link in the content), heading, text and CTA, plus pause toggle"
   }
 }

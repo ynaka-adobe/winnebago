@@ -1,0 +1,50 @@
+{
+  "variantName": "model-filters",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:48:09.953Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text + link + image + button"
+  },
+  "contentPattern": {
+    "structure": "one row per chip: optional icon | label (link = plain link chip) | optional filter value",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_995bcf1bbc7a"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/gowhereyoufeel",
+      "/models",
+      "/models/motorhomes",
+      "/models/towables",
+      "/shopping-tools/compare-floorplans",
+      "/shopping-tools/find-my-rv",
+      "/theroadahead"
+    ],
+    "reuseCount": 7,
+    "lastUsed": "2026-12-03T02:48:09.953Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "RV finder filter chips",
+      "icon + label shortcut tiles (Compare Models, Locate a Dealer)"
+    ],
+    "notSuitableFor": [
+      "dropdown article filtering (use article-filter)",
+      "content cards with descriptions"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+/*
+ * Winnebago brand tokens
+ * Source: https://www.winnebago.com/models/product/motorhomes/class-a/forza
+ * Raw extraction: migration-work/brand.json
+ */
+
+:root {
+  /* brand colors */
+  --brand-red: #ce0e2d;
+  --brand-red-hover: #af112b;
+  --brand-navy: #07263f;
+  --brand-charcoal: #2a2a2a;
+
+  /* colors */
+  --background-color: #fff;
+  --light-color: #f6f6f6;
+  --dark-color: var(--brand-navy);
+  --text-color: #34393e;
+  --heading-color: #34393e;
+  --list-item-color: #545454;
+  --link-color: var(--brand-navy);
+  --link-hover-color: var(--brand-red);
+
+  /* fonts (self-hosted, see styles/fonts.css) */
+  --body-font-family: 'BertholdGrotesk-Regular', berthold-fallback, arial, helvetica, sans-serif;
+  --heading-font-family: 'UnitedSans-Heavy', united-sans-heavy-fallback, arial, helvetica, sans-serif;
+  --display-font-family: 'UnitedSans-Black', united-sans-black-fallback, arial, helvetica, sans-serif;
+
+  /* body sizes (mobile) */
+  --body-font-size-m: 16px;
+  --body-font-size-s: 14px;
+  --body-font-size-xs: 12px;
+  --body-line-height: 1.5;
+
+  /* heading sizes (mobile, source < 768px) */
+  --heading-font-size-xxl: 40px;
+  --heading-font-size-xl: 36px;
+  --heading-font-size-l: 32px;
+  --heading-font-size-m: 28px;
+  --heading-font-size-s: 26px;
+  --heading-font-size-xs: 24px;
+
+  /* display title (product-detail h1: giant, letter-spaced) */
+  --display-font-size: 50px;
+  --display-letter-spacing: 0.2em;
+
+  /* buttons */
+  --button-font-family: var(--display-font-family);
+  --button-font-size: 16px;
+  --button-radius: 48px;
+  --button-transition: all 0.2s ease;
+
+  /* spacing */
+  --section-spacing: 40px;
+  --content-max-width: 1200px;
+
+  /* nav */
+  --nav-height: 71px;
+}
+
+@media (width >= 768px) {
+  :root {
+    /* body sizes (desktop) */
+    --body-font-size-m: 20px;
+    --body-font-size-s: 16px;
+    --body-font-size-xs: 14px;
+
+    /* heading sizes (desktop) */
+    --heading-font-size-xxl: 50px;
+    --heading-font-size-xl: 44px;
+    --heading-font-size-l: 40px;
+    --heading-font-size-m: 36px;
+    --heading-font-size-s: 32px;
+    --heading-font-size-xs: 28px;
+
+    /* display title */
+    --display-font-size: 100px;
+    --display-letter-spacing: 0.3em;
+  }
+}

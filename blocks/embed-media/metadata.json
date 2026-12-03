@@ -1,0 +1,46 @@
+{
+  "variantName": "embed-media",
+  "baseBlock": "embed",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "large",
+    "structure": "image + link + text",
+    "purpose": "video embed: poster image with play button and duration, or an inline YouTube/Vimeo/mp4 player"
+  },
+  "contentPattern": {
+    "structure": "one cell: optional poster image, video link (YouTube, Vimeo or .mp4), optional caption text such as a duration",
+    "buttonCount": 0,
+    "imageCount": 1,
+    "hasDescription": false
+  },
+  "options": [
+    { "class": "player", "label": "Player" }
+  ],
+  "variants": {
+    "player": "loads the video player directly when scrolled into view, ignoring any poster image"
+  },
+  "memberVariantIds": ["v_45c6ca87aaa5", "v_ded3c00fb5ff"],
+  "usage": {
+    "templates": ["product-detail", "article-listing"],
+    "pagesUsing": []
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product or article videos with a custom poster frame",
+      "inline YouTube players in article bodies"
+    ],
+    "notSuitableFor": [
+      "autoplaying background videos behind text (use hero-banner dark-grey-2)",
+      "social posts or non-video embeds"
+    ]
+  }
+}

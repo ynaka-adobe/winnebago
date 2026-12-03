@@ -25,7 +25,8 @@
     "suitableFor": [
       "promotional feature cards with image + title + body + CTA",
       "marketing espots / cross-sell blocks",
-      "campaign highlights on colored card backgrounds"
+      "campaign highlights on colored card backgrounds",
+      "full-bleed 50/50 photo tiles with overlay icon, heading and CTAs (dark option)"
     ],
     "notSuitableFor": [
       "compact icon callout strips",
@@ -34,8 +35,22 @@
     ]
   },
   "usage": {
-    "pagesUsing": ["/en/catcorp"],
-    "reuseCount": 1,
-    "lastUsed": "2026-06-23T00:00:00.000Z"
-  }
+    "pagesUsing": [
+      "/en/catcorp",
+      "/index"
+    ],
+    "reuseCount": 2,
+    "lastUsed": "2026-12-03T17:09:09.000Z"
+  },
+  "canonicalModel": "standalone",
+  "options": [
+    {
+      "class": "dark",
+      "label": "Dark"
+    }
+  ],
+  "memberVariantIds": [
+    "v_2e7114d64606",
+    "v_03dd153f0be6"
+  ]
 }

@@ -1,3 +1,5 @@
+@import url('brand.css');
+
 /*
  * Copyright 2020 Adobe. All rights reserved.
  * This file is licensed to you under the Apache License, Version 2.0 (the "License");
@@ -10,66 +12,33 @@
  * governing permissions and limitations under the License.
  */
 
+/* brand tokens (colors, fonts, sizes) live in brand.css */
 :root {
-  /* colors */
-  --background-color: white;
-  --light-color: #f4f4f5;
-  --dark-color: #121416;
-  --text-color: #1f2327;
-  --link-color: #8b71fe;
-  --link-hover-color: #6e51fd;
-
-  /* fonts */
-  --body-font-family: poppins, roboto-fallback, sans-serif;
-  --heading-font-family: montserrat, roboto-condensed-fallback, sans-serif;
-
-  /* body sizes */
-  --body-font-size-m: 22px;
-  --body-font-size-s: 19px;
-  --body-font-size-xs: 17px;
-
-  /* heading sizes */
-  --heading-font-size-xxl: 55px;
-  --heading-font-size-xl: 44px;
-  --heading-font-size-l: 34px;
-  --heading-font-size-m: 27px;
-  --heading-font-size-s: 24px;
-  --heading-font-size-xs: 22px;
-
   /* nav heights */
-  --nav-height: 64px;
+  --nav-height: 71px;
   --breadcrumbs-height: 34px;
   --header-height: var(--nav-height);
 }
 
-/* fallback fonts */
+/* fallback fonts (Arial metrics adjusted to the brand fonts' average advance width).
+   Arimo, Liberation Sans and Helvetica share Arial's metrics, so the same size-adjust holds
+   where Arial isn't installed (Android, Linux). */
 @font-face {
-  font-family: roboto-condensed-fallback;
-  size-adjust: 88.82%;
-  src: local('Arial');
+  font-family: berthold-fallback;
+  size-adjust: 91.24%;
+  src: local('Arial'), local('ArialMT'), local('Arimo'), local('Liberation Sans'), local('Helvetica');
 }
 
 @font-face {
-  font-family: roboto-fallback;
-  size-adjust: 99.529%;
-  src: local('Arial');
+  font-family: united-sans-heavy-fallback;
+  size-adjust: 93.41%;
+  src: local('Arial'), local('ArialMT'), local('Arimo'), local('Liberation Sans'), local('Helvetica');
 }
 
-@media (width >= 900px) {
-  :root {
-    /* body sizes */
-    --body-font-size-m: 18px;
-    --body-font-size-s: 16px;
-    --body-font-size-xs: 14px;
-
-    /* heading sizes */
-    --heading-font-size-xxl: 45px;
-    --heading-font-size-xl: 36px;
-    --heading-font-size-l: 28px;
-    --heading-font-size-m: 22px;
-    --heading-font-size-s: 20px;
-    --heading-font-size-xs: 18px;
-  }
+@font-face {
+  font-family: united-sans-black-fallback;
+  size-adjust: 96.78%;
+  src: local('Arial'), local('ArialMT'), local('Arimo'), local('Liberation Sans'), local('Helvetica');
 }
 
 body {
@@ -79,7 +48,7 @@ body {
   color: var(--text-color);
   font-family: var(--body-font-family);
   font-size: var(--body-font-size-m);
-  line-height: 1.6;
+  line-height: var(--body-line-height);
 }
 
 body.appear {
@@ -112,25 +81,34 @@ h3,
 h4,
 h5,
 h6 {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: var(--heading-color);
   font-family: var(--heading-font-family);
-  font-weight: 600;
-  line-height: 1.25;
+  font-weight: 400;
+  line-height: 1;
+  overflow-wrap: break-word;
   scroll-margin: 40px;
 }
 
-h1 {
-  font-size: var(--heading-font-size-xxl);
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: -0.01em;
-}
+h1 { font-size: var(--heading-font-size-xxl); }
 h2 { font-size: var(--heading-font-size-xl); }
 h3 { font-size: var(--heading-font-size-l); }
-h4 { font-size: var(--heading-font-size-m); }
-h5 { font-size: var(--heading-font-size-s); }
-h6 { font-size: var(--heading-font-size-xs); }
+
+h4 {
+  font-size: var(--heading-font-size-m);
+  line-height: 1.35;
+}
+
+h5 {
+  font-size: var(--heading-font-size-s);
+  line-height: 1.5;
+}
+
+h6 {
+  font-size: var(--heading-font-size-xs);
+  line-height: 1.6;
+}
 
 p,
 dl,
@@ -138,8 +116,22 @@ ol,
 ul,
 pre,
 blockquote {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+ul {
+  padding-left: 30px;
+  list-style-type: circle;
+}
+
+ol {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+  color: var(--list-item-color);
 }
 
 code,
@@ -170,56 +162,156 @@ button {
 a:any-link {
   color: var(--link-color);
   text-decoration: none;
-  word-break: break-word;
+  overflow-wrap: break-word;
+  transition: color 0.2s ease;
 }
 
-a:hover {
+a:hover,
+a:focus {
   color: var(--link-hover-color);
+}
+
+main p a:any-link {
   text-decoration: underline;
 }
 
-/* buttons */
-a.button:any-link,
+/* buttons: EDS reset — a lone link (a.button) stays a text link */
+main .button-container {
+  display: inline;
+}
+
+main a.button:any-link {
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: var(--link-color);
+  font-size: inherit;
+  font-weight: inherit;
+  padding: 0;
+  margin: 0;
+  text-decoration: underline;
+  white-space: normal;
+}
+
+/* primary (**link**): red pill — source .btn--primary "Learn More" */
+main a.button.primary:any-link,
 button {
   box-sizing: border-box;
   display: inline-block;
   max-width: 100%;
   margin: 12px 0;
   border: 2px solid transparent;
-  border-radius: 2.4em;
-  padding: 0.5em 1.2em;
-  font-family: var(--body-font-family);
+  border-radius: var(--button-radius);
+  padding: 10px 28px;
+  background-color: var(--brand-red);
+  color: var(--background-color);
+  font-family: var(--button-font-family);
+  font-size: var(--button-font-size);
   font-style: normal;
-  font-weight: 500;
-  line-height: 1.25;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  line-height: 1;
   text-align: center;
   text-decoration: none;
-  background-color: var(--link-color);
-  color: var(--background-color);
   cursor: pointer;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  transition: var(--button-transition);
 }
 
-a.button:hover,
-a.button:focus,
+main a.button.primary:hover,
+main a.button.primary:focus,
 button:hover,
 button:focus {
-  background-color: var(--link-hover-color);
-  cursor: pointer;
+  background-color: var(--brand-red-hover);
+  color: var(--background-color);
 }
 
 button:disabled,
 button:disabled:hover {
   background-color: var(--light-color);
+  box-shadow: none;
+  color: var(--text-color);
   cursor: unset;
 }
 
-a.button.secondary,
+main a.button.primary:hover,
+main a.button.primary:focus,
+main button:not(:disabled):hover,
+main button:not(:disabled):focus {
+  box-shadow: 0 2px 3px rgb(0 0 0 / 30%);
+}
+
+/* secondary (_link_): outlined charcoal pill — source "Get A Quote" / "Download Brochure" */
+main a.button.secondary:any-link,
 button.secondary {
-  background-color: unset;
-  border: 2px solid currentcolor;
-  color: var(--text-color);
+  box-sizing: border-box;
+  display: inline-block;
+  max-width: 100%;
+  margin: 12px 0;
+  border: 2px solid var(--brand-charcoal);
+  border-radius: var(--button-radius);
+  padding: 12px 28px;
+  background-color: transparent;
+  color: var(--brand-charcoal);
+  font-family: var(--button-font-family);
+  font-size: var(--button-font-size);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--button-transition);
+}
+
+main a.button.secondary:hover,
+main a.button.secondary:focus,
+button.secondary:hover,
+button.secondary:focus {
+  background-color: var(--brand-charcoal);
+  box-shadow: none;
+  color: var(--background-color);
+}
+
+/* dark (**_link_**): black pill — source .btn--primary-new "LEARN MORE" */
+main p > strong > em > a:any-link:only-child,
+main p > em > strong > a:any-link:only-child {
+  box-sizing: border-box;
+  display: inline-block;
+  max-width: 100%;
+  margin: 12px 0;
+  border: none;
+  border-radius: 3em;
+  padding: 1em 1.7em;
+  background-color: #000;
+  color: var(--background-color);
+  font-family: var(--button-font-family);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: var(--button-transition);
+}
+
+main p > strong > em > a:any-link:only-child:hover,
+main p > strong > em > a:any-link:only-child:focus,
+main p > em > strong > a:any-link:only-child:hover,
+main p > em > strong > a:any-link:only-child:focus {
+  backdrop-filter: blur(1px);
+  background-color: rgb(0 0 0 / 20%);
+  color: #000;
+}
+
+@media (width < 768px) {
+  main a.button.primary:any-link,
+  main a.button.secondary:any-link {
+    width: 100%;
+  }
 }
 
 main img {
@@ -241,11 +333,11 @@ main img {
 
 /* sections */
 main > .section {
-  margin: 40px 0;
+  margin: var(--section-spacing) 0;
 }
 
 main > .section > div {
-  max-width: 1200px;
+  max-width: var(--content-max-width);
   margin: auto;
   padding: 0 24px;
 }
@@ -265,7 +357,7 @@ main .section.light,
 main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
-  padding: 40px 0;
+  padding: var(--section-spacing) 0;
 }
 
 main .section.glow {
@@ -283,9 +375,140 @@ main .section.dark {
   background-color: var(--dark-color);
   color: var(--background-color);
   margin: 0;
-  padding: 40px 0;
+  padding: var(--section-spacing) 0;
 }
 
-main .section.dark a:any-link {
+main .section.dark h1,
+main .section.dark h2,
+main .section.dark h3,
+main .section.dark h4,
+main .section.dark h5,
+main .section.dark h6,
+main .section.dark li {
   color: var(--background-color);
+}
+
+main .section.dark a:any-link:not(.primary, .secondary) {
+  color: var(--background-color);
+}
+
+/* Section styles: product feature tab (features?ProductID=…) */
+main .section.centered {
+  text-align: center;
+}
+
+main .section.features-intro h2 {
+  margin: 0;
+  font-size: var(--heading-font-size-xxl);
+  font-weight: 300;
+}
+
+/* A feature row: full-bleed photo with a white text card over it (alternating sides). */
+main .section.feature-row {
+  padding: 0 0 40px;
+}
+
+main .section.feature-row .default-content-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-width: 1260px;
+  padding: 0;
+}
+
+main .section.feature-row .default-content-wrapper p:has(picture) {
+  margin: 0;
+}
+
+main .section.feature-row .default-content-wrapper p:has(picture) img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+main .section.feature-row .default-content-wrapper h3,
+main .section.feature-row .default-content-wrapper p:not(:has(picture)) {
+  margin: 0;
+  padding: 0 20px;
+  background: var(--background-color);
+}
+
+main .section.feature-row .default-content-wrapper h3 {
+  padding-top: 24px;
+  border-top: 6px solid var(--brand-red);
+  color: var(--brand-red);
+  font-family: var(--display-font-family);
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+main .section.feature-row .default-content-wrapper p:not(:has(picture)) {
+  padding-top: 16px;
+  padding-bottom: 24px;
+  line-height: 24px;
+}
+
+@media (width >= 900px) {
+  main .section.feature-row .default-content-wrapper {
+    justify-content: center;
+    align-items: flex-end;
+    min-height: 540px;
+  }
+
+  main .section.feature-row.card-left .default-content-wrapper {
+    align-items: flex-start;
+  }
+
+  main .section.feature-row .default-content-wrapper p:has(picture) {
+    position: absolute;
+    inset: 0;
+  }
+
+  main .section.feature-row .default-content-wrapper p:has(picture) img {
+    height: 100%;
+  }
+
+  main .section.feature-row .default-content-wrapper h3,
+  main .section.feature-row .default-content-wrapper p:not(:has(picture)) {
+    position: relative;
+    box-sizing: border-box;
+    width: 504px;
+    margin: 0 60px;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  main .section.feature-row .default-content-wrapper h3 {
+    padding-top: 30px;
+    font-size: 34px;
+    letter-spacing: 7px;
+  }
+
+  main .section.feature-row .default-content-wrapper p:not(:has(picture)) {
+    padding-top: 20px;
+    padding-bottom: 30px;
+  }
+}
+
+/* A lone decorative image (the outlined "FEATURES" title graphic) keeps its own width. */
+main .section.centered .default-content-wrapper p:has(> picture:only-child) img {
+  width: 1024px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Text for assistive technology only (e.g. context appended to "Learn More" links). */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
 }

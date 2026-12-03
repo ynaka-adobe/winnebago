@@ -1,0 +1,53 @@
+{
+  "variantName": "pagination",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:48:09.953Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": ""
+  },
+  "contentPattern": {
+    "structure": "links in cells, rows or a list; current page = matching URL, bold or unlinked entry; prev/next detected by label",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_0253fdcea85d"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/about-us/why-winnebago/product-features",
+      "/about-us/why-winnebago/product-features/feature-detail",
+      "/lifestyle/winnebagolife",
+      "/lifestyle/winnebagolife/community",
+      "/lifestyle/winnebagolife/education",
+      "/lifestyle/winnebagolife/gear",
+      "/lifestyle/winnebagolife/life",
+      "/lifestyle/winnebagolife/showroom",
+      "/lifestyle/winnebagolife/travel",
+      "/news"
+    ],
+    "reuseCount": 10,
+    "lastUsed": "2026-12-03T02:48:09.953Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "numbered page navigation",
+      "labeled segment links such as Motorhomes / Towables"
+    ],
+    "notSuitableFor": [
+      "in-page tab panels (use tabs)",
+      "site navigation menus"
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+/* web-form: source "Stay up to date" form (.paragraph-container, DynamicWeb form) */
+main > .section > .web-form-wrapper {
+  max-width: 1238px;
+  padding: 0 11px;
+}
+
+.web-form {
+  box-sizing: border-box;
+  padding: 20px 10px;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.web-form .web-form-form {
+  display: flex;
+  margin: 0;
+  flex-wrap: wrap;
+  gap: 20px 11px;
+}
+
+.web-form .web-form-field,
+.web-form .web-form-content,
+.web-form .web-form-actions,
+.web-form .web-form-status {
+  flex: 1 1 100%;
+}
+
+/* rich text rows: intro copy and consent */
+.web-form .web-form-content {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.web-form .web-form-content h2 {
+  margin: 0;
+  padding-bottom: 15px;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.web-form .web-form-content p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* consent copy (content rows after the first field) */
+.web-form .web-form-field ~ .web-form-content {
+  margin-top: 3px;
+  font-size: 14px;
+  line-height: 26px;
+}
+
+/* intro copy sits 15px above the first field (source p margin + group spacing) */
+.web-form .web-form-content:has(+ .web-form-field):not(.web-form-field ~ *) {
+  margin-bottom: -5px;
+}
+
+.web-form .web-form-content a:any-link {
+  color: var(--text-color);
+  font-size: 11.2px;
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+/* floating label: sits inside the input, moves up on focus / when filled */
+.web-form .web-form-field {
+  position: relative;
+}
+
+.web-form .web-form-field label {
+  position: absolute;
+  top: 11px;
+  left: 25px;
+  margin-bottom: 2.5px;
+  color: var(--text-color);
+  font-size: 16px;
+  line-height: 24px;
+  pointer-events: none;
+  transition: top 0.2s ease, font-size 0.2s ease, line-height 0.2s ease;
+}
+
+.web-form .web-form-field-select label {
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.web-form .web-form-field-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.web-form .web-form-field-checkbox label {
+  position: static;
+  font-size: 14px;
+  pointer-events: auto;
+}
+
+.web-form .web-form-field:not(.web-form-field-checkbox, .web-form-field-select):is(:focus-within, :has(:is(input, textarea):not(:placeholder-shown))) label {
+  top: 2px;
+  font-size: 11px;
+  line-height: 12px;
+}
+
+.web-form .web-form-field input:not([type="checkbox"]),
+.web-form .web-form-field select,
+.web-form .web-form-field textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 52px;
+  margin: 0;
+  border: 1px solid rgb(241 242 242);
+  border-bottom-color: rgb(230 230 230);
+  border-radius: 2px;
+  padding: 0 24px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.web-form .web-form-field textarea {
+  min-height: 120px;
+  padding: 24px;
+}
+
+.web-form .web-form-field input::placeholder,
+.web-form .web-form-field textarea::placeholder {
+  color: transparent;
+}
+
+.web-form .web-form-field input:focus,
+.web-form .web-form-field select:focus,
+.web-form .web-form-field textarea:focus {
+  border-color: var(--text-color);
+  outline: none;
+}
+
+/* submit: source .btn--primary-new black pill */
+.web-form .web-form-actions {
+  margin-top: -8px;
+}
+
+main .web-form .web-form-actions .button {
+  display: block;
+  width: 100%;
+  margin: 0 0 14px;
+  border: 2px solid transparent;
+  border-radius: 42px;
+  padding: 14px 23.8px;
+  background-color: #000;
+  color: var(--background-color);
+  font-family: var(--display-font-family);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+main .web-form .web-form-actions .button:not(:disabled):hover,
+main .web-form .web-form-actions .button:not(:disabled):focus {
+  backdrop-filter: blur(1px);
+  box-shadow: none;
+  background-color: rgb(0 0 0 / 20%);
+  color: #000;
+}
+
+.web-form .web-form-status {
+  margin: 0;
+  font-size: 14px;
+  line-height: 26px;
+}
+
+.web-form .web-form-status:empty {
+  display: none;
+}
+
+@media (width >= 600px) {
+  .web-form .web-form-field-half {
+    flex: 1 1 calc(50% - 5.5px);
+  }
+}
+
+@media (width >= 900px) {
+  .web-form {
+    padding: 20px;
+  }
+
+  .web-form .web-form-content h2 {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  main .web-form .web-form-actions .button {
+    width: auto;
+    line-height: 12px;
+  }
+
+  /* source pairs the name text fields side by side; email stays full width */
+  .web-form .web-form-field-text {
+    flex: 1 1 calc(50% - 5.5px);
+  }
+
+  /*
+   * With intro copy before the first field the source splits into two
+   * columns: intro left, fields + consent + submit right. Multi-column
+   * keeps the authored DOM order (no JS restructuring).
+   */
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) {
+    display: block;
+    column-count: 2;
+    column-gap: 16px;
+  }
+
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > * {
+    break-inside: avoid;
+  }
+
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > .web-form-field ~ .web-form-content {
+    margin-top: 23px;
+  }
+
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > .web-form-content:has(+ .web-form-field):not(.web-form-field ~ *) {
+    margin-bottom: 0;
+    break-after: column;
+  }
+
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > :where(.web-form-field, .web-form-field ~ *) {
+    margin: 20px 24px 0 0;
+  }
+
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > :is(.web-form-field-text, .web-form-field-half) {
+    display: inline-block;
+    width: calc((100% - 35px) / 2);
+    margin-right: 11px;
+    vertical-align: top;
+  }
+
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > .web-form-field:not(.web-form-field ~ .web-form-field),
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > .web-form-field:not(.web-form-field ~ .web-form-field) + :is(.web-form-field-text, .web-form-field-half) {
+    margin-top: 0;
+  }
+
+  .web-form .web-form-form:has(> .web-form-content:first-child ~ .web-form-field) > .web-form-actions {
+    margin-top: 12px;
+  }
+}

@@ -1,0 +1,122 @@
+/* embed-media: structural layout only; brand styling comes from the design pass */
+.embed-media {
+  position: relative;
+  max-width: 900px;
+  margin: 32px auto;
+}
+
+.embed-media .embed-media-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.embed-media .embed-media-placeholder {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.embed-media .embed-media-placeholder picture,
+.embed-media .embed-media-placeholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.embed-media .embed-media-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgb(0 0 0 / 60%);
+}
+
+.embed-media .embed-media-play::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 18px solid #fff;
+  transform: translate(-50%, -50%);
+}
+
+.embed-media .embed-media-frame {
+  position: absolute;
+  inset: 0;
+}
+
+.embed-media .embed-media-frame iframe,
+.embed-media .embed-media-frame video {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* caption text such as a duration badge sits over the bottom-right corner */
+.embed-media .embed-media-caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.embed-media .embed-media-caption > * {
+  margin: 0;
+  padding: 4px 8px;
+}
+
+.embed-media.embed-media-is-loaded .embed-media-caption {
+  display: none;
+}
+
+/* option: player — inline player with no poster (full-bleed band, centred player) */
+main .section .embed-media-wrapper:has(.embed-media.player) {
+  max-width: 1280px;
+  padding: 0;
+}
+
+.embed-media.player {
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  margin: 0;
+  color: var(--text-color);
+}
+
+.embed-media.player .embed-media-stage {
+  width: auto;
+  max-width: 842px;
+  height: 300px;
+  margin: 60px 10px 38px;
+  aspect-ratio: auto;
+}
+
+.embed-media.player .embed-media-caption {
+  position: static;
+}
+
+@media (width >= 900px) {
+  .embed-media.player .embed-media-stage {
+    width: 100%;
+    height: auto;
+    margin: 60px auto 38px;
+    aspect-ratio: 16 / 9;
+  }
+}

@@ -1,0 +1,164 @@
+/* table-comparison: spec table + plan-comparison table (source: winnebago.com) */
+.table-comparison {
+  color: var(--text-color);
+}
+
+.table-comparison .table-comparison-scroll {
+  overflow-x: auto;
+}
+
+.table-comparison table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* plan comparison (label + 3 plans): fixed columns so stacked group tables align */
+.table-comparison[data-cols='4'] table {
+  table-layout: fixed;
+}
+
+.table-comparison th,
+.table-comparison td {
+  box-sizing: border-box;
+  padding: 8px;
+  text-align: left;
+  vertical-align: middle;
+  border: 0;
+}
+
+/* column widths (low specificity on purpose) */
+.table-comparison[data-cols='2'] :where(th:first-child, td:first-child) {
+  width: 50%;
+}
+
+.table-comparison[data-cols='4'] :where(th:first-child, td:first-child) {
+  width: 38%;
+}
+
+@media (width >= 900px) {
+  .table-comparison[data-cols='4'] :where(th:first-child, td:first-child) {
+    width: 51.6%;
+  }
+}
+
+.table-comparison td > :first-child,
+.table-comparison th > :first-child {
+  margin-top: 0;
+}
+
+.table-comparison td > :last-child,
+.table-comparison th > :last-child {
+  margin-bottom: 0;
+}
+
+/* body cells */
+.table-comparison td:not(.table-comparison-label) {
+  text-align: center;
+}
+
+.table-comparison td.table-comparison-label {
+  font-size: 15px;
+  line-height: 19px;
+}
+
+@media (width >= 900px) {
+  .table-comparison[data-cols='4'] td.table-comparison-label {
+    padding-left: 80px;
+  }
+}
+
+.table-comparison .table-comparison-label p {
+  margin: 0;
+}
+
+.table-comparison .table-comparison-label .table-comparison-title {
+  font-family: var(--heading-font-family);
+  font-size: 18px;
+  line-height: 22px;
+}
+
+@media (width >= 900px) {
+  .table-comparison .table-comparison-label .table-comparison-title {
+    font-size: 20px;
+  }
+}
+
+.table-comparison .table-comparison-label .table-comparison-desc {
+  font-size: 15px;
+  line-height: 19px;
+}
+
+.table-comparison .table-comparison-label .table-comparison-more {
+  display: none;
+}
+
+/* check marks: source blue-check icon rgb(38 105 209) */
+.table-comparison td.table-comparison-check {
+  color: rgb(38 105 209);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.table-comparison td img {
+  display: inline-block;
+  width: auto;
+  max-height: 20px;
+}
+
+/* rows: no inner dividers between features, a 1px rule closes the group */
+.table-comparison tbody tr:last-child td {
+  border-bottom: 1px solid rgb(205 205 205);
+}
+
+/* plain text rows (spec table) are divided row by row */
+.table-comparison tbody tr:not(:has(.table-comparison-feature)) td {
+  border-bottom: 1px solid rgb(205 205 205);
+}
+
+/* header bar: source rgb(88 89 91), white heavy labels */
+.table-comparison thead th {
+  height: 85px;
+  padding: 8px 4px;
+  background-color: rgb(88 89 91);
+  color: var(--background-color);
+  font-family: var(--heading-font-family);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+@media (width >= 900px) {
+  .table-comparison thead th {
+    padding: 8px 10px;
+    font-size: 20px;
+  }
+}
+
+/* spec table (label + model value): source thead u-color-light-gray--bg */
+.table-comparison[data-cols='2'] thead th {
+  height: auto;
+  background-color: rgb(238 238 238);
+  color: var(--text-color);
+}
+
+/* options: thin header-colour modifiers */
+.table-comparison.grey thead th {
+  background-color: rgb(88 89 91);
+  color: var(--background-color);
+}
+
+.table-comparison.dark thead th {
+  background-color: var(--brand-charcoal);
+  color: var(--background-color);
+}
+
+.table-comparison thead th:not(:first-child) {
+  text-align: center;
+}
+
+/* spec table: model name centred in brand colour one */
+.table-comparison[data-cols='2']:not(.grey, .dark) thead th:not(:first-child) {
+  color: var(--brand-red);
+}

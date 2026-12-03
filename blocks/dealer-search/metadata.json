@@ -1,0 +1,65 @@
+{
+  "variantName": "dealer-search",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:48:09.953Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "field"
+  },
+  "contentPattern": {
+    "structure": "optional heading/intro rows + key/value config rows (Feed URL, Locator URL, Label, Button, Link Text); renders one required field q (City, State or ZIP) + submit + dealer locator link",
+    "fieldCount": 1,
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_a7bc065a213f"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/",
+      "/access",
+      "/accessibility",
+      "/home",
+      "/insider",
+      "/insider/models/cozy-cruiser",
+      "/insider/models/family-focused",
+      "/insider/models/rugged-nomad",
+      "/insider/product/hike-100-flx",
+      "/insider/product/hike-200",
+      "/insider/product/motorhomes/accessibility-enhanced/roam/u59rx",
+      "/insider/product/motorhomes/camper-van/solis-npf",
+      "/insider/product/towables/travel-trailer/minnie/2832fk",
+      "/insider/product/upcoming/camper-van/revel",
+      "/insider/product/upcoming/camper-van/winnebago-adventure-wagon",
+      "/insider/product/upcoming/class-c/navion",
+      "/insider/product/upcoming/class-c/view",
+      "/models/access",
+      "/models/access/15bh",
+      "/models/access/15rb",
+      "/index"
+    ],
+    "reuseCount": 270,
+    "lastUsed": "2026-12-03T17:09:09.000Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "find-a-dealer lookups by city, state or ZIP",
+      "dealer search entry points on product and home pages"
+    ],
+    "notSuitableFor": [
+      "general location or store search (use location-search)",
+      "multi-field contact or lead forms (use web-form)"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "variantName": "media-tabs",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:21.157Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "list + button"
+  },
+  "contentPattern": {
+    "structure": "rows: [tab label] [media panel: image(s), video/360 embed link, or /fragments/ link]",
+    "rows": "one per tab",
+    "buttonCount": 0,
+    "imageCount": "per panel"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_6bffaf2e19a1",
+    "v_6bffaf2e19a1-1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/models/adventurer",
+      "/models/adventurer/35f",
+      "/models/adventurer/36z",
+      "/models/micro-minnie",
+      "/models/product/specifications",
+      "/models/product/towables/travel-trailer/micro-minnie",
+      "/models/product/towables/travel-trailer/micro-minnie-1",
+      "/models/product/towables/travel-trailer/micro-minnie-flx",
+      "/models/revel-series/revel-sport",
+      "/models/rhapsody/r251",
+      "/models/solis-series",
+      "/models/solis-series/solis-npf/59p",
+      "/access",
+      "/accessibility",
+      "/all-electric",
+      "/lifestyle/winnebagolife",
+      "/lifestyle/winnebagolife/community",
+      "/lifestyle/winnebagolife/education",
+      "/lifestyle/winnebagolife/gear",
+      "/lifestyle/winnebagolife/life"
+    ],
+    "reuseCount": 117
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product gallery switchers (Photos / 360, Interior / Exterior)",
+      "media panels toggled by a text tab row"
+    ],
+    "notSuitableFor": [
+      "spec sheets (use tabs-specs)",
+      "long text content"
+    ]
+  }
+}

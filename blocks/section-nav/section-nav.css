@@ -1,0 +1,113 @@
+/*
+ * Section Nav
+ * default: product tab bar (Shopping Tools | Floorplans | Gallery ...) —
+ *   equal-width centred items, 1px #757575 dividers, active tab red bold.
+ * .links: category switcher (Class A  Class C  Travel Trailer) —
+ *   UnitedSans-Heavy navy links with a 2px charcoal underline (auto when no item is active).
+ */
+
+.section-nav {
+  color: var(--text-color);
+}
+
+.section-nav .section-nav-list ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.section-nav .section-nav-list ul::-webkit-scrollbar {
+  display: none;
+}
+
+/* default: tab bar */
+.section-nav .section-nav-item {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 2px 20px;
+  border-left: 1px solid #757575;
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  line-height: 30px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.section-nav .section-nav-item:first-child {
+  border-left: 0;
+}
+
+.section-nav a.section-nav-link:any-link {
+  color: #000;
+  text-decoration: none;
+}
+
+.section-nav a.section-nav-link:hover,
+.section-nav a.section-nav-link:focus-visible {
+  color: var(--brand-red);
+}
+
+/* links: category switcher */
+.section-nav.links .section-nav-list ul {
+  gap: 40px;
+}
+
+.section-nav.links .section-nav-item {
+  flex: 0 0 auto;
+  padding: 0;
+  border-left: 0;
+  font-family: var(--heading-font-family);
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  line-height: 1;
+  text-align: start;
+}
+
+.section-nav.links a.section-nav-link:any-link {
+  display: inline-block;
+  padding-bottom: 3px;
+  border-bottom: 2px solid var(--brand-charcoal);
+  color: var(--brand-navy);
+}
+
+.section-nav.links a.section-nav-link:hover,
+.section-nav.links a.section-nav-link:focus-visible {
+  color: var(--brand-red);
+  border-bottom-color: var(--brand-red);
+}
+
+/* active tab (default look only; .links is applied when no item is active) */
+.section-nav .section-nav-item.active a.section-nav-link:any-link {
+  color: var(--brand-red);
+  font-weight: 700;
+}
+
+/* text: plain-text rows without links */
+.section-nav.text .section-nav-list ul {
+  display: block;
+  overflow: visible;
+}
+
+.section-nav.text .section-nav-item {
+  padding: 0;
+  border-left: 0;
+  color: var(--text-color);
+  text-align: start;
+  white-space: normal;
+}
+
+@media (width >= 900px) {
+  .section-nav .section-nav-item {
+    flex: 1 1 0;
+    padding: 2px 0;
+  }
+
+  .section-nav.links .section-nav-item,
+  .section-nav.text .section-nav-item {
+    flex: 0 0 auto;
+    padding: 0;
+  }
+}

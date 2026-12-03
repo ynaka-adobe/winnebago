@@ -1,0 +1,62 @@
+{
+  "variantName": "accordion-faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:21.130Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "button"
+  },
+  "contentPattern": {
+    "structure": "rows: [question] [answer rich text]",
+    "rows": "one per FAQ item",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_ef830f26809f"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/discover/factory-tours-motorhome/faqs",
+      "/discover/factory-tours-motorhome/faqs/am-i-able-to-spend-the-night-in-my-rv",
+      "/discover/factory-tours-motorhome/faqs/are-children-allowed-on-the-tours",
+      "/discover/factory-tours-motorhome/faqs/are-food-and-drink-allowed-on-the-tour",
+      "/discover/factory-tours-motorhome/faqs/are-regular-tours-offered-during-camp-winnebago",
+      "/discover/factory-tours-motorhome/faqs/are-restrooms-available-during-the-tour",
+      "/discover/factory-tours-motorhome/faqs/can-i-bring-my-pet",
+      "/discover/factory-tours-motorhome/faqs/can-i-only-go-for-part-of-the-tour",
+      "/discover/factory-tours-motorhome/faqs/can-i-park-my-rv-in-the-visitors-center-parking-lot",
+      "/discover/factory-tours-motorhome/faqs/can-i-see-a-specific-model-unit-being-produced",
+      "/discover/factory-tours-motorhome/faqs/can-i-take-pictures-while-on-the-tour",
+      "/discover/factory-tours-motorhome/faqs/can-my-factory-tour-be-canceled",
+      "/discover/factory-tours-motorhome/faqs/do-i-have-to-be-a-winnebago-owner-to-go-on-a-factory-tour",
+      "/discover/factory-tours-motorhome/faqs/do-i-need-a-reservation-to-take-a-factory-tour",
+      "/discover/factory-tours-motorhome/faqs/do-you-offer-factory-tours-all-year-long",
+      "/discover/factory-tours-motorhome/faqs/do-you-offer-factory-tours-on-weekends-or-holidays",
+      "/discover/factory-tours-motorhome/faqs/do-you-offer-tours-for-large-groups",
+      "/discover/factory-tours-motorhome/faqs/how-do-i-sign-up-for-a-factory-tour",
+      "/discover/factory-tours-motorhome/faqs/how-long-is-the-tour",
+      "/discover/factory-tours-motorhome/faqs/what-happens-on-a-factory-tour-and-what-will-i-see"
+    ],
+    "reuseCount": 122
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "FAQ lists on tour / product pages",
+      "expandable question-and-answer content"
+    ],
+    "notSuitableFor": [
+      "tabbed content",
+      "navigation menus"
+    ]
+  }
+}

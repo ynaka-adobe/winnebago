@@ -1,0 +1,280 @@
+/* columns-media: structural layout only; brand styling comes from the design pass */
+.columns-media-container .columns-media-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.columns-media > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.columns-media > div > div {
+  order: 1;
+  box-sizing: border-box;
+}
+
+.columns-media > div > .columns-media-img-col {
+  order: 0;
+  position: relative;
+  line-height: 0;
+}
+
+.columns-media .columns-media-img-col picture,
+.columns-media .columns-media-img-col img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.columns-media > div > .columns-media-content-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+/* video poster + play button */
+.columns-media .columns-media-has-video {
+  cursor: pointer;
+}
+
+.columns-media .columns-media-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 64px;
+  height: 64px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgb(255 255 255 / 90%);
+  cursor: pointer;
+}
+
+.columns-media .columns-media-play::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 18px solid currentcolor;
+  transform: translate(-50%, -50%);
+}
+
+.columns-media .columns-media-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.columns-media .columns-media-video iframe,
+.columns-media .columns-media-video video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* option: image — product image beside an uppercase heading and underlined text links
+   (source .fdp__adventure-cta: full-bleed light-gray band, 1062px content row) */
+.columns-media.image {
+  margin: 0;
+  padding: 80px 0;
+  background-color: var(--light-color);
+  color: var(--text-color);
+}
+
+.columns-media.image > div {
+  max-width: 1062px;
+  margin: 0 auto;
+}
+
+.columns-media.image .columns-media-img-col img {
+  height: auto;
+  object-fit: contain;
+}
+
+.columns-media.image > div > .columns-media-content-col {
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 52px 30px;
+  text-align: center;
+}
+
+.columns-media.image h2 {
+  margin: 0 0 10px;
+  padding-bottom: 10px;
+  color: var(--heading-color);
+  font-family: var(--display-font-family);
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 20px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.columns-media.image p {
+  margin: 0;
+}
+
+.columns-media.image p.button-container {
+  display: flex;
+  justify-content: center;
+}
+
+main .columns-media.image a.button:any-link {
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 16px 0 4px;
+  background: none;
+  color: var(--brand-charcoal);
+  font-family: var(--heading-font-family);
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 15px;
+  text-align: center;
+  text-decoration: none;
+}
+
+main .columns-media.image a.button:any-link::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background-color: currentcolor;
+}
+
+main .columns-media.image a.button:hover,
+main .columns-media.image a.button:focus {
+  color: var(--link-hover-color);
+}
+
+/* option: wide-image — 60% photo beside a short centred red heading + statement
+   (homepage Innovation / Service / Quality / Belonging; JS adds
+   .columns-media-reverse to every other wide-image block so the photo alternates) */
+.columns-media.wide-image {
+  margin: 0 18px;
+  padding: 20px 0;
+  color: var(--text-color);
+}
+
+.columns-media.wide-image .columns-media-img-col img {
+  height: auto;
+  aspect-ratio: 864 / 492;
+}
+
+.columns-media.wide-image > div > .columns-media-content-col {
+  align-items: stretch;
+  padding: 0;
+}
+
+.columns-media.wide-image .columns-media-content-col :is(h2, h3, h4) {
+  margin: 0 0 20px;
+  padding-top: 24px;
+  color: var(--brand-red);
+  font-family: var(--display-font-family);
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 24px;
+  letter-spacing: 2.88px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.columns-media.wide-image .columns-media-content-col p {
+  margin: 0 0 4.5px;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 25.2px;
+  text-align: center;
+}
+
+@media (width >= 900px) {
+  .columns-media > div {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .columns-media > div > div {
+    flex: 1;
+    order: unset;
+  }
+
+  .columns-media > div > .columns-media-img-col {
+    order: unset;
+  }
+
+  .columns-media.image > div {
+    gap: 63px;
+    align-items: flex-start;
+    padding: 0 24px;
+  }
+
+  .columns-media.image > div > .columns-media-img-col {
+    flex: 0 1 630px;
+  }
+
+  .columns-media.image > div > .columns-media-content-col {
+    align-items: flex-start;
+    padding: 12px 0 0;
+    text-align: start;
+  }
+
+  .columns-media.image h2 {
+    padding-bottom: 14px;
+    font-size: 28px;
+    line-height: 28px;
+  }
+
+  .columns-media.image p.button-container {
+    justify-content: flex-start;
+    padding-left: 10px;
+  }
+
+  main .columns-media.image a.button:any-link {
+    line-height: 20px;
+  }
+}
+
+@media (width >= 900px) {
+  .columns-media.wide-image {
+    margin: 0 0 64px;
+  }
+
+  .columns-media.wide-image.columns-media-reverse > div {
+    flex-direction: row-reverse;
+  }
+
+  .columns-media.wide-image > div > .columns-media-img-col {
+    flex: 0 0 60%;
+  }
+
+  .columns-media.wide-image .columns-media-img-col img {
+    height: 100%;
+  }
+
+  .columns-media.wide-image > div > .columns-media-content-col {
+    flex: 1 1 40%;
+  }
+
+  .columns-media.wide-image .columns-media-content-col :is(h2, h3, h4) {
+    padding-top: 0;
+  }
+
+  .columns-media.wide-image .columns-media-content-col p {
+    margin: 0 40px;
+    font-size: 24px;
+    line-height: 33.6px;
+  }
+}

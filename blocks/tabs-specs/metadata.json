@@ -1,0 +1,68 @@
+{
+  "variantName": "tabs-specs",
+  "baseBlock": "tabs",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:21.261Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "button + heading"
+  },
+  "contentPattern": {
+    "structure": "rows: [tab label] [panel: spec list of \"Label: Value\" items, rich text, or a /fragments/ link]",
+    "rows": "one per tab",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "options": [
+    {
+      "class": "horizontal",
+      "label": "Horizontal"
+    }
+  ],
+  "memberVariantIds": [
+    "v_4498f9de55fe",
+    "v_fd3ef5d1a2f8"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/models/access/15bh",
+      "/models/access/15rb",
+      "/models/access/16bh",
+      "/models/access/16rb",
+      "/models/access/18dbh",
+      "/models/access/18rk",
+      "/models/access/24rb",
+      "/models/access/24rl",
+      "/models/access/25bh",
+      "/models/access/25rk",
+      "/models/access/27bh",
+      "/models/access/32br",
+      "/models/adventurer/34w",
+      "/models/adventurer/36z",
+      "/models/micro-minnie/1800bh",
+      "/models/micro-minnie/2000frb",
+      "/models/micro-minnie/2000mrb",
+      "/models/micro-minnie/2000trb",
+      "/models/micro-minnie/2100bh",
+      "/models/micro-minnie/2108ds"
+    ],
+    "reuseCount": 46
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product specification sheets grouped by category",
+      "vertically or horizontally tabbed text panels"
+    ],
+    "notSuitableFor": [
+      "photo galleries (use media-tabs)",
+      "FAQ lists (use accordion-faq)"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# cards-category
+
+Custom **cards** block. Purpose: category-tiles.
+
+## Authoring (Document Authoring)
+
+Model: `standalone`
+
+Single block table. Content: per card: thumbnail image + linked label.
+
+## Supported variations
+
+| Variation | Option class |
+| --- | --- |
+| Alt | `alt` |
+
+## Universal Editor fields
+
+N/A (Document Authoring project)

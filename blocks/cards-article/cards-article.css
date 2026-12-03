@@ -1,0 +1,186 @@
+/* cards-article: GoLife / news article teaser grid
+ * (image, date or category tag, wrapping title, Read More pill)
+ * values from source #Block__ArticleListBody computed styles */
+
+/* source list container is 1260px wide, 10px from the viewport edge on mobile */
+main > .section > .cards-article-wrapper {
+  max-width: 1260px;
+  padding: 0 10px;
+}
+
+.cards-article {
+  color: var(--text-color);
+}
+
+.cards-article ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.cards-article li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* image (source: card link padding 4px 8px around a 450x208 image) */
+.cards-article .cards-article-card-image {
+  padding: 4px 8px 0;
+  line-height: 0;
+}
+
+.cards-article .cards-article-card-image picture {
+  display: block;
+}
+
+.cards-article .cards-article-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 450 / 208;
+}
+
+/* date / category sticker pinned to the card's top-left corner */
+.cards-article p.cards-article-date {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 11.2px 27.2px 9.6px;
+  background-color: var(--brand-navy);
+  color: var(--background-color);
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 3px;
+}
+
+.cards-article.dark p.cards-article-date {
+  background-color: #333;
+}
+
+/* news list: the source date tag is white on transparent (not visible) */
+.cards-article.no-image p.cards-article-date {
+  background-color: transparent;
+}
+
+/* body: source .card padding 16px inside the link's 4px 8px padding */
+.cards-article .cards-article-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px 24px 0;
+}
+
+/* no image: the card link's own 4px top padding sits above the body */
+.cards-article .cards-article-card-no-image .cards-article-card-body {
+  padding-top: 20px;
+}
+
+.cards-article .cards-article-card-body h2 {
+  margin: 0 0 5.5px;
+  color: var(--heading-color);
+  font-family: var(--heading-font-family);
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30.8px;
+}
+
+.cards-article .cards-article-card-body h2 a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cards-article .cards-article-card-body p:not(.cards-article-date) {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* footer row: Read More sits 16px from the card edge, 16px from the bottom */
+.cards-article .cards-article-card-actions {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-height: 66.5px;
+  margin: auto -8px 0;
+  padding-top: 20px;
+}
+
+.cards-article .cards-article-card-actions .button-container {
+  display: block;
+
+  /* source: the mobile pill is 70% of the card width */
+  width: calc((100% + 32px) * 0.7);
+}
+
+main .cards-article .cards-article-card-actions a.button:any-link {
+  box-sizing: border-box;
+  display: inline-block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 16px;
+  padding: 12px 28px;
+  border: 2px solid #000;
+  border-radius: var(--button-radius);
+  background-color: transparent;
+  color: #000;
+  font-family: var(--button-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 1.4px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: capitalize;
+  white-space: nowrap;
+  transition: var(--button-transition);
+}
+
+main .cards-article .cards-article-card-actions a.button:hover,
+main .cards-article .cards-article-card-actions a.button:focus {
+  background-color: #000;
+  color: var(--background-color);
+}
+
+.cards-article .cards-article-card-actions .cards-article-print {
+  margin-left: auto;
+}
+
+.cards-article.no-image .cards-article-card-image {
+  display: none;
+}
+
+@media (width >= 600px) {
+  .cards-article ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 900px) {
+  .cards-article ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cards-article .cards-article-card-actions .button-container {
+    width: auto;
+  }
+
+  main .cards-article .cards-article-card-actions a.button:any-link {
+    width: auto;
+    line-height: 12px;
+  }
+}

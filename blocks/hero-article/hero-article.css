@@ -1,0 +1,65 @@
+/* hero-article: full-bleed darkened image banner (source .multiple-paragraphs-container
+   with .background-image.image-filter--darken), optional text overlay */
+main > .section > .hero-article-wrapper {
+  max-width: 100%;
+  padding: 0;
+}
+
+.hero-article {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 630px;
+  overflow: hidden;
+  color: rgb(52 57 62);
+}
+
+.hero-article .hero-article-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* source image-filter--darken */
+.hero-article .hero-article-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0 0 0 / 40%);
+}
+
+.hero-article .hero-article-media picture,
+.hero-article .hero-article-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-article .hero-article-content {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 40px 24px;
+  color: rgb(255 255 255);
+  text-align: center;
+}
+
+.hero-article.no-image {
+  height: auto;
+}
+
+.hero-article.no-image .hero-article-content {
+  padding-block: 24px;
+  color: inherit;
+}
+
+@media (width >= 900px) {
+  .hero-article .hero-article-content {
+    padding: 64px 32px;
+  }
+}

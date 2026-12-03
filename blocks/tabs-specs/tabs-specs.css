@@ -1,0 +1,329 @@
+/*
+ * tabs-specs
+ * Default look (spec sheet): mobile accordion, desktop vertical tabs beside the panel.
+ * Horizontal look: tab row above a centered panel; the row is hidden with a single tab.
+ * Values come from the source capture (winnebago.com product pages).
+ */
+
+.tabs-specs {
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* tab buttons: reset the global pill button */
+.tabs-specs .tabs-specs-list .tabs-specs-tab {
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: #000;
+  font-family: var(--display-font-family);
+  font-size: 16px;
+  font-weight: 300;
+  letter-spacing: normal;
+  line-height: 24px;
+  text-align: left;
+  text-transform: none;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.tabs-specs .tabs-specs-list .tabs-specs-tab:hover,
+.tabs-specs .tabs-specs-list .tabs-specs-tab:focus {
+  background: none;
+  box-shadow: none;
+  color: #000;
+}
+
+.tabs-specs .tabs-specs-tab-label {
+  color: var(--text-color);
+  font-family: var(--display-font-family);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.tabs-specs .tabs-specs-panel[aria-hidden="true"] {
+  display: none;
+}
+
+/* panel content */
+.tabs-specs .tabs-specs-panel p {
+  margin: 0 0 24px;
+  color: var(--text-color);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.tabs-specs .tabs-specs-panel ul,
+.tabs-specs .tabs-specs-panel ol {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.tabs-specs .tabs-specs-panel li {
+  margin: 0;
+  color: rgb(53 53 53);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* spec rows: label ........ value */
+.tabs-specs .tabs-specs-panel li.tabs-specs-spec {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 4px;
+  color: var(--text-color);
+}
+
+.tabs-specs .tabs-specs-spec::after {
+  content: "";
+  order: 1;
+  flex: 1 1 auto;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.tabs-specs .tabs-specs-spec-value {
+  order: 2;
+}
+
+/* default look, mobile: accordion */
+.tabs-specs:not(.horizontal) {
+  display: flex;
+  flex-direction: column;
+}
+
+.tabs-specs:not(.horizontal) .tabs-specs-list,
+.tabs-specs:not(.horizontal) .tabs-specs-panels {
+  display: contents;
+}
+
+.tabs-specs:not(.horizontal) .tabs-specs-list .tabs-specs-tab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  order: calc(var(--tabs-specs-index) * 2);
+  width: 100%;
+  padding: 15px 0;
+  border-bottom: 2px solid #f1f2f2;
+}
+
+.tabs-specs:not(.horizontal) .tabs-specs-tab-label {
+  font-weight: 400;
+}
+
+.tabs-specs:not(.horizontal) .tabs-specs-tab::after {
+  content: "";
+  flex: 0 0 auto;
+  width: 11px;
+  height: 11px;
+  margin: 0 3px 6px 0;
+  border-right: 3px solid var(--text-color);
+  border-bottom: 3px solid var(--text-color);
+  transform: rotate(45deg);
+}
+
+.tabs-specs:not(.horizontal, .tabs-specs-collapsed) .tabs-specs-tab[aria-selected="true"]::after {
+  margin: 6px 3px 0 0;
+  transform: rotate(-135deg);
+}
+
+.tabs-specs:not(.horizontal) .tabs-specs-panel {
+  order: calc(var(--tabs-specs-index) * 2 + 1);
+  padding: 15px 0;
+  border-bottom: 2px solid #f1f2f2;
+}
+
+.tabs-specs.tabs-specs-collapsed .tabs-specs-panel {
+  display: none;
+}
+
+@media (width >= 900px) {
+  /* default look, desktop: vertical tab list beside the panel */
+  .tabs-specs:not(.horizontal) {
+    display: grid;
+    grid-template-columns: 392fr 588fr;
+    column-gap: 44px;
+    align-items: start;
+    max-width: 1024px;
+    margin: 0 auto;
+  }
+
+  .tabs-specs:not(.horizontal) .tabs-specs-list {
+    display: flex;
+    flex-direction: column;
+    border-left: 6px solid #e5e5e5;
+  }
+
+  .tabs-specs:not(.horizontal) .tabs-specs-panels {
+    display: block;
+  }
+
+  .tabs-specs:not(.horizontal) .tabs-specs-list .tabs-specs-tab {
+    display: inline-block;
+    height: 48px;
+    padding: 12px;
+    border: 0;
+  }
+
+  .tabs-specs:not(.horizontal) .tabs-specs-list .tabs-specs-tab[aria-selected="true"] {
+    box-shadow: -6px 0 0 var(--text-color);
+  }
+
+  .tabs-specs:not(.horizontal) .tabs-specs-tab-label {
+    margin-left: -12px;
+    padding: 8px 0 8px 8px;
+    font-weight: 300;
+  }
+
+  .tabs-specs:not(.horizontal) .tabs-specs-tab::after {
+    content: none;
+  }
+
+  .tabs-specs:not(.horizontal) .tabs-specs-panel {
+    padding: 0;
+    border: 0;
+  }
+
+  .tabs-specs.tabs-specs-collapsed .tabs-specs-panel[aria-hidden="false"] {
+    display: block;
+  }
+}
+
+/* horizontal look: tab row above a centered panel */
+.tabs-specs.horizontal {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 20px 10px;
+}
+
+.tabs-specs.horizontal .tabs-specs-list {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.tabs-specs.horizontal .tabs-specs-list .tabs-specs-tab {
+  flex: 0 0 auto;
+  padding: 12px;
+  border-bottom: 4px solid transparent;
+  white-space: nowrap;
+}
+
+.tabs-specs.horizontal .tabs-specs-list .tabs-specs-tab[aria-selected="true"] {
+  border-bottom-color: var(--text-color);
+}
+
+.tabs-specs.horizontal .tabs-specs-panel {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  max-width: 720px;
+  box-sizing: border-box;
+  margin: 0 -10px 40px;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.tabs-specs.horizontal .tabs-specs-panel[aria-hidden="true"] {
+  display: none;
+}
+
+.tabs-specs.horizontal .tabs-specs-panel p {
+  margin: 0;
+}
+
+.tabs-specs.horizontal .tabs-specs-ctas {
+  margin-top: 10px;
+  padding-bottom: 10px;
+  text-align: left;
+}
+
+.tabs-specs.horizontal .tabs-specs-ctas .button-container {
+  display: block;
+}
+
+/* first call to action: filled charcoal pill; the rest: outlined */
+main .tabs-specs .tabs-specs-ctas a.button:any-link {
+  box-sizing: border-box;
+  display: inline-block;
+  width: calc(100% - 10px);
+  margin: 16px 0 0 8px;
+  border: 2px solid var(--brand-charcoal);
+  border-radius: var(--button-radius);
+  padding: 12px 28px;
+  background-color: transparent;
+  color: var(--brand-charcoal);
+  font-family: var(--button-font-family);
+  font-size: var(--button-font-size);
+  font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 16px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: var(--button-transition);
+}
+
+main .tabs-specs .tabs-specs-ctas a.button:hover,
+main .tabs-specs .tabs-specs-ctas a.button:focus {
+  border-color: var(--brand-charcoal);
+  background-color: var(--brand-charcoal);
+  color: var(--background-color);
+}
+
+main .tabs-specs .tabs-specs-ctas .tabs-specs-cta-primary a.button:any-link {
+  margin: 16px 8px 0 0;
+  border-color: transparent;
+  background-color: var(--brand-charcoal);
+  color: var(--background-color);
+}
+
+main .tabs-specs .tabs-specs-ctas .tabs-specs-cta-primary a.button:hover,
+main .tabs-specs .tabs-specs-ctas .tabs-specs-cta-primary a.button:focus {
+  border-color: var(--brand-charcoal);
+  background-color: transparent;
+  color: var(--brand-charcoal);
+}
+
+@media (width < 900px) {
+  main .tabs-specs-wrapper:has(> .tabs-specs.horizontal) {
+    padding: 0;
+  }
+}
+
+@media (width >= 900px) {
+  .tabs-specs.horizontal {
+    align-items: center;
+    padding: 0;
+  }
+
+  .tabs-specs.horizontal .tabs-specs-panel {
+    margin: 0 0 40px;
+    padding: 20px;
+  }
+
+  .tabs-specs.horizontal .tabs-specs-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 5px;
+  }
+
+  main .tabs-specs .tabs-specs-ctas a.button:any-link {
+    width: auto;
+    line-height: 20px;
+  }
+}
+
+/* a single tab needs no tab list */
+.tabs-specs .tabs-specs-list:has(> .tabs-specs-tab:only-child) {
+  display: none;
+}

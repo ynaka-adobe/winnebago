@@ -1,0 +1,121 @@
+/* photo-mosaic: edge-to-edge grid of photos (2-up mobile, 3-up desktop) */
+.photo-mosaic .photo-mosaic-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+}
+
+.photo-mosaic .photo-mosaic-item {
+  position: relative;
+  min-width: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.photo-mosaic .photo-mosaic-item > a {
+  display: block;
+}
+
+.photo-mosaic .photo-mosaic-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.photo-mosaic .photo-mosaic-caption {
+  line-height: 1.4;
+}
+
+/*
+ * Captioned look (source "On-the-Go Upgrades" news slider):
+ * image cards with title + text in a horizontally scrolling row.
+ */
+main > .section > .photo-mosaic-wrapper:has(.photo-mosaic-caption) {
+  max-width: 100%;
+  padding: 0;
+}
+
+.photo-mosaic:has(.photo-mosaic-caption) {
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  padding: 20px 10px;
+}
+
+.photo-mosaic:has(.photo-mosaic-caption) .photo-mosaic-list {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: 20px;
+  padding: 20px 10px 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 10px;
+  scrollbar-width: none;
+}
+
+.photo-mosaic:has(.photo-mosaic-caption) .photo-mosaic-list::-webkit-scrollbar {
+  display: none;
+}
+
+.photo-mosaic:has(.photo-mosaic-caption) .photo-mosaic-item {
+  overflow: visible;
+  scroll-snap-align: start;
+}
+
+.photo-mosaic:has(.photo-mosaic-caption) .photo-mosaic-item picture {
+  display: block;
+  aspect-ratio: 2 / 1;
+  margin-bottom: 20px;
+}
+
+.photo-mosaic:has(.photo-mosaic-caption) .photo-mosaic-item img {
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background-color: rgb(224 224 224);
+  border-radius: 4px;
+}
+
+.photo-mosaic .photo-mosaic-caption h2 {
+  font-family: BertholdGrotesk-Bold, arial, helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 25.3px;
+  color: rgb(0 0 0);
+  margin: 0 0 10px;
+}
+
+.photo-mosaic .photo-mosaic-caption p {
+  font-family: var(--body-font-family);
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0.25px;
+  color: var(--text-color);
+  margin: 0 0 3.5px;
+}
+
+@media (width >= 900px) {
+  .photo-mosaic .photo-mosaic-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .photo-mosaic:has(.photo-mosaic-caption) {
+    padding: 20px;
+  }
+
+  .photo-mosaic:has(.photo-mosaic-caption) .photo-mosaic-list {
+    grid-template-columns: none;
+    grid-auto-columns: min(432px, calc((100% - 40px) / 2));
+    gap: 40px;
+    padding: 20px 40px 0;
+    scroll-padding-inline: 40px;
+  }
+
+  .photo-mosaic:has(.photo-mosaic-caption) .photo-mosaic-caption {
+    padding-right: 40px;
+  }
+}

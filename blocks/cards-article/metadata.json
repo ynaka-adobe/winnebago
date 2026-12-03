@@ -1,0 +1,69 @@
+{
+  "variantName": "cards-article",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:22.340Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + image + heading + button"
+  },
+  "contentPattern": {
+    "structure": "per card row: image cell | body cell (date paragraph, linked title heading, \"Read More\" link, print link)",
+    "buttonCount": 1,
+    "imageCount": 1,
+    "hasDescription": false,
+    "notes": "no-image cards carry only title, optional short summary, Read More and print links"
+  },
+  "options": [
+    {
+      "class": "blue-dark",
+      "label": "Blue Dark"
+    },
+    {
+      "class": "dark",
+      "label": "Dark"
+    },
+    {
+      "class": "no-image",
+      "label": "No Image"
+    }
+  ],
+  "memberVariantIds": [
+    "v_ba1d0a86a752",
+    "v_ba1d0a86a752-1",
+    "v_ba1d0a86a752-2",
+    "v_ba1d0a86a752-3"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/lifestyle/winnebagolife/education",
+      "/lifestyle/winnebagolife/gear",
+      "/lifestyle/winnebagolife/life",
+      "/lifestyle/winnebagolife/showroom",
+      "/lifestyle/winnebagolife/travel",
+      "/lifestyle/winnebagolife",
+      "/lifestyle/winnebagolife/community",
+      "/news"
+    ],
+    "reuseCount": 8,
+    "lastUsed": "2026-12-03T02:46:22.378Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "blog / news / press article listings",
+      "dated article teaser grids with a read-more CTA"
+    ],
+    "notSuitableFor": [
+      "product or model cards with specs",
+      "single feature promos"
+    ]
+  }
+}

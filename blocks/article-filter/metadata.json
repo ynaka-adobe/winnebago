@@ -1,0 +1,51 @@
+{
+  "variantName": "article-filter",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:48:09.953Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "field"
+  },
+  "contentPattern": {
+    "structure": "one row per dropdown: placeholder label | options (list, links or comma text) | optional query param",
+    "fieldCount": 2,
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_da0e297965d1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/lifestyle/winnebagolife",
+      "/lifestyle/winnebagolife/community",
+      "/lifestyle/winnebagolife/education",
+      "/lifestyle/winnebagolife/gear",
+      "/lifestyle/winnebagolife/life",
+      "/lifestyle/winnebagolife/showroom",
+      "/lifestyle/winnebagolife/travel",
+      "/owners/owner-events/winnebago-events"
+    ],
+    "reuseCount": 8,
+    "lastUsed": "2026-12-03T02:48:09.953Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "category / year filters above article listings"
+    ],
+    "notSuitableFor": [
+      "free-text search",
+      "tab-like segment navigation (use pagination)"
+    ]
+  }
+}

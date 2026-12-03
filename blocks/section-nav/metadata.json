@@ -1,0 +1,62 @@
+{
+  "variantName": "section-nav",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:21.192Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": ""
+  },
+  "contentPattern": {
+    "structure": "one link per row (or several links in one cell); bold or current-page link is active",
+    "rows": "one per nav item",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_117e5b2e3e6c"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/about-us/why-winnebago/product-features",
+      "/about-us/why-winnebago/product-features/feature-detail",
+      "/access",
+      "/accessibility",
+      "/brand-partners/kwik-trip",
+      "/brand-partners/npf",
+      "/contact-us",
+      "/dealers-only",
+      "/gowhereyoufeel",
+      "/inventory",
+      "/lifestyle/winnebagolife/travel/5-quirky-roadside-attractions-for-your-next-family-road-trip",
+      "/models/access",
+      "/models/access/15bh",
+      "/models/access/15rb",
+      "/models/access/16bh",
+      "/models/access/16rb",
+      "/models/access/18dbh",
+      "/models/access/18rk",
+      "/models/access/24rb",
+      "/models/access/24rl"
+    ],
+    "reuseCount": 861
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "category switchers (Class A / Camper Van / Class C ...)",
+      "in-page anchor navigation bars"
+    ],
+    "notSuitableFor": [
+      "site header navigation",
+      "breadcrumb trails"
+    ]
+  }
+}

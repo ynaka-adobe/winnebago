@@ -1,0 +1,65 @@
+{
+  "variantName": "columns-media",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "large",
+    "structure": "link + image + heading + text",
+    "purpose": "two-column media + content split: image or playable video beside a heading, text and CTA"
+  },
+  "contentPattern": {
+    "structure": "one row, two cells: media cell (image, optionally with a YouTube/Vimeo/.mp4 link that plays inline) and content cell (heading, text, CTA links)",
+    "buttonCount": 1,
+    "imageCount": 1,
+    "hasDescription": true
+  },
+  "options": [
+    {
+      "class": "image",
+      "label": "Image"
+    },
+    {
+      "class": "wide-image",
+      "label": "Wide Image"
+    }
+  ],
+  "variants": {
+    "image": "contained image column with a heading and stacked text links (e.g. Download Brochure / Get Quote)"
+  },
+  "memberVariantIds": [
+    "v_aae3a61e188f",
+    "v_f11bb161e067",
+    "v_82e5447d953b"
+  ],
+  "usage": {
+    "templates": [
+      "product-detail",
+      "article-listing"
+    ],
+    "pagesUsing": [
+      "/index"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-03T17:09:09.000Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "50/50 promo split with a video poster and a colored text panel",
+      "product CTA sections: product image beside heading + action links",
+      "wide photo beside a short centred brand statement (wide-image option)"
+    ],
+    "notSuitableFor": [
+      "three or more equal columns of cards (use a cards variant)",
+      "full-bleed background-image banners (use hero-banner)"
+    ]
+  }
+}

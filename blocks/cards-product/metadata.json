@@ -1,0 +1,69 @@
+{
+  "variantName": "cards-product",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:22.401Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + link + image + text + list"
+  },
+  "contentPattern": {
+    "structure": "per card row: image cell | body cell (optional eyebrow, model name heading, optional price text or spec list, optional description, CTA links)",
+    "buttonCount": 2,
+    "imageCount": 1,
+    "hasDescription": true
+  },
+  "options": [
+    {
+      "class": "alt",
+      "label": "Alt"
+    },
+    {
+      "class": "light",
+      "label": "Light"
+    }
+  ],
+  "memberVariantIds": [
+    "v_69ee710f7055",
+    "v_f2ffaedceb98",
+    "v_bd59c0b18bc6-1",
+    "v_bd59c0b18bc6"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/models/product/2020-boldt",
+      "/models/product/2020-era",
+      "/models/product/2020-minnie",
+      "/models/product/2020-revel",
+      "/models/product/2020-travato",
+      "/models/product/2021-boldt",
+      "/models/product/2021-era",
+      "/models/product/2021-revel",
+      "/models/product/2021-solis",
+      "/models/product/2021-travato",
+      "/index"
+    ],
+    "reuseCount": 136,
+    "lastUsed": "2026-12-03T17:09:09.000Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "RV model / product listing grids",
+      "\"Explore more\" related-model rows",
+      "model cards with fuel/length spec lists",
+      "homepage RV class grid with a closing promo tile (light option)"
+    ],
+    "notSuitableFor": [
+      "dated article teasers",
+      "icon-only callout strips"
+    ]
+  }
+}

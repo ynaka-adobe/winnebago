@@ -1,0 +1,44 @@
+{
+  "variantName": "signup-form",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:48:09.953Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "large",
+    "structure": "heading + text + field + link + button"
+  },
+  "contentPattern": {
+    "structure": "intro column (heading + text) + form column (field rows, consent text with privacy link, Sign Up button); config rows Action, Submit, Success, Error",
+    "fieldCount": 3,
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_4ec6b7177eac"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/technology/winnebago-connect"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-03T02:48:09.953Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "newsletter / product update signups with intro copy"
+    ],
+    "notSuitableFor": [
+      "dealer lookup (use dealer-search)",
+      "forms without intro copy (use web-form)"
+    ]
+  }
+}

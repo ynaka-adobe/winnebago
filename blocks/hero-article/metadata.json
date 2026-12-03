@@ -1,0 +1,41 @@
+{
+  "variantName": "hero-article",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "large",
+    "structure": "image",
+    "purpose": "full-bleed article / product banner image, optionally with an overlaid heading and CTA"
+  },
+  "contentPattern": {
+    "structure": "row 1: background image; optional row 2: heading, text and CTA link overlaid on the image",
+    "buttonCount": 0,
+    "imageCount": 1,
+    "hasDescription": false
+  },
+  "options": [],
+  "memberVariantIds": ["v_fea53edf87ff"],
+  "usage": {
+    "templates": ["product-detail", "article-listing"],
+    "pagesUsing": []
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "full-width banner photo at the top of an article or product page",
+      "image-only page banners with an optional overlay title"
+    ],
+    "notSuitableFor": [
+      "banners with background video (use hero-banner dark-grey-2)",
+      "split image + text layouts (use columns-media)"
+    ]
+  }
+}

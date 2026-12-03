@@ -1,23 +1,75 @@
-/* cards-callouts — horizontal strip of icon + short label items */
-.cards-callouts > ul {
-  list-style: none;
-  margin: 0;
+/* cards-callouts — full-bleed navy band of icon + label callouts
+   (source: Winnebago "shopping tools" strip: Shop Inventory / Compare Models / Previous Models) */
+
+/* the band bleeds to the viewport edge; content box stays at the source 1280px container */
+main > .section > .cards-callouts-wrapper {
+  max-width: 100%;
   padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px 48px;
+  container-type: inline-size;
 }
 
-.cards-callouts > ul > li {
+.cards-callouts {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px 10px;
+  color: rgb(52 57 62);
+}
+
+/* top-level card list (block JS turns rows into ul > li) */
+.cards-callouts ul:has(> li > .cards-callouts-card-body) {
+  position: relative;
+  list-style: none;
+  margin: -20px -10px;
+  padding: 20px 0;
   display: flex;
+  flex-direction: column;
+  background-color: var(--dark-color);
+  isolation: isolate;
+}
+
+/* topographic line texture over the navy */
+.cards-callouts ul:has(> li > .cards-callouts-card-body)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('../footer/footer-background.svg') center / cover no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.cards-callouts li:has(> .cards-callouts-card-body) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 75px 1fr;
   align-items: center;
-  gap: 12px;
+  margin: 0;
+  padding: 39px 28px 43px 10px;
   border: none;
   background-color: transparent;
 }
 
+.cards-callouts li:has(> .cards-callouts-card-body):not(:last-child) {
+  border-bottom: 1px solid rgb(255 255 255);
+}
+
 .cards-callouts .cards-callouts-card-body {
+  margin: 0 0 0 -10px;
+  text-align: center;
+}
+
+.cards-callouts .cards-callouts-card-body p {
   margin: 0;
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 30px;
+  color: rgb(52 57 62);
+}
+
+.cards-callouts .cards-callouts-card-body p:has(> a.button, > .cards-callouts-toggle) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .cards-callouts .cards-callouts-card-body h2,
@@ -32,23 +84,155 @@
 
 .cards-callouts .cards-callouts-card-image {
   line-height: 0;
-  color: var(--brand-yellow);
 }
 
-/* hide empty image cell (source icons are web-component glyphs, not imgs) */
+/* hide empty image cell (icons authored as web-component glyphs, not imgs) */
 .cards-callouts .cards-callouts-card-image:empty {
   display: none;
 }
 
 .cards-callouts .cards-callouts-card-image img {
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
+  width: auto;
+  max-width: 75px;
+  height: 50px;
+}
+
+/* label: source .btn--link (UnitedSans-Black, uppercase, tracked, white) */
+main .cards-callouts .cards-callouts-card-body a.button:any-link,
+main .cards-callouts .cards-callouts-card-body a.button:hover,
+main .cards-callouts .cards-callouts-card-body a.button:focus,
+main .cards-callouts .cards-callouts-toggle,
+main .cards-callouts .cards-callouts-toggle:hover,
+main .cards-callouts .cards-callouts-toggle:focus {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  padding: 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: rgb(255 255 255);
+  font-family: var(--display-font-family);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  overflow-wrap: break-word;
+  cursor: pointer;
+  transition: none;
+}
+
+main .cards-callouts .cards-callouts-card-body a.button:focus-visible,
+main .cards-callouts .cards-callouts-toggle:focus-visible {
+  outline: 2px solid rgb(255 255 255);
+  outline-offset: -4px;
+}
+
+/* the whole callout is clickable, as on the source */
+main .cards-callouts .cards-callouts-card-body a.button::after,
+main .cards-callouts .cards-callouts-toggle::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* disclosure card: label toggles a nested link list (e.g. "Previous Models") */
+.cards-callouts .cards-callouts-card-body p:has(> .cards-callouts-toggle)::after {
+  content: '';
+  flex: 0 0 auto;
+  width: 8px;
+  height: 8px;
+  margin: 0 5px 4px 6px;
+  border-right: 3px solid rgb(255 255 255);
+  border-bottom: 3px solid rgb(255 255 255);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.cards-callouts .cards-callouts-card-body p:has(> .cards-callouts-toggle[aria-expanded='true'])::after {
+  margin-bottom: -2px;
+  transform: rotate(-135deg);
+}
+
+.cards-callouts .cards-callouts-list {
+  position: absolute;
+  top: calc(100% - 24px);
+  left: 50%;
+  z-index: 2;
+  min-width: 240px;
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+  background-color: var(--background-color);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 30%);
+  transform: translateX(-50%);
+  text-align: start;
+}
+
+.cards-callouts .cards-callouts-list[hidden] {
+  display: none;
+}
+
+.cards-callouts .cards-callouts-card-body .cards-callouts-list li {
+  margin: 0;
+}
+
+main .cards-callouts .cards-callouts-list a:any-link {
+  display: block;
+  padding: 8px 16px;
+  color: rgb(52 57 62);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+main .cards-callouts .cards-callouts-list a:hover,
+main .cards-callouts .cards-callouts-list a:focus {
+  color: var(--brand-red);
+  background-color: var(--light-color);
 }
 
 @media (width >= 900px) {
-  .cards-callouts > ul {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
+  /* three equal columns spanning the full band width */
+  .cards-callouts ul:has(> li > .cards-callouts-card-body) {
+    flex-direction: row;
+    width: 100cqw;
+    margin: 0 calc(50% - 50cqw);
+    padding: 0;
+  }
+
+  .cards-callouts {
+    padding: 0;
+  }
+
+  .cards-callouts .cards-callouts-card-body {
+    margin: 0;
+  }
+
+  .cards-callouts li:has(> .cards-callouts-card-body) {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 35px 0 57px;
+  }
+
+  .cards-callouts li:has(> .cards-callouts-card-body):not(:last-child) {
+    border-bottom: 0;
+    border-right: 1px solid rgb(255 255 255);
+  }
+
+  main .cards-callouts .cards-callouts-card-body a.button:any-link,
+  main .cards-callouts .cards-callouts-toggle,
+  main .cards-callouts .cards-callouts-toggle:hover,
+  main .cards-callouts .cards-callouts-toggle:focus {
+    font-size: 20px;
   }
 }

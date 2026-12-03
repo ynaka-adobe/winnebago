@@ -1,0 +1,167 @@
+/* dealer-search: source .dealer-locator-widget__body (computed styles) */
+.dealer-search {
+  padding: 20px 0 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* form: source u-max-width-440-px, centered */
+.dealer-search .dealer-search-form {
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.dealer-search .dealer-search-field {
+  display: block;
+}
+
+.dealer-search .dealer-search-field label {
+  display: inline;
+  position: relative;
+  top: 5px;
+  margin-bottom: 2.5px;
+  color: var(--text-color);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.dealer-search .dealer-search-field input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  height: 53px;
+  margin: 6px 0 0;
+  padding: 0 25px;
+  border: 1px solid rgb(241 242 242);
+  border-bottom: 2px solid var(--brand-navy);
+  border-radius: 0;
+  background-color: var(--background-color);
+  color: #000;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.dealer-search .dealer-search-field input:focus {
+  outline: 2px solid var(--brand-navy);
+  outline-offset: 1px;
+}
+
+/* source submit: btn--secondary-new u-full-width u-no-margin */
+.dealer-search .dealer-search-form button {
+  display: block;
+  width: 100%;
+  margin: 16px 0 0;
+}
+
+.dealer-search .dealer-search-status {
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.dealer-search .dealer-search-status:empty {
+  display: none;
+}
+
+/* results: source #Dealers grid, padding-top--xl, 10px column gutters */
+.dealer-search .dealer-search-results {
+  list-style: none;
+  margin: 0;
+  padding: 70px 10px 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px 20px;
+}
+
+.dealer-search .dealer-search-results:empty {
+  display: none;
+}
+
+/* card: source .js-collapsed-result (u-color-light--bg, round, padding--lg) */
+.dealer-search .dealer-search-result {
+  position: relative;
+  box-sizing: border-box;
+  padding: 19px 39px 20px 70px;
+  border-radius: 8px;
+  background-color: rgb(229 228 229);
+  color: var(--brand-navy);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* map marker (source map-marker-red_full.svg, 25 x 39) */
+.dealer-search .dealer-search-result::before {
+  content: '';
+  position: absolute;
+  top: 19px;
+  left: 23px;
+  width: 25px;
+  height: 39px;
+  background-color: var(--brand-red);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 25 39'%3E%3Cpath d='M12.5 0C5.6 0 0 5.6 0 12.5 0 21.9 12.5 39 12.5 39S25 21.9 25 12.5C25 5.6 19.4 0 12.5 0z'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+.dealer-search .dealer-search-result h3 {
+  margin: 0;
+  color: var(--brand-navy);
+  font-family: var(--display-font-family);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.dealer-search .dealer-search-result address,
+.dealer-search .dealer-search-result .dealer-search-distance {
+  margin: 0;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* links: source "Flying W Service Excellence Dealer" text link */
+.dealer-search .dealer-search-result a:any-link,
+.dealer-search a.dealer-search-locator:any-link {
+  color: var(--brand-navy);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: underline;
+}
+
+.dealer-search .dealer-search-result a:any-link {
+  display: block;
+}
+
+.dealer-search .dealer-search-result a:hover,
+.dealer-search a.dealer-search-locator:hover {
+  color: var(--link-hover-color);
+}
+
+.dealer-search a.dealer-search-locator:any-link {
+  display: table;
+  margin: 16px auto 0;
+}
+
+.dealer-search.is-loading .dealer-search-form button {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@media (width >= 600px) {
+  .dealer-search .dealer-search-results {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width >= 900px) {
+  .dealer-search .dealer-search-results {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

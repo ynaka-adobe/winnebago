@@ -1,0 +1,79 @@
+/* article-filter: source #Block__ArticleListFilters (GoLife category/year dropdowns) */
+
+/* source block: flex row, wraps, no padding */
+.article-filter {
+  padding: 0;
+  color: var(--text-color);
+}
+
+.article-filter .article-filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+/* source .searchDropdown column: flex 1 0 0%, 10px padding, half of the row */
+.article-filter .article-filter-field {
+  display: flex;
+  flex: 1 0 0%;
+  flex-direction: column;
+  box-sizing: border-box;
+  max-width: 50%;
+  padding: 10px;
+}
+
+/* source label is screen-reader only (u-sr-only) */
+.article-filter .article-filter-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* source .dropdown__header: white box, light border, navy underline, red chevron */
+.article-filter select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 51px;
+  margin: 0 0 10px;
+  padding: 14px 48px 14px 22px;
+  border: 1px solid rgb(241 242 242);
+  border-bottom: 2px solid var(--brand-navy);
+  border-radius: 0;
+  background-color: var(--background-color);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5' fill='none' stroke='%23ce0e2d' stroke-width='2.5'/%3E%3C/svg%3E");
+  background-position: right 18px center;
+  background-size: 14px 9px;
+  background-repeat: no-repeat;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+  text-align: left;
+  appearance: none;
+  cursor: pointer;
+}
+
+.article-filter select:focus-visible {
+  outline: 2px solid var(--brand-navy);
+  outline-offset: 2px;
+}
+
+@media (width >= 900px) {
+  .article-filter select {
+    margin: 0;
+  }
+
+  /* source category dropdown (u-margin-left): 10px inset from its column */
+  .article-filter .article-filter-field:first-child select {
+    width: calc(100% - 10px);
+    margin-left: 10px;
+  }
+}

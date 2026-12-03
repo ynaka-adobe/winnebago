@@ -1,0 +1,54 @@
+{
+  "variantName": "photo-mosaic",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:22.452Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image"
+  },
+  "contentPattern": {
+    "structure": "rows of picture cells; every picture becomes a tile in an edge-to-edge grid; optional text cell becomes the preceding tile caption",
+    "buttonCount": 0,
+    "imageCount": 6,
+    "hasDescription": false
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_cead39839920"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/access",
+      "/accessibility",
+      "/all-electric",
+      "/models",
+      "/models/access",
+      "/models/access/15bh",
+      "/models/access/15rb",
+      "/models/access/18dbh",
+      "/models/access/18rk",
+      "/models/access/24rb"
+    ],
+    "reuseCount": 114,
+    "lastUsed": "2026-12-03T02:46:22.459Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "interior / gallery photo mosaics",
+      "edge-to-edge image grids without text"
+    ],
+    "notSuitableFor": [
+      "cards with titles and CTAs",
+      "carousels or lightbox galleries"
+    ]
+  }
+}

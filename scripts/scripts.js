@@ -21,6 +21,7 @@ import {
   loadTarget,
   applyTargetHeroMboxIfConfigured,
 } from './target.js';
+import { describeGenericTextLinks } from './link-context.js';
 
 export { moveInstrumentation } from '../ue/scripts/ue-utils.js';
 
@@ -31,8 +32,11 @@ export { moveInstrumentation } from '../ue/scripts/ue-utils.js';
 function buildHeroBlock(main) {
   const h1 = main.querySelector('h1');
   const picture = main.querySelector('picture');
+  // never steal content that already belongs to an authored block (e.g. hero-banner)
+  const inBlock = (el) => el.closest('main > div > div');
+  if (!h1 || !picture || inBlock(h1) || inBlock(picture)) return;
   // eslint-disable-next-line no-bitwise
-  if (h1 && picture && (h1.compareDocumentPosition(picture) & Node.DOCUMENT_POSITION_PRECEDING)) {
+  if (h1.compareDocumentPosition(picture) & Node.DOCUMENT_POSITION_PRECEDING) {
     const section = document.createElement('div');
     section.append(buildBlock('hero', { elems: [picture, h1] }));
     main.prepend(section);
@@ -139,6 +143,7 @@ export function decorateMain(main) {
   buildAutoBlocks(main);
   decorateSections(main);
   decorateBlocks(main);
+  describeGenericTextLinks(main);
 }
 
 /**

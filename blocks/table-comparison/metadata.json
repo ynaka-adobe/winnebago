@@ -1,0 +1,64 @@
+{
+  "variantName": "table-comparison",
+  "baseBlock": "table",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T02:46:21.218Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "table"
+  },
+  "contentPattern": {
+    "structure": "first row = header cells; following rows = label cell + value cells (rich text, lists, check marks)",
+    "rows": "one per table row",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "options": [
+    {
+      "class": "grey",
+      "label": "Grey"
+    },
+    {
+      "class": "dark",
+      "label": "Dark"
+    }
+  ],
+  "memberVariantIds": [
+    "v_96786fa367fe",
+    "v_665061cb103d",
+    "v_f6c4ef35b8f7"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/lifestyle/winnebagolife/gear/how-to-choose-the-right-tires-for-your-rv",
+      "/lifestyle/winnebagolife/gear/starlink-vs-cellular-internet-for-rvers-staying-connected-on-the-road",
+      "/lifestyle/winnebagolife/showroom/explore-the-winnebago-ekko-series-transit-vs-sprinter-chassis",
+      "/lifestyle/winnebagolife/showroom/new-to-rving-learn-about-the-basics",
+      "/lifestyle/winnebagolife/showroom/top-10-travel-trailer-features-to-add-to-your-towable-rv-wish-list",
+      "/lifestyle/winnebagolife/showroom/why-the-arka-adventure-vehicle-for-backcountry-rving",
+      "/lifestyle/winnebagolife/travel/guide-to-utahs-highway-12-americas-most-scenic-desert-drive",
+      "/models/product/specifications",
+      "/owners/owner-resources/manuals-and-diagrams/supplier-links",
+      "/privacy-policy",
+      "/technology/winnebago-connect"
+    ],
+    "reuseCount": 11
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "tire / product comparison tables in articles",
+      "plan or package comparison grids with check marks"
+    ],
+    "notSuitableFor": [
+      "label/value spec lists (use tabs-specs)",
+      "layout grids (use columns)"
+    ]
+  }
+}

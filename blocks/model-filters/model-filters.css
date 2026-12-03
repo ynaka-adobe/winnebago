@@ -1,0 +1,141 @@
+/* model-filters: navy icon + label tiles (source: Winnebago shopping-tools strip,
+   #Block__ShoppingTools). Link chips navigate; button chips toggle (aria-pressed). */
+
+/* the strip bleeds to the viewport on mobile; source container is 1280px */
+main > .section > .model-filters-wrapper {
+  max-width: 1280px;
+  padding: 0;
+}
+
+.model-filters {
+  color: rgb(52 57 62);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.model-filters .model-filters-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* tile: icon beside the label on mobile */
+.model-filters .model-filters-item {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 135px;
+  margin: 0;
+  padding: 0 10px;
+  background-color: var(--dark-color);
+}
+
+.model-filters .model-filters-item + .model-filters-item {
+  border-top: 1px solid rgb(255 255 255);
+}
+
+/* topographic line texture over the navy */
+.model-filters .model-filters-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('../footer/footer-background.svg') center / cover no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.model-filters .model-filters-icon {
+  flex: none;
+  line-height: 0;
+}
+
+.model-filters .model-filters-icon img {
+  display: block;
+  width: auto;
+  min-width: 50px;
+  max-width: 75px;
+  height: 50px;
+  object-fit: fill;
+}
+
+/* chip label: uppercase letter-spaced display type, stretched over the tile */
+.model-filters .model-filters-chip,
+main .model-filters a.model-filters-chip:any-link {
+  display: inline-block;
+  margin: 0;
+  padding: 16px;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: rgb(255 255 255);
+  font-family: var(--display-font-family);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 5px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  cursor: pointer;
+}
+
+.model-filters .model-filters-chip::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+main .model-filters a.model-filters-chip:hover,
+main .model-filters a.model-filters-chip:focus,
+.model-filters button.model-filters-chip:hover {
+  color: rgb(255 255 255);
+}
+
+.model-filters .model-filters-chip:focus-visible {
+  outline: none;
+}
+
+.model-filters .model-filters-item:has(.model-filters-chip:focus-visible) {
+  outline: 2px solid rgb(255 255 255);
+  outline-offset: -4px;
+}
+
+.model-filters .model-filters-item:has(.model-filters-chip[aria-pressed='true']) {
+  outline: 2px solid var(--brand-red);
+  outline-offset: -2px;
+}
+
+@media (width >= 900px) {
+  .model-filters .model-filters-list {
+    flex-flow: row wrap;
+    justify-content: center;
+  }
+
+  /* tile: icon stacked above the label */
+  .model-filters .model-filters-item {
+    flex: 0 1 480px;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 24px;
+    min-height: 0;
+    padding: 35px 10px 57px;
+  }
+
+  .model-filters .model-filters-item + .model-filters-item {
+    border-top: 0;
+    border-left: 1px solid rgb(255 255 255);
+  }
+
+  .model-filters .model-filters-chip,
+  main .model-filters a.model-filters-chip:any-link {
+    font-size: 20px;
+  }
+}

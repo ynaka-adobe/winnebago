@@ -1,0 +1,41 @@
+{
+  "variantName": "carousel-feature",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-03T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "medium",
+    "structure": "button + image + heading + text",
+    "purpose": "scrolling row of product feature cards (image, heading, description) with prev/next arrows"
+  },
+  "contentPattern": {
+    "structure": "one row per slide: cell 1 image; cell 2 heading + description paragraphs (optional footnote/link)",
+    "buttonCount": 2,
+    "imageCount": 1,
+    "hasDescription": true
+  },
+  "options": [],
+  "memberVariantIds": ["v_408694e06d29"],
+  "usage": {
+    "templates": ["product-detail"],
+    "pagesUsing": []
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product feature highlights shown 3-up with horizontal scrolling",
+      "image + heading + description cards that exceed one row"
+    ],
+    "notSuitableFor": [
+      "full-width hero slideshows",
+      "static card grids that never scroll (use a cards variant)"
+    ]
+  }
+}

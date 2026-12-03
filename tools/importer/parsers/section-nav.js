@@ -1,0 +1,96 @@
+/* eslint-disable */
+/* global WebImporter */
+
+/**
+ * section-nav parser.
+ * Block contract (blocks/section-nav/README.md): one link per row; bold or
+ * current-page link is active; plain-text rows are a fallback when no links.
+ * Sources: div.ClassPageOverview-link-container (a.btn--link-new), product
+ * link rows (grid__cell a[href*="/models/product/"]), and other catalog
+ * instances whose links may wrap only an image.
+ */
+import columnsMediaParser from './columns-media.js';
+
+const ORIGIN = 'https://www.winnebago.com';
+
+function absUrl(href) {
+  if (!href) return '';
+  try {
+    return new URL(href, ORIGIN).href;
+  } catch (e) {
+    return href;
+  }
+}
+
+function linkLabel(a) {
+  const text = (a.textContent || '').replace(/\s+/g, ' ').trim();
+  if (text) return text;
+  const aria = (a.getAttribute('aria-label') || '').trim();
+  if (aria) return aria;
+  const img = a.querySelector('img[alt]');
+  if (img && img.getAttribute('alt').trim()) return img.getAttribute('alt').trim();
+  return (a.getAttribute('title') || '').trim();
+}
+
+export default function parse(element, ctx) {
+  const { document } = ctx;
+  // The catalog also filed image + text feature panels (gowhereyoufeel's model features)
+  // under section-nav. A panel with a photo and a real paragraph is a columns-media block.
+  const hasPhoto = element.querySelector('img, picture');
+  const hasCopy = Array.from(element.querySelectorAll('p')).some((p) => (p.textContent || '').trim().length > 60);
+  if (hasPhoto && hasCopy) {
+    columnsMediaParser(element, ctx);
+    return;
+  }
+  const cells = [];
+  const seen = new Set();
+
+  const anchors = Array.from(element.querySelectorAll('a[href]'))
+    .filter((a) => !a.closest('[aria-hidden="true"]') || linkLabel(a));
+
+  anchors.forEach((a) => {
+    const rawHref = a.getAttribute('href') || '';
+    if (!rawHref || /^(javascript:|mailto:|tel:)/i.test(rawHref)) return;
+    const label = linkLabel(a);
+    if (!label) return;
+    const href = rawHref.startsWith('#') ? rawHref : absUrl(rawHref);
+    const key = `${href}|${label}`;
+    if (seen.has(href) || seen.has(key)) return;
+    seen.add(href);
+    seen.add(key);
+
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = label;
+    const isActive = a.closest('strong, b') || a.querySelector('strong, b')
+      || a.getAttribute('aria-current') || /\b(active|is-active|current)\b/.test(a.className || '');
+    if (isActive) {
+      const strong = document.createElement('strong');
+      strong.append(link);
+      cells.push([strong]);
+    } else {
+      cells.push([link]);
+    }
+  });
+
+  // Fallback: plain-text rows (no links) from headings/paragraphs.
+  if (!cells.length) {
+    Array.from(element.querySelectorAll('h1, h2, h3, h4, h5, h6, p, li'))
+      .map((el) => (el.textContent || '').replace(/\s+/g, ' ').trim())
+      .filter(Boolean)
+      .forEach((text) => {
+        if (seen.has(text)) return;
+        seen.add(text);
+        const p = document.createElement('p');
+        p.textContent = text;
+        cells.push([p]);
+      });
+  }
+
+  // Nothing to navigate to (the source renders its links with script): leave the element
+  // as page content rather than writing an empty section-nav block over it.
+  if (!cells.length) return;
+
+  const block = WebImporter.Blocks.createBlock(document, { name: 'section-nav', cells });
+  element.replaceWith(block);
+}
