@@ -26,6 +26,13 @@ async function fetchNav() {
   doc.querySelectorAll('source[srcset]').forEach((source) => {
     source.setAttribute('srcset', new URL(source.getAttribute('srcset'), resp.url).href);
   });
+  // Document Authoring serves the nav with each list item's content wrapped in <p> and each
+  // image as a <picture>. Normalize to the authored shape (li > a / img) the menu builder reads.
+  doc.querySelectorAll('picture').forEach((picture) => {
+    const img = picture.querySelector('img');
+    if (img) picture.replaceWith(img);
+  });
+  doc.querySelectorAll('li > p').forEach((p) => p.replaceWith(...p.childNodes));
   return doc.body;
 }
 
