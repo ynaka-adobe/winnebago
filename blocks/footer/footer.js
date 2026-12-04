@@ -13,13 +13,13 @@
  */
 
 /**
- * Fetches the footer fragment. Metadata-independent: /content first
- * (local preview), then the site root (DA / EDS).
+ * Fetches the footer fragment. Metadata-independent: site root first
+ * (DA / EDS), then /content (file-based preview).
  * @returns {Promise<{html: string, url: string}|null>}
  */
 async function fetchFragment() {
-  let resp = await fetch('/content/footer.plain.html');
-  if (!resp.ok) resp = await fetch('/footer.plain.html');
+  let resp = await fetch('/footer.plain.html');
+  if (!resp.ok) resp = await fetch('/content/footer.plain.html');
   if (!resp.ok) return null;
   return { html: await resp.text(), url: resp.url };
 }

@@ -9,6 +9,9 @@ const FIELDS = [
   ['currency', 'Price currency'],
 ];
 const PAGE_SIZE = 12;
+const CARD_IMAGE_SIZES = '(min-width: 1400px) 339px, (min-width: 1250px) calc((100vw - 383px) / 3), (min-width: 900px) calc(50vw - 178.5px), (min-width: 600px) calc(50vw - 42px), calc(100vw - 34px)';
+const DETAIL_IMAGE_SIZES = '(min-width: 1456px) 819px, (min-width: 900px) calc(60vw - 55.2px), calc(100vw - 56px)';
+const CONTACT_IMAGE_SIZES = '(min-width: 1200px) 384px, (min-width: 700px) calc(40vw - 96.8px), calc(100vw - 122px)';
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -44,14 +47,24 @@ function field(name, label, options) {
   return wrapper;
 }
 
-function photo(vehicle, index = 0) {
+function photo(vehicle, index = 0, sizes = CARD_IMAGE_SIZES) {
   const wrapper = el('div', 'inventory-photo');
   if (!vehicle.images[index]) {
     wrapper.append(el('span', '', 'Vehicle photo unavailable'));
     return wrapper;
   }
   const image = el('img');
-  image.src = vehicle.images[index];
+  const url = new URL(vehicle.images[index]);
+  url.searchParams.set('width', '800');
+  url.searchParams.set('format', 'webply');
+  url.searchParams.set('optimize', 'medium');
+  image.sizes = sizes;
+  image.srcset = [320, 480, 640, 720, 960, 1280, 1600].map((width) => {
+    url.searchParams.set('width', width);
+    return `${url.href} ${width}w`;
+  }).join(', ');
+  url.searchParams.set('width', '800');
+  image.src = url.href;
   image.alt = `${vehicle.title} - photo ${index + 1}`;
   image.loading = 'lazy';
   image.width = 800;
@@ -111,7 +124,7 @@ function showDealerContact(vehicle, trigger) {
   tabs.setAttribute('aria-orientation', 'vertical');
   const main = el('div', 'inventory-contact-main');
   const summary = el('div', 'inventory-contact-vehicle');
-  const image = photo(vehicle);
+  const image = photo(vehicle, 0, CONTACT_IMAGE_SIZES);
   const img = image.querySelector('img');
   if (img) img.loading = 'eager';
   const heading = el('div');
@@ -211,7 +224,7 @@ function renderCard(vehicle, location) {
   imageLink.append(photo(vehicle));
   const body = el('div', 'inventory-card-body');
   body.append(el('p', 'inventory-eyebrow', `${vehicle.condition} / ${vehicle.vehicleClass}`));
-  const heading = el('h3');
+  const heading = el('h2');
   heading.append(link(vehicle.title, detailURL(vehicle.id)));
   const distance = distanceMiles(location, vehicle);
   body.append(
@@ -237,7 +250,7 @@ function renderDetail(block, vehicle) {
   const layout = el('div', 'inventory-detail-layout');
   const gallery = el('section', 'inventory-gallery');
   gallery.setAttribute('aria-label', 'Vehicle photos');
-  const mainPhoto = photo(vehicle);
+  const mainPhoto = photo(vehicle, 0, DETAIL_IMAGE_SIZES);
   const mainImage = mainPhoto.querySelector('img');
   if (mainImage) mainImage.loading = 'eager';
   gallery.append(mainPhoto);
@@ -245,7 +258,7 @@ function renderDetail(block, vehicle) {
     const thumbs = el('div', 'inventory-thumbnails');
     vehicle.images.forEach((image, index) => {
       const thumb = button(`Photo ${index + 1}`, () => {
-        gallery.firstElementChild.replaceWith(photo(vehicle, index));
+        gallery.firstElementChild.replaceWith(photo(vehicle, index, DETAIL_IMAGE_SIZES));
         [...thumbs.children].forEach((node) => node.setAttribute('aria-pressed', String(node === thumb)));
       });
       thumb.setAttribute('aria-pressed', String(index === 0));
@@ -396,8 +409,6 @@ async function renderListing(block, vehicles) {
   pagination.setAttribute('aria-label', 'Inventory pages');
   results.append(resultBar, grid, empty, pagination);
   layout.append(filters, results);
-  block.append(toolbar, caveat(vehicles), layout, pricingNote());
-
   function update(resetPage = true) {
     if (resetPage) page = 1;
     price.disabled = !currency.value;
@@ -534,20 +545,10 @@ async function renderListing(block, vehicles) {
   filters.addEventListener('change', () => update());
   sort.addEventListener('change', () => update());
   await searchZIP(true);
+  block.append(toolbar, caveat(vehicles), layout, pricingNote());
 }
 
-export default async function decorate(block) {
-  block.replaceChildren();
-  const local = localInventoryURL(window.location.href, window.location.href);
-  window.history.replaceState(null, '', local);
-  const vehicle = new URLSearchParams(window.location.search).get('vehicle');
-  const hero = el('div', 'inventory-hero');
-  hero.append(el('h1', '', 'Shop Inventory'), el('p', '', 'Find RVs in stock near you, get a quote or schedule a viewing'));
-  if (!vehicle) block.append(hero);
-  const status = el('p', 'inventory-status', vehicle ? 'Loading vehicle details...' : 'Loading dealer inventory...');
-  status.setAttribute('role', 'status');
-  block.append(status);
-  block.setAttribute('aria-busy', 'true');
+async function loadContent(block, status, vehicle, retry) {
   try {
     if (vehicle !== null) {
       if (!VEHICLE_ID.test(vehicle)) throw new Error('Invalid vehicle identifier.');
@@ -560,7 +561,7 @@ export default async function decorate(block) {
     status.textContent = `${error.message} Please retry or return to the local inventory.`;
     status.setAttribute('role', 'alert');
     block.append(
-      button('Try Again', () => decorate(block)),
+      button('Try Again', retry),
       link('Browse inventory', '/inventory', 'inventory-back'),
     );
     if (vehicle) {
@@ -571,4 +572,22 @@ export default async function decorate(block) {
   } finally {
     block.setAttribute('aria-busy', 'false');
   }
+}
+
+export default function decorate(block) {
+  block.replaceChildren();
+  const local = localInventoryURL(window.location.href, window.location.href);
+  window.history.replaceState(null, '', local);
+  const vehicle = new URLSearchParams(window.location.search).get('vehicle');
+  if (vehicle === null) {
+    const hero = el('div', 'inventory-hero');
+    hero.append(el('h1', '', 'Shop Inventory'), el('p', '', 'Find RVs in stock near you, get a quote or schedule a viewing'));
+    block.append(hero);
+  }
+  const status = el('p', 'inventory-status', vehicle === null ? 'Loading dealer inventory...' : 'Loading vehicle details...');
+  status.setAttribute('role', 'status');
+  block.append(status);
+  block.setAttribute('aria-busy', 'true');
+  // EDS can reveal the styled shell without waiting for every vehicle and the ZIP lookup.
+  loadContent(block, status, vehicle, () => decorate(block));
 }

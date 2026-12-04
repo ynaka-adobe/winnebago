@@ -10,12 +10,12 @@ const ICONS = {
 
 /**
  * Fetches the nav fragment. Metadata-independent dual fetch:
- * /content/nav.plain.html (local preview) first, then /nav.plain.html (DA/EDS).
+ * /nav.plain.html (DA/EDS) first, then /content/nav.plain.html (file-based preview).
  * @returns {Promise<Element|null>} container holding the fragment sections
  */
 async function fetchNav() {
-  let resp = await fetch('/content/nav.plain.html');
-  if (!resp.ok) resp = await fetch('/nav.plain.html');
+  let resp = await fetch('/nav.plain.html');
+  if (!resp.ok) resp = await fetch('/content/nav.plain.html');
   if (!resp.ok) return null;
   const html = await resp.text();
   const doc = new DOMParser().parseFromString(html, 'text/html');

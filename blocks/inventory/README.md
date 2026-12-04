@@ -40,6 +40,10 @@ delivered record URL, never Parker or the original image host. Only same-origin
 scoped media and HTTPS `www.winnebago.com` inquiry links are accepted.
 Descriptions render as text, not executable HTML. An absent/failed photo shows
 a placeholder; an absent/zero/invalid price says to contact the dealer.
+Vehicle images use the existing EDS `width`, `format=webply` and `optimize=medium`
+delivery parameters, verified on the live catalog proxy. Responsive `srcset` and
+context-specific `sizes` cover cards, the detail gallery and the contact preview.
+Keep their sizes in sync with the corresponding CSS grid widths.
 
 The one-time import contains 66 new vehicles (64 ARKA and 2 Vista); it is not
 national coverage or used inventory. The UI discloses this and the source
@@ -117,6 +121,20 @@ an immediate CSS background, not lazy-loaded. Encoded with `cwebp -q 87 -m 6
 -sharp_yuv -metadata icc` (plus `-resize 960 0` for mobile).
 The JPEG is retained only as the encoding source, not a rendered fallback:
 the EDS `width`/`format` optimization query does not transform this Git asset.
+
+The published shared `head.html` preloads the matching hero at high priority on
+listing URLs only, not on detail, home or model pages. The block returns its
+styled loading shell immediately; `aria-busy="false"` signals completed vehicle
+and ZIP loading. Initial filters/results are inserted together after location
+resolution, and the shell reserves a viewport so the footer cannot flash above
+pending results. Inventory pages discover the existing swap fonts during eager
+loading rather than after all records. The critical brand stylesheet is
+preloaded, not deferred: its original import remains the single application
+point, preserving cascade, no-JS styling and compatibility with cached heads.
+Listing pages also preconnect anonymously to the existing ZIP service; this
+opens a connection only, without ZIP, vehicle data or credentials in the hint.
+Shared nav/footer loaders try their existing DA root routes first, retaining
+the `/content` fallback for file-based previews without a routine live 404.
 
 Deployment requires separate approval: integrate any new remote EMA changes
 without overwriting them, push code through existing Code Sync, upload only

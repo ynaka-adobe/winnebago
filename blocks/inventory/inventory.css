@@ -11,6 +11,7 @@ main .section > .inventory-wrapper {
 .inventory {
   --inventory-border: #d7d9db;
 
+  min-height: calc(100vh - var(--header-height));
   font-size: 16px;
 }
 
@@ -239,7 +240,7 @@ main .section > .inventory-wrapper {
   text-transform: uppercase;
 }
 
-.inventory .inventory-card h3 {
+.inventory .inventory-card h2 {
   margin: 0 0 12px;
   font-size: 27px;
 }
