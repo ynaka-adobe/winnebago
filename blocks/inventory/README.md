@@ -131,8 +131,6 @@ pending results. Inventory pages discover the existing swap fonts during eager
 loading rather than after all records. The critical brand stylesheet is
 preloaded, not deferred: its original import remains the single application
 point, preserving cascade, no-JS styling and compatibility with cached heads.
-Listing pages also preconnect anonymously to the existing ZIP service; this
-opens a connection only, without ZIP, vehicle data or credentials in the hint.
 Shared nav/footer loaders try their existing DA root routes first, retaining
 the `/content` fallback for file-based previews without a routine live 404.
 

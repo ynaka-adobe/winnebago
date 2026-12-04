@@ -81,11 +81,7 @@
     if (matchMedia('(width < 600px)').matches) {
       image.imageSrcset = '/blocks/inventory/inventory-hero-mobile.webp 1x, /blocks/inventory/inventory-hero.webp 2x';
     }
-    const locationService = document.createElement('link');
-    locationService.rel = 'preconnect';
-    locationService.href = 'https://api.zippopotam.us';
-    locationService.crossOrigin = 'anonymous';
-    document.head.append(image, locationService);
+    document.head.append(image);
   })();
 </script>
 <script nonce="aem" src="/scripts/aem.js" type="module"></script>
