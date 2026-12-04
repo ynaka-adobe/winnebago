@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/why-we-choose-koa-campgrounds-again-again",
+  "path": "lifestyle/winnebagolife/travel/why-we-choose-koa-campgrounds-again-again",
+  "timestamp": "2026-12-04T07:49:44.515Z",
+  "title": "Why We Choose KOA Campgrounds Again & Again - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/be-sure-to-wear-some-flowers-in-your-hair",
+  "path": "lifestyle/winnebagolife/travel/be-sure-to-wear-some-flowers-in-your-hair",
+  "timestamp": "2026-12-04T08:18:24.797Z",
+  "title": "Be Sure to Wear Some Flowers in Your Hair - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/tour-the-new-winnebago-sunflyer-24gg-learn-more-about-its-smart-features",
+  "path": "lifestyle/winnebagolife/showroom/tour-the-new-winnebago-sunflyer-24gg-learn-more-about-its-smart-features",
+  "timestamp": "2026-12-04T08:13:00.079Z",
+  "title": "Tour the New Winnebago Sunflyer 24GG",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

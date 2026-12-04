@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/recall-display?filename=26V-052+Fed+Tag+Missing+the+GAWR&parent=Recalls",
+  "path": "owners/owner-resources/recall-display/26v-052-fed-tag-missing-the-gawr",
+  "timestamp": "2026-12-04T06:01:31.491Z",
+  "title": "Recall Display - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

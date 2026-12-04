@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/pleasureland-rv-becomes-first-dealer-to-receive-winnebagos-prestigious-flying-w-award-38-years-in-a-row",
+  "path": "news/pleasureland-rv-becomes-first-dealer-to-receive-winnebagos-prestigious-flying-w-award-38-years-in-a-row",
+  "timestamp": "2026-12-04T07:50:28.976Z",
+  "title": "PleasureLand RV Becomes First Dealer to Receive Winnebago’s Prestigious Flying W Award 38 Years in a Row",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

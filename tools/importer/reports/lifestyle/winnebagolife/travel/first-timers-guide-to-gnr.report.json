@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/first-timers-guide-to-gnr",
   "path": "lifestyle/winnebagolife/travel/first-timers-guide-to-gnr",
-  "timestamp": "2026-12-04T04:42:22.023Z",
+  "timestamp": "2026-12-04T07:40:38.368Z",
   "title": "First-Timer's Guide to GNR - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

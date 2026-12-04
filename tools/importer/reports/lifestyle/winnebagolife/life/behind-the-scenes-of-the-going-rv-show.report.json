@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/behind-the-scenes-of-the-going-rv-show",
+  "path": "lifestyle/winnebagolife/life/behind-the-scenes-of-the-going-rv-show",
+  "timestamp": "2026-12-04T07:53:16.277Z",
+  "title": "Behind the Scenes of the Going RV Show - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

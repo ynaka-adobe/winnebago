@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/home-is-where-you-park-it",
+  "path": "lifestyle/winnebagolife/life/home-is-where-you-park-it",
+  "timestamp": "2026-12-04T07:56:35.178Z",
+  "title": "Home is where you park it. - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

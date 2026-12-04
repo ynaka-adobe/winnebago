@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/why-are-rvers-so-happy",
+  "path": "lifestyle/winnebagolife/life/why-are-rvers-so-happy",
+  "timestamp": "2026-12-04T08:05:59.465Z",
+  "title": "Why are RVers So Happy? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

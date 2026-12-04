@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/looking-back-our-first-winnebago-year",
+  "path": "lifestyle/winnebagolife/life/looking-back-our-first-winnebago-year",
+  "timestamp": "2026-12-04T07:58:30.114Z",
+  "title": "Looking back: our first Winnebago year",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

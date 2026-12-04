@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/view-navion/24t",
+  "path": "models/view-navion/24t",
+  "timestamp": "2026-12-04T05:51:54.542Z",
+  "title": "Winnebago View & Navion 24T | Class C Motorhomes",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/view-navion/24t/exterior",
+    "fragments/gallery/models/view-navion/24t/interior",
+    "fragments/gallery/models/view-navion/24t/video",
+    "fragments/gallery/models/view-navion/24t/360"
+  ],
+  "importScript": "94644fe54025"
+}

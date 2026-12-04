@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/revel-series/revel",
+  "path": "models/revel-series/revel",
+  "timestamp": "2026-12-04T06:23:49.816Z",
+  "title": "Winnebago Revel | AWD Off-Grid Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/revel-series/revel/exterior",
+    "fragments/gallery/models/revel-series/revel/interior",
+    "fragments/gallery/models/revel-series/revel/video"
+  ],
+  "importScript": "ce51e9369224"
+}

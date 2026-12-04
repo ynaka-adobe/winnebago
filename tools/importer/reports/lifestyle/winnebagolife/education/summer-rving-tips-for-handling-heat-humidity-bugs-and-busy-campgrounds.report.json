@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/summer-rving-tips-for-handling-heat-humidity-bugs-and-busy-campgrounds",
+  "path": "lifestyle/winnebagolife/education/summer-rving-tips-for-handling-heat-humidity-bugs-and-busy-campgrounds",
+  "timestamp": "2026-12-04T07:42:45.929Z",
+  "title": "Summer RVing Tips - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

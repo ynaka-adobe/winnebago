@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/rv-tire-care-maintenance-replacement",
+  "path": "lifestyle/winnebagolife/education/rv-tire-care-maintenance-replacement",
+  "timestamp": "2026-12-04T07:42:34.235Z",
+  "title": "RV Tire Care, Maintenance & Replacement Guide - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/oh-the-via",
+  "path": "lifestyle/winnebagolife/showroom/oh-the-via",
+  "timestamp": "2026-12-04T08:10:30.724Z",
+  "title": "Oh the Via! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

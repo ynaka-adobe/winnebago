@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/home-on-the-road-a-decade-of-full-time-rving",
+  "path": "lifestyle/winnebagolife/life/home-on-the-road-a-decade-of-full-time-rving",
+  "timestamp": "2026-12-04T07:56:37.750Z",
+  "title": "Home on the Road: A Decade of Full-Time RVing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

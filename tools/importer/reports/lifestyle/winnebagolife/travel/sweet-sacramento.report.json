@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/sweet-sacramento",
+  "path": "lifestyle/winnebagolife/travel/sweet-sacramento",
+  "timestamp": "2026-12-04T07:46:18.269Z",
+  "title": "Sweet Sacramento - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

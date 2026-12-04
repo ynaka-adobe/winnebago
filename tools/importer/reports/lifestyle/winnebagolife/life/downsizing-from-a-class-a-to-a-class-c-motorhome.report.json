@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/downsizing-from-a-class-a-to-a-class-c-motorhome",
+  "path": "lifestyle/winnebagolife/life/downsizing-from-a-class-a-to-a-class-c-motorhome",
+  "timestamp": "2026-12-04T07:54:52.880Z",
+  "title": "Downsizing from a Class A to a Class C Motorhome - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

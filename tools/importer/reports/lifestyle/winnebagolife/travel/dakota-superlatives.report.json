@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/dakota-superlatives",
   "path": "lifestyle/winnebagolife/travel/dakota-superlatives",
-  "timestamp": "2026-12-04T04:40:15.127Z",
+  "timestamp": "2026-12-04T07:38:53.213Z",
   "title": "Dakota Superlatives - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

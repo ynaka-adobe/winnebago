@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/weekend-warrior-packing-checklist-for-rvers",
+  "path": "lifestyle/winnebagolife/travel/weekend-warrior-packing-checklist-for-rvers",
+  "timestamp": "2026-12-04T07:48:59.432Z",
+  "title": "Weekend Warrior Packing Checklist for RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

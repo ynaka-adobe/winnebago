@@ -145,6 +145,84 @@ main .section .embed-media-wrapper:has(.embed-media.player) {
   content: none;
 }
 
+/* option: card - video library card (source div.video-library__video): 520px grey card,
+   13:8 poster with a white play glyph and black duration badge, title | date + views row,
+   3-line description */
+.embed-media.card {
+  max-width: 520px;
+  margin: 0;
+  background-color: rgb(241 242 242);
+  color: var(--text-color);
+}
+
+.embed-media.card .embed-media-stage {
+  aspect-ratio: 13 / 8;
+}
+
+.embed-media.card .embed-media-play {
+  width: 53px;
+  height: 60px;
+  border-radius: 0;
+  background: none;
+}
+
+.embed-media.card .embed-media-play::after {
+  left: 50%;
+  border-top-width: 30px;
+  border-bottom-width: 30px;
+  border-left-width: 52px;
+}
+
+.embed-media.card .embed-media-caption {
+  right: 5px;
+  bottom: 5px;
+}
+
+.embed-media.card .embed-media-caption > * {
+  border-radius: 3px;
+  padding: 1px 7px;
+  background-color: #000;
+  color: rgb(241 242 242);
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.embed-media.card .embed-media-card-body {
+  padding: 15px;
+}
+
+.embed-media.card .embed-media-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.embed-media.card .embed-media-card-title {
+  max-width: 60%;
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 22px;
+}
+
+.embed-media.card .embed-media-card-meta p,
+.embed-media.card .embed-media-card-description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.embed-media.card .embed-media-card-description {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
 @media (width >= 900px) {
   .embed-media.player .embed-media-stage {
     width: 100%;

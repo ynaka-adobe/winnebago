@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-rvers-guide-to-fall-foliage-in-eastern-canada",
+  "path": "lifestyle/winnebagolife/travel/the-rvers-guide-to-fall-foliage-in-eastern-canada",
+  "timestamp": "2026-12-04T07:47:31.238Z",
+  "title": "The RVer's Guide to Fall Foliage in Eastern Canada - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

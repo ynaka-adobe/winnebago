@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-more-the-merrier-in-the-new-winnebago-adventurer",
+  "path": "lifestyle/winnebagolife/showroom/the-more-the-merrier-in-the-new-winnebago-adventurer",
+  "timestamp": "2026-12-04T08:12:10.959Z",
+  "title": "The More the Merrier in the New Winnebago Adventurer",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-wednesday-in-new-orleans",
+  "path": "lifestyle/winnebagolife/travel/a-wednesday-in-new-orleans",
+  "timestamp": "2026-12-04T08:17:26.173Z",
+  "title": "A Wednesday in New Orleans - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

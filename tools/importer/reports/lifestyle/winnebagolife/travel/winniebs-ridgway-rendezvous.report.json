@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/winniebs-ridgway-rendezvous",
+  "path": "lifestyle/winnebagolife/travel/winniebs-ridgway-rendezvous",
+  "timestamp": "2026-12-04T07:50:02.282Z",
+  "title": "WinnieBs Ridgway Rendezvous - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

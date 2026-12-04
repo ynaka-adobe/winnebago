@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/how-to-travel-without-campground-reservations-in-an-rv",
+  "path": "lifestyle/winnebagolife/education/how-to-travel-without-campground-reservations-in-an-rv",
+  "timestamp": "2026-12-04T07:41:35.676Z",
+  "title": "How to Travel Without Campground Reservations in an RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

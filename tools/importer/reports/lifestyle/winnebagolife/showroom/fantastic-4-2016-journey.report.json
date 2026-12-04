@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/fantastic-4-2016-journey",
+  "path": "lifestyle/winnebagolife/showroom/fantastic-4-2016-journey",
+  "timestamp": "2026-12-04T08:09:03.603Z",
+  "title": "Fantastic 4: 2016 Journey - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

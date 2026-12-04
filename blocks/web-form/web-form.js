@@ -164,7 +164,42 @@ export function buildForm({ config, rows }, prefix) {
   return form;
 }
 
+/**
+ * Layout classes from the authored shape (no extra options to author):
+ *  - web-form-comment: the only visible field is a textarea (article "Leave a Comment" form):
+ *    static label above a tall textarea, red submit pill on the right.
+ *  - web-form-search: a single visible text field and no content rows (video library search):
+ *    one bar with the label visually hidden and an icon submit button inside its right edge.
+ */
+function layoutOf({ rows }) {
+  const visible = rows.filter((r) => r.kind === 'field' && r.type !== 'hidden');
+  const hasContent = rows.some((r) => r.kind === 'content');
+  if (visible.length !== 1) return '';
+  if (visible[0].type === 'textarea') return 'comment';
+  if (visible[0].type === 'text' && !hasContent) return 'search';
+  return '';
+}
+
 export default function decorate(block) {
   const parsed = parseRows(block);
-  block.replaceChildren(buildForm(parsed, 'web-form'));
+  const layout = layoutOf(parsed);
+  const form = buildForm(parsed, 'web-form');
+  if (layout) block.classList.add(`web-form-${layout}`);
+  if (layout === 'comment') {
+    // the source shows the required comment label without an asterisk
+    form.querySelectorAll('.web-form-field-textarea label').forEach((label) => {
+      label.textContent = label.textContent.replace(/\s*\*\s*$/, '');
+    });
+  }
+  if (layout === 'search') {
+    const input = form.querySelector('.web-form-field input');
+    const label = form.querySelector('.web-form-field label');
+    const button = form.querySelector('.web-form-actions .button');
+    if (input && label) {
+      const text = label.textContent.trim();
+      input.placeholder = `${text.charAt(0).toUpperCase()}${text.slice(1)}...`;
+    }
+    if (button) button.setAttribute('aria-label', button.textContent.trim());
+  }
+  block.replaceChildren(form);
 }

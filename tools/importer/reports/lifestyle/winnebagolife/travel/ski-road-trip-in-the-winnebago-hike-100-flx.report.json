@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/ski-road-trip-in-the-winnebago-hike-100-flx",
+  "path": "lifestyle/winnebagolife/travel/ski-road-trip-in-the-winnebago-hike-100-flx",
+  "timestamp": "2026-12-04T07:45:59.403Z",
+  "title": "Ski Road Trip in the Winnebago HIKE 100 FLX",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

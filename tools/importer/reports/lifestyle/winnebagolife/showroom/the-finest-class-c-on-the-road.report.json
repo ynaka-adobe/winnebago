@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-finest-class-c-on-the-road",
+  "path": "lifestyle/winnebagolife/showroom/the-finest-class-c-on-the-road",
+  "timestamp": "2026-12-04T08:11:54.549Z",
+  "title": "The Finest Class C on the Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

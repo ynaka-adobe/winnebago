@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/tour-the-2014-forza",
+  "path": "lifestyle/winnebagolife/showroom/tour-the-2014-forza",
+  "timestamp": "2026-12-04T08:12:56.909Z",
+  "title": "Tour the 2014 Forza - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

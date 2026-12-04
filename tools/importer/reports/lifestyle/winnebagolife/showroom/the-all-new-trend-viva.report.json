@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-all-new-trend-viva",
+  "path": "lifestyle/winnebagolife/showroom/the-all-new-trend-viva",
+  "timestamp": "2026-12-04T08:11:42.306Z",
+  "title": "The All-New Trend & Viva! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

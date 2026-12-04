@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/7-standout-features-in-the-new-winnebago-thrive-travel-trailer",
+  "path": "lifestyle/winnebagolife/showroom/7-standout-features-in-the-new-winnebago-thrive-travel-trailer",
+  "timestamp": "2026-12-04T08:07:23.819Z",
+  "title": "7 Standout Features in the NEW Winnebago Thrive",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

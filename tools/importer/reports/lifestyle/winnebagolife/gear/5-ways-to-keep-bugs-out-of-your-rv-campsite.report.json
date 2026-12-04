@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/5-ways-to-keep-bugs-out-of-your-rv-campsite",
+  "path": "lifestyle/winnebagolife/gear/5-ways-to-keep-bugs-out-of-your-rv-campsite",
+  "timestamp": "2026-12-04T07:44:06.160Z",
+  "title": "5 Ways to Keep Bugs Out of Your RV & Campsite - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

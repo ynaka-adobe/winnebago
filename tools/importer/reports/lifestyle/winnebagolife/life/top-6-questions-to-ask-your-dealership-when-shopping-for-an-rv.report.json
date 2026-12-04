@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/top-6-questions-to-ask-your-dealership-when-shopping-for-an-rv",
+  "path": "lifestyle/winnebagolife/life/top-6-questions-to-ask-your-dealership-when-shopping-for-an-rv",
+  "timestamp": "2026-12-04T08:04:43.458Z",
+  "title": "Top 6 Questions to Ask Your Dealership When Shopping for an RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

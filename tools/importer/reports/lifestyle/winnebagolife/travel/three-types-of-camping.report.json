@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/three-types-of-camping",
+  "path": "lifestyle/winnebagolife/travel/three-types-of-camping",
+  "timestamp": "2026-12-04T07:47:48.148Z",
+  "title": "Three Types of Camping - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

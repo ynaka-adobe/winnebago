@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/holiday-gift-guide-for-traveling-dogs",
+  "path": "lifestyle/winnebagolife/life/holiday-gift-guide-for-traveling-dogs",
+  "timestamp": "2026-12-04T07:56:32.323Z",
+  "title": "Holiday Gift Guide for Traveling Dogs - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

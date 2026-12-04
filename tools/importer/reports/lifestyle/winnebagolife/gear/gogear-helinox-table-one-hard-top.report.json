@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gogear-helinox-table-one-hard-top",
+  "path": "lifestyle/winnebagolife/gear/gogear-helinox-table-one-hard-top",
+  "timestamp": "2026-12-04T07:45:55.763Z",
+  "title": "GoGear: Helinox Table One Hard Top - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

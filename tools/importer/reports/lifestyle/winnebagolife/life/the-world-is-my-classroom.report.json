@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-world-is-my-classroom",
+  "path": "lifestyle/winnebagolife/life/the-world-is-my-classroom",
+  "timestamp": "2026-12-04T08:04:04.666Z",
+  "title": "The World is My Classroom - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

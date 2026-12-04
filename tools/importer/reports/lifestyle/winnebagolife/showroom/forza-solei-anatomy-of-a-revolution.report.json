@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/forza-solei-anatomy-of-a-revolution",
+  "path": "lifestyle/winnebagolife/showroom/forza-solei-anatomy-of-a-revolution",
+  "timestamp": "2026-12-04T08:09:27.675Z",
+  "title": "Forza/Solei: Anatomy of a Revolution - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

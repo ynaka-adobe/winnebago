@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-rolling-reunion-lets-meet-in-mexico",
+  "path": "lifestyle/winnebagolife/life/a-rolling-reunion-lets-meet-in-mexico",
+  "timestamp": "2026-12-04T07:52:11.009Z",
+  "title": "A Rolling Reunion: Let's Meet in Mexico! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

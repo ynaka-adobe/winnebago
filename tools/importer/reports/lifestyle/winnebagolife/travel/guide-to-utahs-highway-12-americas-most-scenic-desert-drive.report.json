@@ -2,7 +2,7 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/guide-to-utahs-highway-12-americas-most-scenic-desert-drive",
   "path": "lifestyle/winnebagolife/travel/guide-to-utahs-highway-12-americas-most-scenic-desert-drive",
-  "timestamp": "2026-12-04T04:44:08.123Z",
+  "timestamp": "2026-12-04T07:42:04.391Z",
   "title": "Guide to Utah's Highway 12 Scenic Desert Drive - Winnebago",
   "template": "content-page",
   "blocks": [
@@ -10,5 +10,5 @@
     "hero-article",
     "table-comparison"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

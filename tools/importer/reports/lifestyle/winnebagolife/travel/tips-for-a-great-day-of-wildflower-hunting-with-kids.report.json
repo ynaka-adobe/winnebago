@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/tips-for-a-great-day-of-wildflower-hunting-with-kids",
+  "path": "lifestyle/winnebagolife/travel/tips-for-a-great-day-of-wildflower-hunting-with-kids",
+  "timestamp": "2026-12-04T07:47:53.656Z",
+  "title": "Tips for a Great Day of Wildflower Hunting with Kids - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

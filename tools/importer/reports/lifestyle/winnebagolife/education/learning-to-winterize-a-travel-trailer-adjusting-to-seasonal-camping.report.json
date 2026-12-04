@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/learning-to-winterize-a-travel-trailer-adjusting-to-seasonal-camping",
+  "path": "lifestyle/winnebagolife/education/learning-to-winterize-a-travel-trailer-adjusting-to-seasonal-camping",
+  "timestamp": "2026-12-04T07:41:59.663Z",
+  "title": "Learning to Winterize a Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

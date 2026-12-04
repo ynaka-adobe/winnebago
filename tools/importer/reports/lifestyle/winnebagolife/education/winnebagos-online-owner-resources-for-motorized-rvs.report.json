@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/winnebagos-online-owner-resources-for-motorized-rvs",
+  "path": "lifestyle/winnebagolife/education/winnebagos-online-owner-resources-for-motorized-rvs",
+  "timestamp": "2026-12-04T07:43:35.030Z",
+  "title": "Winnebago's Online Owner Resources",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/what-to-ask-yourself-before-moving-into-an-rv",
+  "path": "lifestyle/winnebagolife/life/what-to-ask-yourself-before-moving-into-an-rv",
+  "timestamp": "2026-12-04T08:05:45.362Z",
+  "title": "What to Ask Yourself Before Moving into an RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

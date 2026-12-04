@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/see-inside-the-new-winnebago-view-navion-24d",
+  "path": "lifestyle/winnebagolife/showroom/see-inside-the-new-winnebago-view-navion-24d",
+  "timestamp": "2026-12-04T08:11:06.660Z",
+  "title": "See Inside the New Winnebago View & Navion 24D",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

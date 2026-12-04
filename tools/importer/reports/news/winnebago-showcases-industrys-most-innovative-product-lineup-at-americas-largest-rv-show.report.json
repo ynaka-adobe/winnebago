@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-showcases-industrys-most-innovative-product-lineup-at-americas-largest-rv-show",
+  "path": "news/winnebago-showcases-industrys-most-innovative-product-lineup-at-americas-largest-rv-show",
+  "timestamp": "2026-12-04T07:51:41.986Z",
+  "title": "Winnebago® Showcases Industry’s Most Innovative Product Lineup at America’s Largest RV Show",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

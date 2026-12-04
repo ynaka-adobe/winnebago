@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/weird-mysterious-marfa",
+  "path": "lifestyle/winnebagolife/travel/weird-mysterious-marfa",
+  "timestamp": "2026-12-04T07:49:02.691Z",
+  "title": "Weird, Mysterious Marfa - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/recap-of-winnebagos-exciting-rvx-reveal",
+  "path": "lifestyle/winnebagolife/showroom/recap-of-winnebagos-exciting-rvx-reveal",
+  "timestamp": "2026-12-04T08:10:43.412Z",
+  "title": "Recap of Winnebago's Exciting RVX Reveal",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/getting-fishy-on-the-san-juan",
+  "path": "lifestyle/winnebagolife/life/getting-fishy-on-the-san-juan",
+  "timestamp": "2026-12-04T07:55:49.913Z",
+  "title": "Getting Fishy on the San Juan - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

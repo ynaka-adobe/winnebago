@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/eurovision",
+  "path": "lifestyle/winnebagolife/life/eurovision",
+  "timestamp": "2026-12-04T07:55:12.456Z",
+  "title": "Eurovision - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

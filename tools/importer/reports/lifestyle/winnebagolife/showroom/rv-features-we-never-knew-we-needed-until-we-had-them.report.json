@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/rv-features-we-never-knew-we-needed-until-we-had-them",
+  "path": "lifestyle/winnebagolife/showroom/rv-features-we-never-knew-we-needed-until-we-had-them",
+  "timestamp": "2026-12-04T08:10:55.067Z",
+  "title": "RV Features We Never Knew We Needed Until We Had Them - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

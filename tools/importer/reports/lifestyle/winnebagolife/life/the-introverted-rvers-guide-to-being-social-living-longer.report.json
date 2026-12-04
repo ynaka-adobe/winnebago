@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-introverted-rvers-guide-to-being-social-living-longer",
+  "path": "lifestyle/winnebagolife/life/the-introverted-rvers-guide-to-being-social-living-longer",
+  "timestamp": "2026-12-04T08:03:25.556Z",
+  "title": "The Introverted RVers Guide To Being Social & Living Longer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

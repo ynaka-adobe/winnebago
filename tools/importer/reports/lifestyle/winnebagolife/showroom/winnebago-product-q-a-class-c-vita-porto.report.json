@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/winnebago-product-q-a-class-c-vita-porto",
+  "path": "lifestyle/winnebagolife/showroom/winnebago-product-q-a-class-c-vita-porto",
+  "timestamp": "2026-12-04T08:14:08.842Z",
+  "title": "Winnebago Product Q&A: Class C Vita/Porto",
+  "template": "content-page",
+  "blocks": [
+    "embed-media",
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/revel-in-every-season",
+  "path": "lifestyle/winnebagolife/showroom/revel-in-every-season",
+  "timestamp": "2026-12-04T08:10:52.023Z",
+  "title": "Enjoying the Winnebago Revel in Every Season",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

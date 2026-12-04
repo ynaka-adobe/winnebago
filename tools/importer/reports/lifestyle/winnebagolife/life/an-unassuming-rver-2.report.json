@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/an-unassuming-rver-2",
+  "path": "lifestyle/winnebagolife/life/an-unassuming-rver-2",
+  "timestamp": "2026-12-04T07:52:45.626Z",
+  "title": "An Unassuming RVer #2 - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/charleston-belle-of-the-south",
   "path": "lifestyle/winnebagolife/travel/charleston-belle-of-the-south",
-  "timestamp": "2026-12-04T04:39:51.330Z",
+  "timestamp": "2026-12-04T07:38:34.538Z",
   "title": "Charleston: Belle of the South - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

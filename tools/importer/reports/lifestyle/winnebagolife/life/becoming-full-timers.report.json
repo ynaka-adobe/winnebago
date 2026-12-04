@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/becoming-full-timers",
+  "path": "lifestyle/winnebagolife/life/becoming-full-timers",
+  "timestamp": "2026-12-04T07:53:12.989Z",
+  "title": "Becoming Full-Timers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

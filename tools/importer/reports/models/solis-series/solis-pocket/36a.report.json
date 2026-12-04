@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series/solis-pocket/36a",
+  "path": "models/solis-series/solis-pocket/36a",
+  "timestamp": "2026-12-04T05:33:11.238Z",
+  "title": "Winnebago Solis Pocket 36A | Smart, Compact Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/solis-pocket/36a/exterior",
+    "fragments/gallery/models/solis-series/solis-pocket/36a/interior",
+    "fragments/gallery/models/solis-series/solis-pocket/36a/360"
+  ],
+  "importScript": "94644fe54025"
+}

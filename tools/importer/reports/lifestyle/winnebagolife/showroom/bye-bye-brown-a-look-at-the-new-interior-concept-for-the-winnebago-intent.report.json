@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/bye-bye-brown-a-look-at-the-new-interior-concept-for-the-winnebago-intent",
+  "path": "lifestyle/winnebagolife/showroom/bye-bye-brown-a-look-at-the-new-interior-concept-for-the-winnebago-intent",
+  "timestamp": "2026-12-04T08:07:59.327Z",
+  "title": "Bye-Bye Brown: A Look at the New Interior Concept for the Winnebago Intent",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

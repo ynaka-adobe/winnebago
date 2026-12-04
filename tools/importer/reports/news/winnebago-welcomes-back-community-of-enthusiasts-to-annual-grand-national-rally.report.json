@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-welcomes-back-community-of-enthusiasts-to-annual-grand-national-rally",
+  "path": "news/winnebago-welcomes-back-community-of-enthusiasts-to-annual-grand-national-rally",
+  "timestamp": "2026-12-04T07:51:56.905Z",
+  "title": "Winnebago Welcomes Back Community of Enthusiasts to Annual Grand National Rally",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

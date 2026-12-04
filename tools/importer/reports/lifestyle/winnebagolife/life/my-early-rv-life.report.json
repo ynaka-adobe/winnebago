@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/my-early-rv-life",
+  "path": "lifestyle/winnebagolife/life/my-early-rv-life",
+  "timestamp": "2026-12-04T07:59:17.503Z",
+  "title": "My Early RV Life - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

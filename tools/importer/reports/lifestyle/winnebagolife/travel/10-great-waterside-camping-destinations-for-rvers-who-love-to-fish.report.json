@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/10-great-waterside-camping-destinations-for-rvers-who-love-to-fish",
+  "path": "lifestyle/winnebagolife/travel/10-great-waterside-camping-destinations-for-rvers-who-love-to-fish",
+  "timestamp": "2026-12-04T08:14:39.572Z",
+  "title": "Waterside Camping for RVers Who Love to Fish - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

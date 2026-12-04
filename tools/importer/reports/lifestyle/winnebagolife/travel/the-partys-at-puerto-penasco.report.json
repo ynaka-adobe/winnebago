@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-partys-at-puerto-penasco",
+  "path": "lifestyle/winnebagolife/travel/the-partys-at-puerto-penasco",
+  "timestamp": "2026-12-04T07:47:15.461Z",
+  "title": "The Party's at Puerto Penasco - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

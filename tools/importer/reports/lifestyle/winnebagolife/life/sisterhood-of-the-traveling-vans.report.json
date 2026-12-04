@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/sisterhood-of-the-traveling-vans",
+  "path": "lifestyle/winnebagolife/life/sisterhood-of-the-traveling-vans",
+  "timestamp": "2026-12-04T08:01:57.213Z",
+  "title": "Sisterhood of the Traveling Vans - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

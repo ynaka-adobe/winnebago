@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/unexpected-joy-on-an-e-bike",
+  "path": "lifestyle/winnebagolife/gear/unexpected-joy-on-an-e-bike",
+  "timestamp": "2026-12-04T07:49:10.530Z",
+  "title": "Unexpected Joy on an E-Bike - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

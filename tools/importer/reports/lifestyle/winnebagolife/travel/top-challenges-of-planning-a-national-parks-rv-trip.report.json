@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/top-challenges-of-planning-a-national-parks-rv-trip",
+  "path": "lifestyle/winnebagolife/travel/top-challenges-of-planning-a-national-parks-rv-trip",
+  "timestamp": "2026-12-04T07:48:11.021Z",
+  "title": "Top Challenges of Planning a National Parks RV Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

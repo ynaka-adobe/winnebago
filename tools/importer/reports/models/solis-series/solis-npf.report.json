@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series/solis-npf",
+  "path": "models/solis-series/solis-npf",
+  "timestamp": "2026-12-04T06:26:30.758Z",
+  "title": "Solis NPF - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/solis-npf/exterior",
+    "fragments/gallery/models/solis-series/solis-npf/interior",
+    "fragments/gallery/models/solis-series/solis-npf/video"
+  ],
+  "importScript": "ce51e9369224"
+}

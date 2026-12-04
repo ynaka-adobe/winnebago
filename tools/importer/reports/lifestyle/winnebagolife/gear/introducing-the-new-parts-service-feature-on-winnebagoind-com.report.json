@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/introducing-the-new-parts-service-feature-on-winnebagoind-com",
+  "path": "lifestyle/winnebagolife/gear/introducing-the-new-parts-service-feature-on-winnebagoind-com",
+  "timestamp": "2026-12-04T07:47:23.458Z",
+  "title": "Introducing the New \"Parts & Service\" Feature on WinnebagoInd.com",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

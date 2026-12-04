@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-worlds-premier-cycling-festival-sea-otter-classic",
+  "path": "lifestyle/winnebagolife/life/the-worlds-premier-cycling-festival-sea-otter-classic",
+  "timestamp": "2026-12-04T08:04:09.008Z",
+  "title": "The World's Premier Cycling Festival: Sea Otter Classic - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

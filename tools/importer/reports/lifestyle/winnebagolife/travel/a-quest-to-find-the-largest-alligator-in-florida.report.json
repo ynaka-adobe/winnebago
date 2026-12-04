@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-quest-to-find-the-largest-alligator-in-florida",
+  "path": "lifestyle/winnebagolife/travel/a-quest-to-find-the-largest-alligator-in-florida",
+  "timestamp": "2026-12-04T08:16:56.173Z",
+  "title": "A Quest to Find the Largest Alligator in Florida - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-brief-guide-to-hot-springs-national-park",
+  "path": "lifestyle/winnebagolife/travel/a-brief-guide-to-hot-springs-national-park",
+  "timestamp": "2026-12-04T08:16:30.626Z",
+  "title": "A Brief Guide to Hot Springs National Park - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

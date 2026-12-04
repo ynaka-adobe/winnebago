@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/is-your-dog-ready-for-rv-life",
+  "path": "lifestyle/winnebagolife/life/is-your-dog-ready-for-rv-life",
+  "timestamp": "2026-12-04T07:57:45.812Z",
+  "title": "Is Your Dog Ready for RV Life? What to Keep in Mind - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

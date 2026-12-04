@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/golifes-top-tips-for-choosing-an-rv",
+  "path": "lifestyle/winnebagolife/life/golifes-top-tips-for-choosing-an-rv",
+  "timestamp": "2026-12-04T07:56:17.176Z",
+  "title": "GoLife's Top Tips for Choosing an RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

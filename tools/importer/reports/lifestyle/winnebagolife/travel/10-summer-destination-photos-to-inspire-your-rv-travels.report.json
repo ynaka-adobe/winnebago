@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/10-summer-destination-photos-to-inspire-your-rv-travels",
+  "path": "lifestyle/winnebagolife/travel/10-summer-destination-photos-to-inspire-your-rv-travels",
+  "timestamp": "2026-12-04T08:14:45.867Z",
+  "title": "10 Summer Destination Photos to Inspire Your RV Travels - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-delivers-seven-mobile-child-advocacy-centers-to-the-state-of-new-york",
+  "path": "news/winnebago-delivers-seven-mobile-child-advocacy-centers-to-the-state-of-new-york",
+  "timestamp": "2026-12-04T07:51:05.413Z",
+  "title": "Winnebago Delivers Seven Mobile Child Advocacy Centers to the State of New York",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

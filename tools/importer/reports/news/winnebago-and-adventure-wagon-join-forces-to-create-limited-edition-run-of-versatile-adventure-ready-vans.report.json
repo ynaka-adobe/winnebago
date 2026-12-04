@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-and-adventure-wagon-join-forces-to-create-limited-edition-run-of-versatile-adventure-ready-vans",
+  "path": "news/winnebago-and-adventure-wagon-join-forces-to-create-limited-edition-run-of-versatile-adventure-ready-vans",
+  "timestamp": "2026-12-04T07:50:35.321Z",
+  "title": "Winnebago and Adventure Wagon Join Forces to Create Limited Edition Run of Versatile Adventure-Ready Vans",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

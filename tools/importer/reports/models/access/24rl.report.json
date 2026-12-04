@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/24rl",
+  "path": "models/access/24rl",
+  "timestamp": "2026-12-04T04:48:25.615Z",
+  "title": "Access 24RL Travel Trailer | Rear Lounge RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "importScript": "94644fe54025"
+}

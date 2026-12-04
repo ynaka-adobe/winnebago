@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/return-to-disneyland",
+  "path": "lifestyle/winnebagolife/life/return-to-disneyland",
+  "timestamp": "2026-12-04T08:00:46.513Z",
+  "title": "Return to Disneyland - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

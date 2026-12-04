@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/travato-long-term-test-drive",
+  "path": "lifestyle/winnebagolife/showroom/travato-long-term-test-drive",
+  "timestamp": "2026-12-04T08:13:16.080Z",
+  "title": "Travato: Long Term Test Drive - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/adventurer/35f",
+  "path": "models/adventurer/35f",
+  "timestamp": "2026-12-04T04:54:55.729Z",
+  "title": "35F - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/adventurer/35f/photos",
+    "fragments/gallery/models/adventurer/35f/360"
+  ],
+  "importScript": "94644fe54025"
+}

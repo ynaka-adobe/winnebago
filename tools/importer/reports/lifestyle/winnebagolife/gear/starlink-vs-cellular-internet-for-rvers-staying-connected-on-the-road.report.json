@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/starlink-vs-cellular-internet-for-rvers-staying-connected-on-the-road",
+  "path": "lifestyle/winnebagolife/gear/starlink-vs-cellular-internet-for-rvers-staying-connected-on-the-road",
+  "timestamp": "2026-12-04T07:48:16.168Z",
+  "title": "Starlink vs. Cellular Internet for RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article",
+    "table-comparison"
+  ],
+  "importScript": "6001c6309c53"
+}

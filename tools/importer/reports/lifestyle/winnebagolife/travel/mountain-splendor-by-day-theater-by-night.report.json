@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/mountain-splendor-by-day-theater-by-night",
   "path": "lifestyle/winnebagolife/travel/mountain-splendor-by-day-theater-by-night",
-  "timestamp": "2026-12-04T04:45:57.309Z",
+  "timestamp": "2026-12-04T07:43:39.213Z",
   "title": "Mountain splendor by day. Theater by night. - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

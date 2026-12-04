@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/family-friendly-fun-in-asheville",
   "path": "lifestyle/winnebagolife/travel/family-friendly-fun-in-asheville",
-  "timestamp": "2026-12-04T04:41:58.551Z",
+  "timestamp": "2026-12-04T07:40:21.560Z",
   "title": "Family-Friendly Fun in Asheville - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

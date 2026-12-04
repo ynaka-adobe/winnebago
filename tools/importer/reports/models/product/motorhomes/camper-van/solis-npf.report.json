@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van/solis-npf",
+  "path": "models/product/motorhomes/camper-van/solis-npf",
+  "timestamp": "2026-12-04T06:22:03.544Z",
+  "title": "Solis NPF - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/product/motorhomes/camper-van/solis-npf/exterior",
+    "fragments/gallery/models/product/motorhomes/camper-van/solis-npf/interior",
+    "fragments/gallery/models/product/motorhomes/camper-van/solis-npf/video"
+  ],
+  "importScript": "ce51e9369224"
+}

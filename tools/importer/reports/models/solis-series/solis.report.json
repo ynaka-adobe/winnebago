@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series/solis",
+  "path": "models/solis-series/solis",
+  "timestamp": "2026-12-04T06:25:36.783Z",
+  "title": "Winnebago Solis | Class B Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/solis/exterior",
+    "fragments/gallery/models/solis-series/solis/interior",
+    "fragments/gallery/models/solis-series/solis/video"
+  ],
+  "importScript": "ce51e9369224"
+}

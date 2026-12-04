@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/crazy-and-amazing",
+  "path": "lifestyle/winnebagolife/life/crazy-and-amazing",
+  "timestamp": "2026-12-04T07:54:15.980Z",
+  "title": "Crazy. . .and. . .amazing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

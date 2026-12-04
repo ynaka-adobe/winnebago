@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/managing-expectations-as-a-new-rver",
+  "path": "lifestyle/winnebagolife/life/managing-expectations-as-a-new-rver",
+  "timestamp": "2026-12-04T07:58:40.565Z",
+  "title": "Managing Expectations as a New RVer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

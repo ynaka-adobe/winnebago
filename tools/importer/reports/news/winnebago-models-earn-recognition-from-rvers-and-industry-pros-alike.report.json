@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-models-earn-recognition-from-rvers-and-industry-pros-alike",
+  "path": "news/winnebago-models-earn-recognition-from-rvers-and-industry-pros-alike",
+  "timestamp": "2026-12-04T07:51:29.965Z",
+  "title": "Winnebago Models Earn Recognition from RVers and Industry Pros Alike",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

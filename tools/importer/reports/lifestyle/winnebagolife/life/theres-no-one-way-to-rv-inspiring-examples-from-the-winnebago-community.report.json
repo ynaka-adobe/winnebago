@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/theres-no-one-way-to-rv-inspiring-examples-from-the-winnebago-community",
+  "path": "lifestyle/winnebagolife/life/theres-no-one-way-to-rv-inspiring-examples-from-the-winnebago-community",
+  "timestamp": "2026-12-04T08:04:14.988Z",
+  "title": "Inspiring RV Life Examples from the Winnebago Community",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

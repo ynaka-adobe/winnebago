@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/video-preview-of-the-new-winnebago-revel-sport-44c-floorplan",
+  "path": "lifestyle/winnebagolife/showroom/video-preview-of-the-new-winnebago-revel-sport-44c-floorplan",
+  "timestamp": "2026-12-04T08:13:30.531Z",
+  "title": "Video Preview of NEW Winnebago Revel Sport 44C",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

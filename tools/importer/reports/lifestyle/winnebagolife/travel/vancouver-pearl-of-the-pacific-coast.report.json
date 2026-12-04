@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/vancouver-pearl-of-the-pacific-coast",
+  "path": "lifestyle/winnebagolife/travel/vancouver-pearl-of-the-pacific-coast",
+  "timestamp": "2026-12-04T07:48:51.328Z",
+  "title": "Vancouver: Pearl of the Pacific Coast - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

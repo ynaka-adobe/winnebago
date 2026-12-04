@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/heres-the-scoop",
+  "path": "lifestyle/winnebagolife/gear/heres-the-scoop",
+  "timestamp": "2026-12-04T07:46:38.722Z",
+  "title": "Here's the scoop. . . . - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

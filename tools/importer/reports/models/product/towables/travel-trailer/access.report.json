@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/towables/travel-trailer/access",
+  "path": "models/product/towables/travel-trailer/access",
+  "timestamp": "2026-12-04T05:18:13.909Z",
+  "title": "Winnebago Access Travel Trailers | Comfort Made Easy",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/product/towables/travel-trailer/access/interior",
+    "fragments/gallery/models/product/towables/travel-trailer/access/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

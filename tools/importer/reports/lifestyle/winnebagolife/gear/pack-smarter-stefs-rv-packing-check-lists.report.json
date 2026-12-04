@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/pack-smarter-stefs-rv-packing-check-lists",
+  "path": "lifestyle/winnebagolife/gear/pack-smarter-stefs-rv-packing-check-lists",
+  "timestamp": "2026-12-04T07:47:41.980Z",
+  "title": "Pack Smarter with These RV Packing Checklists! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

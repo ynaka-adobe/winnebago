@@ -35,6 +35,10 @@
     {
       "class": "narrow-image",
       "label": "Narrow Image"
+    },
+    {
+      "class": "red",
+      "label": "Red"
     }
   ],
   "variants": {

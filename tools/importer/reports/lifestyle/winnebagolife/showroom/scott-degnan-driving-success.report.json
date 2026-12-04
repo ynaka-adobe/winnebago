@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/scott-degnan-driving-success",
+  "path": "lifestyle/winnebagolife/showroom/scott-degnan-driving-success",
+  "timestamp": "2026-12-04T08:10:58.021Z",
+  "title": "Scott Degnan: Driving Success - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

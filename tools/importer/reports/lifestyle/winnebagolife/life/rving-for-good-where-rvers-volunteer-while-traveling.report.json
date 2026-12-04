@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/rving-for-good-where-rvers-volunteer-while-traveling",
+  "path": "lifestyle/winnebagolife/life/rving-for-good-where-rvers-volunteer-while-traveling",
+  "timestamp": "2026-12-04T08:01:35.021Z",
+  "title": "RVing for Good: Where RVers Volunteer while Traveling - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

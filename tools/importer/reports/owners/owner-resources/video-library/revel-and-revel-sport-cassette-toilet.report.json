@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/revel-and-revel-sport-cassette-toilet",
+  "path": "owners/owner-resources/video-library/revel-and-revel-sport-cassette-toilet",
+  "timestamp": "2026-12-04T08:01:55.273Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "embed-media",
+    "web-form",
+    "section-nav",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

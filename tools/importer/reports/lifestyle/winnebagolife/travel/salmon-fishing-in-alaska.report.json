@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/salmon-fishing-in-alaska",
+  "path": "lifestyle/winnebagolife/travel/salmon-fishing-in-alaska",
+  "timestamp": "2026-12-04T07:45:52.314Z",
+  "title": "Salmon Fishing in Alaska - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

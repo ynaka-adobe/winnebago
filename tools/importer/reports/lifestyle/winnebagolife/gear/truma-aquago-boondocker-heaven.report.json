@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/truma-aquago-boondocker-heaven",
+  "path": "lifestyle/winnebagolife/gear/truma-aquago-boondocker-heaven",
+  "timestamp": "2026-12-04T07:49:04.559Z",
+  "title": "Truma AquaGo - Boondocker Heaven - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

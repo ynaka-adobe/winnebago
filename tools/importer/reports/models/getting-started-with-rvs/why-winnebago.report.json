@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/getting-started-with-rvs/why-winnebago",
+  "path": "models/getting-started-with-rvs/why-winnebago",
+  "timestamp": "2026-12-04T04:58:18.715Z",
+  "title": "Winnebago Motorhomes | Quality and Craftsmanship",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category"
+  ],
+  "importScript": "94644fe54025"
+}

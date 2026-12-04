@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/winnebago-erv2-powering-the-vehicle",
+  "path": "owners/owner-resources/video-library/winnebago-erv2-powering-the-vehicle",
+  "timestamp": "2026-12-04T08:14:52.204Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "web-form",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

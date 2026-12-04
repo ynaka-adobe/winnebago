@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/finding-your-ideal-rv-campsite-top-10-campground-amenities-to-look-for",
   "path": "lifestyle/winnebagolife/education/finding-your-ideal-rv-campsite-top-10-campground-amenities-to-look-for",
-  "timestamp": "2026-12-04T04:46:58.861Z",
+  "timestamp": "2026-12-04T07:40:48.184Z",
   "title": "Finding an Ideal RV Campsite: Top Campground Amenities - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/winnebago-specialty-vehicles-offer-creative-custom-solutions-for-mobile-services",
+  "path": "lifestyle/winnebagolife/showroom/winnebago-specialty-vehicles-offer-creative-custom-solutions-for-mobile-services",
+  "timestamp": "2026-12-04T08:14:11.576Z",
+  "title": "Winnebago Specialty Vehicles Creative Custom Solutions",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

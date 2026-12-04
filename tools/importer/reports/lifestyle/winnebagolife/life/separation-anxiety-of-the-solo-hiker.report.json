@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/separation-anxiety-of-the-solo-hiker",
+  "path": "lifestyle/winnebagolife/life/separation-anxiety-of-the-solo-hiker",
+  "timestamp": "2026-12-04T08:01:44.312Z",
+  "title": "Separation Anxiety of the Solo Hiker - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

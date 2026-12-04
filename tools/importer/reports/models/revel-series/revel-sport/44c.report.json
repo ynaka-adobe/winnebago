@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/revel-series/revel-sport/44c",
+  "path": "models/revel-series/revel-sport/44c",
+  "timestamp": "2026-12-04T05:23:48.275Z",
+  "title": "Winnebago Revel Sport 44C | AWD Adventure Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/revel-series/revel-sport/44c/photos",
+    "fragments/gallery/models/revel-series/revel-sport/44c/interior",
+    "fragments/gallery/models/revel-series/revel-sport/44c/360"
+  ],
+  "importScript": "94644fe54025"
+}

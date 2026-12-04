@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-class-of-gas",
+  "path": "lifestyle/winnebagolife/showroom/the-class-of-gas",
+  "timestamp": "2026-12-04T08:11:51.565Z",
+  "title": "The Class of Gas - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

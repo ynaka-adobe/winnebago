@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/why-we-chose-the-new-winnebago-access-travel-trailer",
+  "path": "lifestyle/winnebagolife/showroom/why-we-chose-the-new-winnebago-access-travel-trailer",
+  "timestamp": "2026-12-04T08:13:57.177Z",
+  "title": "Top Features of New Winnebago Access Travel Trailer",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

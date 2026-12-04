@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive/18fbs",
+  "path": "models/thrive/18fbs",
+  "timestamp": "2026-12-04T05:40:20.738Z",
+  "title": "18FBS - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/thrive/18fbs/interior",
+    "fragments/gallery/models/thrive/18fbs/exterior",
+    "fragments/gallery/models/thrive/18fbs/video",
+    "fragments/gallery/models/thrive/18fbs/360"
+  ],
+  "importScript": "94644fe54025"
+}

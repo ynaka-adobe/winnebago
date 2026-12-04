@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/adventurer/36z",
+  "path": "models/adventurer/36z",
+  "timestamp": "2026-12-04T04:55:52.527Z",
+  "title": "36Z - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/adventurer/36z/photos",
+    "fragments/gallery/models/adventurer/36z/360"
+  ],
+  "importScript": "94644fe54025"
+}

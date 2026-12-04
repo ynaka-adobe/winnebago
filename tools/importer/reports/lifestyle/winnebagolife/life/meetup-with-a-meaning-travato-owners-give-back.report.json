@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/meetup-with-a-meaning-travato-owners-give-back",
+  "path": "lifestyle/winnebagolife/life/meetup-with-a-meaning-travato-owners-give-back",
+  "timestamp": "2026-12-04T07:58:56.543Z",
+  "title": "Meetup With a Meaning: Travato Owners Give Back - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

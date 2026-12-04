@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-enchanted-highway-the-value-of-roadside-attractions",
+  "path": "lifestyle/winnebagolife/travel/the-enchanted-highway-the-value-of-roadside-attractions",
+  "timestamp": "2026-12-04T07:46:50.081Z",
+  "title": "The Enchanted Highway & the Value of Roadside Attractions - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

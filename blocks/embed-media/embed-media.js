@@ -73,6 +73,43 @@ function loadPlayer(block, href, autoplay) {
   block.classList.add('embed-media-is-loaded');
 }
 
+const DURATION_RE = /^\d{1,2}(:\d{2}){1,2}$/;
+
+/**
+ * Card body for option `card`: moves everything but the duration out of the caption.
+ * Title = first heading; short paragraphs right after it (date, views) = meta; the rest =
+ * description.
+ * @param {HTMLElement} caption caption holding cloned text elements
+ * @returns {HTMLElement|null}
+ */
+function buildCardBody(caption) {
+  const items = [...caption.children].filter((el) => !DURATION_RE.test(el.textContent.trim()));
+  if (!items.length) return null;
+  const body = document.createElement('div');
+  body.className = 'embed-media-card-body';
+  const top = document.createElement('div');
+  top.className = 'embed-media-card-top';
+  const meta = document.createElement('div');
+  meta.className = 'embed-media-card-meta';
+  let title = null;
+  items.forEach((el) => {
+    if (!title && /^H[2-4]$/.test(el.tagName)) {
+      title = el;
+      el.classList.add('embed-media-card-title');
+      top.append(el);
+    } else if (title && el.tagName === 'P' && el.textContent.trim().length <= 40
+      && !body.querySelector('.embed-media-card-description')) {
+      meta.append(el);
+    } else {
+      el.classList.add('embed-media-card-description');
+      body.append(el);
+    }
+  });
+  if (meta.childElementCount) top.append(meta);
+  if (top.childElementCount) body.prepend(top);
+  return body;
+}
+
 export default function decorate(block) {
   const link = block.querySelector('a[href]');
   if (!link) return;
@@ -91,11 +128,17 @@ export default function decorate(block) {
     if (clone.textContent.trim() && !el.parentElement.closest('p, h2, h3, h4')) caption.append(clone);
   });
 
+  // option `card` (video library card): the duration badge stays on the poster, the other
+  // text becomes the card body: title + meta (date, views) row above the description
+  const isCard = block.classList.contains('card');
+  const body = isCard ? buildCardBody(caption) : null;
+
   block.textContent = '';
   const stage = document.createElement('div');
   stage.className = 'embed-media-stage';
   block.append(stage);
-  if (caption.childElementCount) block.append(caption);
+  if (caption.childElementCount) (isCard ? stage : block).append(caption);
+  if (body) block.append(body);
 
   const isRed = block.classList.contains('red');
   // a link labelled with words (not its URL) is the play button label (red pill)
@@ -117,7 +160,7 @@ export default function decorate(block) {
     }
     button.append(play);
     button.addEventListener('click', () => loadPlayer(block, href, true));
-    stage.append(button);
+    stage.prepend(button);
   } else {
     const observer = new IntersectionObserver((entries) => {
       if (entries.some((e) => e.isIntersecting)) {

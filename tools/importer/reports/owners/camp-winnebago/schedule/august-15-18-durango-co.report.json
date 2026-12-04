@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/camp-winnebago/schedule/august-15-18-durango-co",
+  "path": "owners/camp-winnebago/schedule/august-15-18-durango-co",
+  "timestamp": "2026-12-04T05:00:36.205Z",
+  "title": "Camp Winnebago On the Road 2025-26 Schedule",
+  "template": "content-page",
+  "blocks": [
+    "cards-category",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/happy-anniversary-golife",
+  "path": "lifestyle/winnebagolife/life/happy-anniversary-golife",
+  "timestamp": "2026-12-04T07:56:20.710Z",
+  "title": "Happy Anniversary, GoLife! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

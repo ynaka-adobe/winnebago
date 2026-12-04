@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/ekko",
+  "path": "models/ekko",
+  "timestamp": "2026-12-04T04:54:12.625Z",
+  "title": "Winnebago EKKO | Off-Grid Class C RV Motorhome",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media"
+  ],
+  "importScript": "94644fe54025"
+}

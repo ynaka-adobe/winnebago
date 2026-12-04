@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/5-reasons-you-may-need-to-book-an-rv-site-in-advance",
+  "path": "lifestyle/winnebagolife/travel/5-reasons-you-may-need-to-book-an-rv-site-in-advance",
+  "timestamp": "2026-12-04T08:15:41.791Z",
+  "title": "5 Reasons You May Need to Book an RV Site in Advance - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

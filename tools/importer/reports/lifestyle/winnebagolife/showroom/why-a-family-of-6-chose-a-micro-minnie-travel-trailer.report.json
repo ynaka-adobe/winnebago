@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/why-a-family-of-6-chose-a-micro-minnie-travel-trailer",
+  "path": "lifestyle/winnebagolife/showroom/why-a-family-of-6-chose-a-micro-minnie-travel-trailer",
+  "timestamp": "2026-12-04T08:13:42.077Z",
+  "title": "Why a Family of 6 Chose a Micro Minnie Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

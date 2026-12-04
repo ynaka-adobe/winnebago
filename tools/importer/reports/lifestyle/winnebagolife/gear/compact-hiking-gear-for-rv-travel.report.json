@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/compact-hiking-gear-for-rv-travel",
+  "path": "lifestyle/winnebagolife/gear/compact-hiking-gear-for-rv-travel",
+  "timestamp": "2026-12-04T07:45:03.786Z",
+  "title": "Compact Hiking Gear for RV Travel - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

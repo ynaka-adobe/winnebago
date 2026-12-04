@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive/22mls",
+  "path": "models/thrive/22mls",
+  "timestamp": "2026-12-04T05:42:07.770Z",
+  "title": "22MLS - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "importScript": "94644fe54025"
+}

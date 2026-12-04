@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/adventurer/34w",
+  "path": "models/adventurer/34w",
+  "timestamp": "2026-12-04T04:53:59.405Z",
+  "title": "34W - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs",
+    "media-tabs"
+  ],
+  "importScript": "94644fe54025"
+}

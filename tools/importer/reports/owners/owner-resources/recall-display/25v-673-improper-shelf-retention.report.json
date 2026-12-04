@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/recall-display?filename=25V-673+Improper+Shelf+Retention&parent=Recalls",
+  "path": "owners/owner-resources/recall-display/25v-673-improper-shelf-retention",
+  "timestamp": "2026-12-04T05:58:02.937Z",
+  "title": "Recall Display - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

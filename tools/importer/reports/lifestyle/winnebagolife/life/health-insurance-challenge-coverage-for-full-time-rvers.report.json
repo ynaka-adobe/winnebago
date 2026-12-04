@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/health-insurance-challenge-coverage-for-full-time-rvers",
+  "path": "lifestyle/winnebagolife/life/health-insurance-challenge-coverage-for-full-time-rvers",
+  "timestamp": "2026-12-04T07:56:23.229Z",
+  "title": "Health Insurance Challenge: Coverage for Full-Time RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

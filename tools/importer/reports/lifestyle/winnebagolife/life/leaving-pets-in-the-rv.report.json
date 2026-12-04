@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/leaving-pets-in-the-rv",
+  "path": "lifestyle/winnebagolife/life/leaving-pets-in-the-rv",
+  "timestamp": "2026-12-04T07:58:18.063Z",
+  "title": "Leaving Pets in the RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

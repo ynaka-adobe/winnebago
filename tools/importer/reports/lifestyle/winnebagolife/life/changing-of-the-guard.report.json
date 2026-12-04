@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/changing-of-the-guard",
+  "path": "lifestyle/winnebagolife/life/changing-of-the-guard",
+  "timestamp": "2026-12-04T07:54:03.572Z",
+  "title": "Changing of the guard - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

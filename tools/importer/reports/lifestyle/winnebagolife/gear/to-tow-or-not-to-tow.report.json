@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/to-tow-or-not-to-tow",
+  "path": "lifestyle/winnebagolife/gear/to-tow-or-not-to-tow",
+  "timestamp": "2026-12-04T07:48:52.394Z",
+  "title": "To Tow or Not to Tow: Pros & Cons of RV Tow Vehicles - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

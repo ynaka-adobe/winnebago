@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/how-to-use-the-3-water-fill-options-for-the-winnebago-ekko-transit",
+  "path": "lifestyle/winnebagolife/education/how-to-use-the-3-water-fill-options-for-the-winnebago-ekko-transit",
+  "timestamp": "2026-12-04T07:41:38.192Z",
+  "title": "3 Water Fill Options for the Winnebago EKKO Transit",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

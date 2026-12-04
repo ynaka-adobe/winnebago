@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/sunflyer-suncruiser-family/26fe",
+  "path": "models/sunflyer-suncruiser-family/26fe",
+  "timestamp": "2026-12-04T05:37:42.376Z",
+  "title": "Winnebago Sunflyer and Suncruiser 26FE | Class C RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/sunflyer-suncruiser-family/26fe/exterior",
+    "fragments/gallery/models/sunflyer-suncruiser-family/26fe/interior",
+    "fragments/gallery/models/sunflyer-suncruiser-family/26fe/360"
+  ],
+  "importScript": "94644fe54025"
+}

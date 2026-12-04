@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/revel-series/revel/44e",
+  "path": "models/revel-series/revel/44e",
+  "timestamp": "2026-12-04T05:25:40.026Z",
+  "title": "Winnebago Revel 44E | Off-Grid AWD Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/revel-series/revel/44e/exterior",
+    "fragments/gallery/models/revel-series/revel/44e/interior",
+    "fragments/gallery/models/revel-series/revel/44e/360"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/6-extended-season-winnebago-rvs-for-winter-camping",
+  "path": "lifestyle/winnebagolife/showroom/6-extended-season-winnebago-rvs-for-winter-camping",
+  "timestamp": "2026-12-04T08:07:17.885Z",
+  "title": "6 Extended-Season Winnebago RVs for Winter Camping",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

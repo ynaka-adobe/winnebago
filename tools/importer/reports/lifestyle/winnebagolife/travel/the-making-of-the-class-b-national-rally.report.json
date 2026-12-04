@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-making-of-the-class-b-national-rally",
+  "path": "lifestyle/winnebagolife/travel/the-making-of-the-class-b-national-rally",
+  "timestamp": "2026-12-04T07:47:08.370Z",
+  "title": "The Making of the Class B National Rally - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

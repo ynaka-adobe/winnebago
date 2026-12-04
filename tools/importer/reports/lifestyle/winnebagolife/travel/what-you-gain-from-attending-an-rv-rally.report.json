@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/what-you-gain-from-attending-an-rv-rally",
+  "path": "lifestyle/winnebagolife/travel/what-you-gain-from-attending-an-rv-rally",
+  "timestamp": "2026-12-04T07:49:23.154Z",
+  "title": "What You Gain from Attending an RV Rally - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

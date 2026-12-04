@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/15-ways-to-hit-reset-on-the-road",
+  "path": "lifestyle/winnebagolife/life/15-ways-to-hit-reset-on-the-road",
+  "timestamp": "2026-12-04T07:50:04.468Z",
+  "title": "15 Ways to Hit Reset on the Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-showcases-solis-and-hike-at-florida-rv-supershow",
+  "path": "news/winnebago-showcases-solis-and-hike-at-florida-rv-supershow",
+  "timestamp": "2026-12-04T07:51:45.276Z",
+  "title": "Winnebago Showcases Solis and Hike at Florida RV Supershow",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

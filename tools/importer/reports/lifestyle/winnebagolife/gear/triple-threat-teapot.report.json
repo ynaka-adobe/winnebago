@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/triple-threat-teapot",
+  "path": "lifestyle/winnebagolife/gear/triple-threat-teapot",
+  "timestamp": "2026-12-04T07:49:02.090Z",
+  "title": "Triple Threat Teapot - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

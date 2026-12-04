@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/packing-tips-for-a-family-rv-trip",
+  "path": "lifestyle/winnebagolife/life/packing-tips-for-a-family-rv-trip",
+  "timestamp": "2026-12-04T07:59:59.544Z",
+  "title": "Packing Tips for a Family RV Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

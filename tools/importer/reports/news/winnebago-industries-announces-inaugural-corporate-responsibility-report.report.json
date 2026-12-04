@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-industries-announces-inaugural-corporate-responsibility-report",
+  "path": "news/winnebago-industries-announces-inaugural-corporate-responsibility-report",
+  "timestamp": "2026-12-04T07:51:15.546Z",
+  "title": "Winnebago Industries Announces Inaugural Corporate Responsibility Report",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

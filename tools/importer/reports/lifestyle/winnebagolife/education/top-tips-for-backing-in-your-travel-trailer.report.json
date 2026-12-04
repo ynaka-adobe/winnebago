@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/top-tips-for-backing-in-your-travel-trailer",
+  "path": "lifestyle/winnebagolife/education/top-tips-for-backing-in-your-travel-trailer",
+  "timestamp": "2026-12-04T07:43:12.530Z",
+  "title": "Top Tips for Backing in Your Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

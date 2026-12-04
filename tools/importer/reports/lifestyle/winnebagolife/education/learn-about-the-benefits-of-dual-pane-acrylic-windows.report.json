@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/learn-about-the-benefits-of-dual-pane-acrylic-windows",
+  "path": "lifestyle/winnebagolife/education/learn-about-the-benefits-of-dual-pane-acrylic-windows",
+  "timestamp": "2026-12-04T07:41:53.509Z",
+  "title": "Learn About the Benefits of Dual-Pane Acrylic Windows - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

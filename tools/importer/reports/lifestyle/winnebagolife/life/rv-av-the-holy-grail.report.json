@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/rv-av-the-holy-grail",
+  "path": "lifestyle/winnebagolife/life/rv-av-the-holy-grail",
+  "timestamp": "2026-12-04T08:00:58.315Z",
+  "title": "RV AV - The Holy Grail - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

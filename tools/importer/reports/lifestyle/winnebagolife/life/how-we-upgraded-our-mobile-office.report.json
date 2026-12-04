@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/how-we-upgraded-our-mobile-office",
+  "path": "lifestyle/winnebagolife/life/how-we-upgraded-our-mobile-office",
+  "timestamp": "2026-12-04T07:57:38.514Z",
+  "title": "How we upgraded our mobile office. . . - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

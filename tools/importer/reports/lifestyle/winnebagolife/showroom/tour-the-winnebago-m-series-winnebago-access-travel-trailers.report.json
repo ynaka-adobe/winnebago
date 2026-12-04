@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/tour-the-winnebago-m-series-winnebago-access-travel-trailers",
+  "path": "lifestyle/winnebagolife/showroom/tour-the-winnebago-m-series-winnebago-access-travel-trailers",
+  "timestamp": "2026-12-04T08:13:06.464Z",
+  "title": "Tour the Winnebago M-Series & Access Travel Trailers",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

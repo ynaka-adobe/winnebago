@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/deadwood-and-devils-tower",
   "path": "lifestyle/winnebagolife/travel/deadwood-and-devils-tower",
-  "timestamp": "2026-12-04T04:40:23.283Z",
+  "timestamp": "2026-12-04T07:38:58.815Z",
   "title": "Deadwood and Devils Tower - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

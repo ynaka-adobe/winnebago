@@ -162,6 +162,7 @@ var CustomImportScript = (() => {
     else if (greyBackdrop && section.classList.contains("paragraphContainerDesignLayout1")) variant = darkened ? "dark-grey" : "grey";
     else if (hiddenHeading || element.querySelector(".screen-height, .paragraph-container--height-screen")) variant = "dark-2";
     else if (element.querySelector(".image-filter--darken")) variant = "dark";
+    else if (element.querySelector(".u-ta-center :is(h1, h2, h3)") && /(^|;)\s*color\s*:\s*#fff(fff)?\b/.test(sectionStyle)) variant = "center";
     const name = variant ? `hero-banner (${variant})` : "hero-banner";
     const block = WebImporter.Blocks.createBlock(document, { name, cells });
     element.replaceWith(block);
@@ -457,6 +458,8 @@ var CustomImportScript = (() => {
     }
     const callout = cleanText3(card.querySelector(".floorplan-tab-callout"));
     if (callout) body.push(makeP(callout, document));
+    const price = cleanText3(card.querySelector(".starting-price"));
+    if (price) body.push(makeP(price, document));
     const stats = Array.from(card.querySelectorAll(".floorplan-data--cell")).map((cell) => {
       const label = cleanText3(cell.querySelector("strong, b"));
       const value = cleanText3(cell).replace(label, "").trim();
@@ -648,7 +651,11 @@ var CustomImportScript = (() => {
     let name = isAdventureCta || !video ? "columns-media (image)" : "columns-media";
     if (isWideImage) name = "columns-media (wide-image)";
     else if (isNarrow) name = "columns-media (narrow-image)";
-    else if (isHalves && !isAdventureCta) name = "columns-media";
+    else if (isHalves && !isAdventureCta) {
+      const halves = element.matches("section") ? element : element.querySelector("section.paragraphContainerDesignLayout3");
+      const bandStyle = (halves && halves.getAttribute("style") || "").toLowerCase();
+      name = /background-color\s*:\s*#ce0e2d\b/.test(bandStyle) ? "columns-media (red)" : "columns-media";
+    }
     const block = WebImporter.Blocks.createBlock(document, { name, cells });
     element.replaceWith(block);
   }
@@ -771,6 +778,11 @@ var CustomImportScript = (() => {
   }
   function parse6(element, { document }) {
     const content = [];
+    const card = element.closest(".video-library__video");
+    if (card && card !== element && card.querySelector(".video__content")) {
+      element = card;
+    }
+    const isCard2 = element.matches(".video-library__video");
     if (element.querySelector(".dynamicweb-map") || element.matches(".dynamicweb-map")) {
       const href = mapUrl(element, document);
       const cell = [];
@@ -839,6 +851,7 @@ var CustomImportScript = (() => {
     const cells = [[content.length ? content : ""]];
     let name = poster ? "embed-media" : "embed-media (player)";
     if (isRed && poster) name = "embed-media (red)";
+    if (isCard2 && poster) name = "embed-media (card)";
     const block = WebImporter.Blocks.createBlock(document, { name, cells });
     element.replaceWith(block);
   }
@@ -1160,6 +1173,18 @@ var CustomImportScript = (() => {
   }
   function parse10(element, ctx) {
     const { document } = ctx;
+    if (element.closest(".video__content")) {
+      const out = [];
+      element.querySelectorAll("h1, h2, h3, h4, h5, h6, p").forEach((el) => {
+        const t = (el.textContent || "").replace(/\s+/g, " ").trim();
+        if (!t) return;
+        const n = document.createElement(/^H[1-6]$/.test(el.tagName) ? el.tagName.toLowerCase() : "p");
+        n.textContent = t;
+        out.push(n);
+      });
+      if (out.length) element.replaceWith(...out);
+      return;
+    }
     const hasPhoto = element.querySelector("img, picture");
     const hasCopy = Array.from(element.querySelectorAll("p")).some((p) => (p.textContent || "").trim().length > 60);
     if (hasPhoto && hasCopy) {
@@ -2051,6 +2076,12 @@ var CustomImportScript = (() => {
     return cells;
   }
   function parse18(element, { document }) {
+    if (!element.querySelector(".article--date--and--category, .article__header")) {
+      const head = element.closest("#Block__ArticleHead, .article-head");
+      if (head && head !== element && head.querySelector(".article--date--and--category, .article__header")) {
+        element = head;
+      }
+    }
     if (element.querySelector(".article--date--and--category, .article__header")) {
       const block2 = WebImporter.Blocks.createBlock(document, {
         name: "hero-article (image-blue)",
@@ -2821,6 +2852,25 @@ var CustomImportScript = (() => {
       });
     }
     if (hookName === "afterTransform") {
+      safeQueryAll(root, 'a[onclick*="OpenVideoModal"]').forEach((a) => {
+        const m = (a.getAttribute("onclick") || "").match(/OpenVideoModal\(\s*['"`]([\w-]{6,})['"`]/);
+        if (m) a.setAttribute("href", `https://www.youtube.com/watch?v=${m[1]}`);
+        a.removeAttribute("role");
+        if (/^play video$/i.test(a.getAttribute("title") || "")) a.removeAttribute("title");
+      });
+      safeQueryAll(root, "#Block__UserComments .comment-detail button").forEach((el) => el.remove());
+      safeQueryAll(root, "#Block__UserComments span.u-bold").forEach((span) => {
+        const strong = document.createElement("strong");
+        while (span.firstChild) strong.appendChild(span.firstChild);
+        span.replaceWith(strong);
+      });
+      safeQueryAll(root, "#Block__UserComments p.u-italic").forEach((p) => {
+        if (p.querySelector("em, i")) return;
+        const em = document.createElement("em");
+        while (p.firstChild) em.appendChild(p.firstChild);
+        p.appendChild(em);
+      });
+      safeQueryAll(root, ".video-library__pagination button").forEach((el) => el.remove());
       removeAll(root, [
         "#Top",
         "#mobileTop",
@@ -26221,6 +26271,36 @@ var CustomImportScript = (() => {
         "name": "article-head",
         "selector": [
           "#Block__ArticleHead"
+        ],
+        "style": null,
+        "blocks": [],
+        "defaultContent": []
+      },
+      {
+        "id": "article-body",
+        "name": "article-body",
+        "selector": [
+          "#Block__ArticleBody"
+        ],
+        "style": "article",
+        "blocks": [],
+        "defaultContent": []
+      },
+      {
+        "id": "video-library",
+        "name": "video-library",
+        "selector": [
+          "#VideoLibraryContainer"
+        ],
+        "style": "video-library",
+        "blocks": [],
+        "defaultContent": []
+      },
+      {
+        "id": "video-library-after",
+        "name": "video-library-after",
+        "selector": [
+          "#VideoLibraryContainer ~ div"
         ],
         "style": null,
         "blocks": [],

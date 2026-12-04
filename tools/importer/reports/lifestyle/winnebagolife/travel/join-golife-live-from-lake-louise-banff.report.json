@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/join-golife-live-from-lake-louise-banff",
   "path": "lifestyle/winnebagolife/travel/join-golife-live-from-lake-louise-banff",
-  "timestamp": "2026-12-04T04:45:04.448Z",
+  "timestamp": "2026-12-04T07:42:50.111Z",
   "title": "Join GoLife Live from Lake Louise & Banff - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

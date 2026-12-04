@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/pros-cons-of-stationary-rving",
+  "path": "lifestyle/winnebagolife/life/pros-cons-of-stationary-rving",
+  "timestamp": "2026-12-04T08:00:28.369Z",
+  "title": "Pros & Cons of Stationary RVing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

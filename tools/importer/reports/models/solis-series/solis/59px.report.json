@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series/solis/59px",
+  "path": "models/solis-series/solis/59px",
+  "timestamp": "2026-12-04T05:35:54.144Z",
+  "title": "Winnebago Solis 59PX | Extended-Wheelbase Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/solis/59px/exterior",
+    "fragments/gallery/models/solis-series/solis/59px/interior",
+    "fragments/gallery/models/solis-series/solis/59px/video",
+    "fragments/gallery/models/solis-series/solis/59px/360"
+  ],
+  "importScript": "94644fe54025"
+}

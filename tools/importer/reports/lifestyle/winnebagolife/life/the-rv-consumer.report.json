@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-rv-consumer",
+  "path": "lifestyle/winnebagolife/life/the-rv-consumer",
+  "timestamp": "2026-12-04T08:03:49.761Z",
+  "title": "The RV Consumer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

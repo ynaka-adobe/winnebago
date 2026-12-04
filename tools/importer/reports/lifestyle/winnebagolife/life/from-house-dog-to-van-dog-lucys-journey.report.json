@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/from-house-dog-to-van-dog-lucys-journey",
+  "path": "lifestyle/winnebagolife/life/from-house-dog-to-van-dog-lucys-journey",
+  "timestamp": "2026-12-04T07:55:40.638Z",
+  "title": "From House Dog to Van Dog: Lucy's Journey - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

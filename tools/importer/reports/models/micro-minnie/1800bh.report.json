@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/1800bh",
+  "path": "models/micro-minnie/1800bh",
+  "timestamp": "2026-12-04T04:59:41.733Z",
+  "title": "Micro Minnie 1800BH Travel Trailer | Compact Bunkhouse - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/1800bh/interior",
+    "fragments/gallery/models/micro-minnie/1800bh/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

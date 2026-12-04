@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/four-days-in-glacier",
   "path": "lifestyle/winnebagolife/travel/four-days-in-glacier",
-  "timestamp": "2026-12-04T04:42:31.806Z",
+  "timestamp": "2026-12-04T07:40:46.416Z",
   "title": "Four Days in Glacier - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

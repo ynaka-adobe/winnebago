@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/winter-rving-adventures-with-the-family",
+  "path": "lifestyle/winnebagolife/travel/winter-rving-adventures-with-the-family",
+  "timestamp": "2026-12-04T07:50:05.577Z",
+  "title": "Winter RVing Adventures with the Family - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

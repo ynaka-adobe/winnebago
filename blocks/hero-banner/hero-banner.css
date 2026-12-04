@@ -708,3 +708,42 @@ main .hero-banner.dark.hero-banner-headline a.button:focus {
     padding: 0;
   }
 }
+
+/* ---- option: center - plain photo hero (no scrim) with a centred white title + subtitle
+   (source .u-ta-center over the photo, e.g. the owners video library banner) ---- */
+.hero-banner.center.hero-banner-photo {
+  padding: 0 20px;
+  color: rgb(255 255 255);
+}
+
+.hero-banner.center :is(h1, h2) {
+  max-width: none;
+  margin: 0 0 20px;
+  color: rgb(255 255 255);
+  font-family: var(--heading-font-family);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
+.hero-banner.center :is(h3, h4, p) {
+  max-width: none;
+  margin: 0 0 20px;
+  color: rgb(255 255 255);
+  font-family: var(--heading-font-family);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+}
+
+@media (width >= 900px) {
+  .hero-banner.center.hero-banner-photo {
+    padding: 0 20px;
+  }
+
+  .hero-banner.center :is(h1, h2) {
+    font-size: 60px;
+  }
+}

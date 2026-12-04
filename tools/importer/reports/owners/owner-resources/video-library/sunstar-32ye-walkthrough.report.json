@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/sunstar-32ye-walkthrough",
+  "path": "owners/owner-resources/video-library/sunstar-32ye-walkthrough",
+  "timestamp": "2026-12-04T08:06:51.443Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "embed-media",
+    "web-form",
+    "section-nav",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

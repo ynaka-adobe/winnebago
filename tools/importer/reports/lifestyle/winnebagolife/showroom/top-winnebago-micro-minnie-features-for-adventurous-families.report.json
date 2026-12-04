@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/top-winnebago-micro-minnie-features-for-adventurous-families",
+  "path": "lifestyle/winnebagolife/showroom/top-winnebago-micro-minnie-features-for-adventurous-families",
+  "timestamp": "2026-12-04T08:12:53.610Z",
+  "title": "Top Winnebago Micro Minnie Features for Families",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

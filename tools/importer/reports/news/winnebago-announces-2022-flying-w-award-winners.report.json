@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-announces-2022-flying-w-award-winners",
+  "path": "news/winnebago-announces-2022-flying-w-award-winners",
+  "timestamp": "2026-12-04T07:50:38.596Z",
+  "title": "Winnebago Announces 2022 Flying W Award Winners",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

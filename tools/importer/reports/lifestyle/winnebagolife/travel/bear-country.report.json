@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/bear-country",
+  "path": "lifestyle/winnebagolife/travel/bear-country",
+  "timestamp": "2026-12-04T08:18:27.634Z",
+  "title": "Bear Country! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

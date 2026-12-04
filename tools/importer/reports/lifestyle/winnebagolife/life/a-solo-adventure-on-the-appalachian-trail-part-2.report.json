@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-solo-adventure-on-the-appalachian-trail-part-2",
+  "path": "lifestyle/winnebagolife/life/a-solo-adventure-on-the-appalachian-trail-part-2",
+  "timestamp": "2026-12-04T07:52:22.566Z",
+  "title": "A Solo Adventure on the Appalachian Trail - Part 2 - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

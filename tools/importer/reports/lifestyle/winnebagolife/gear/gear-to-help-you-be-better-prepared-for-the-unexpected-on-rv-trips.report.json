@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gear-to-help-you-be-better-prepared-for-the-unexpected-on-rv-trips",
+  "path": "lifestyle/winnebagolife/gear/gear-to-help-you-be-better-prepared-for-the-unexpected-on-rv-trips",
+  "timestamp": "2026-12-04T07:45:18.180Z",
+  "title": "Gear to Help You Be Better Prepared for the Unexpected on RV Trips - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

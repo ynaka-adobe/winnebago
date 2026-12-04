@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/view",
+  "path": "view",
+  "timestamp": "2026-12-04T06:08:36.991Z",
+  "title": "Winnebago View & Navion | Luxury Class C Motorhomes",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "carousel-feature",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/view/exterior",
+    "fragments/gallery/view/interior",
+    "fragments/gallery/view/video"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/full-review-video-tour-of-the-winnebago-elora-compact-rv",
+  "path": "lifestyle/winnebagolife/showroom/full-review-video-tour-of-the-winnebago-elora-compact-rv",
+  "timestamp": "2026-12-04T08:09:30.457Z",
+  "title": "Review & Video Tour of the Winnebago Elora Compact RV",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

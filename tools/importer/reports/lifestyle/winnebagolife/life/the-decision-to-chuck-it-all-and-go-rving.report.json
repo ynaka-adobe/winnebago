@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-decision-to-chuck-it-all-and-go-rving",
+  "path": "lifestyle/winnebagolife/life/the-decision-to-chuck-it-all-and-go-rving",
+  "timestamp": "2026-12-04T08:02:56.066Z",
+  "title": "The Decision to Chuck it All and Go RVing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

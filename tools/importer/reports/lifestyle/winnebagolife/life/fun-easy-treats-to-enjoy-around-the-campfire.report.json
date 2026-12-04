@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/fun-easy-treats-to-enjoy-around-the-campfire",
+  "path": "lifestyle/winnebagolife/life/fun-easy-treats-to-enjoy-around-the-campfire",
+  "timestamp": "2026-12-04T07:55:43.845Z",
+  "title": "Fun & Easy Treats to Enjoy Around the Campfire - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/paul-smith-an-original-voice-of-the-customer",
+  "path": "lifestyle/winnebagolife/life/paul-smith-an-original-voice-of-the-customer",
+  "timestamp": "2026-12-04T08:00:02.622Z",
+  "title": "Paul Smith: An Original Voice of the Customer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

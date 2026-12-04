@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/rving-european-style",
+  "path": "lifestyle/winnebagolife/life/rving-european-style",
+  "timestamp": "2026-12-04T08:01:32.076Z",
+  "title": "RVing: European Style - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

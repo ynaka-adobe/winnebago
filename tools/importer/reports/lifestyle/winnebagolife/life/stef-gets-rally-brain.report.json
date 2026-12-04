@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/stef-gets-rally-brain",
+  "path": "lifestyle/winnebagolife/life/stef-gets-rally-brain",
+  "timestamp": "2026-12-04T08:02:06.247Z",
+  "title": "Stef gets \"Rally Brain\" - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

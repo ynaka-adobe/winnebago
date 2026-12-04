@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/tour-a-1959-winnebago-travel-trailer-listen-to-the-owners-story",
+  "path": "lifestyle/winnebagolife/life/tour-a-1959-winnebago-travel-trailer-listen-to-the-owners-story",
+  "timestamp": "2026-12-04T08:04:46.171Z",
+  "title": "Tour a 1959 Winnebago Travel Trailer & Meet the Owner!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

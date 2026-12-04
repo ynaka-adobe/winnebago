@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/captains-chair",
+  "path": "lifestyle/winnebagolife/life/captains-chair",
+  "timestamp": "2026-12-04T07:53:52.456Z",
+  "title": "Captain's Chair - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

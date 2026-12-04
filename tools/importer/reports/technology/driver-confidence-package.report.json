@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/technology/driver-confidence-package",
+  "path": "technology/driver-confidence-package",
+  "timestamp": "2026-12-04T05:34:55.524Z",
+  "title": "Driver Confidence Package - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "cards-product",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media"
+  ],
+  "importScript": "94644fe54025"
+}

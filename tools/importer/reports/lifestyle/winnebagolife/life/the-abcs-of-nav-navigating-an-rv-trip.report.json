@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-abcs-of-nav-navigating-an-rv-trip",
+  "path": "lifestyle/winnebagolife/life/the-abcs-of-nav-navigating-an-rv-trip",
+  "timestamp": "2026-12-04T08:02:35.314Z",
+  "title": "The ABC's of NAV: Navigating an RV Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

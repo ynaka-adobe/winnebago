@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/disneylands-sibling-grows-up",
   "path": "lifestyle/winnebagolife/travel/disneylands-sibling-grows-up",
-  "timestamp": "2026-12-04T04:40:39.431Z",
+  "timestamp": "2026-12-04T07:39:12.878Z",
   "title": "Disneyland's Sibling Grows Up - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

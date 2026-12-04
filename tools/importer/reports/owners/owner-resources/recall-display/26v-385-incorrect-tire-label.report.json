@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/recall-display?filename=26V-385+Incorrect+Tire+Label&parent=Recalls",
+  "path": "owners/owner-resources/recall-display/26v-385-incorrect-tire-label",
+  "timestamp": "2026-12-04T06:05:56.853Z",
+  "title": "Recall Display - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

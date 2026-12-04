@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/tips-for-solo-female-rving",
+  "path": "lifestyle/winnebagolife/life/tips-for-solo-female-rving",
+  "timestamp": "2026-12-04T08:04:34.732Z",
+  "title": "Tips for Solo Female RVing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

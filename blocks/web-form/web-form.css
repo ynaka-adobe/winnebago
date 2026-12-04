@@ -257,3 +257,140 @@ main .web-form .web-form-actions .button:not(:disabled):focus {
     margin-top: 12px;
   }
 }
+
+/* stylelint-disable no-descending-specificity */
+
+/* ---- comment layout (JS: only visible field is a textarea) - source #Block__UserComments
+   form: static label above a 10-row textarea, red "Submit" pill floated right ---- */
+.web-form.web-form-comment {
+  padding: 0;
+}
+
+.web-form.web-form-comment .web-form-form {
+  display: block;
+}
+
+.web-form.web-form-comment .web-form-field {
+  margin: 0 0 20px;
+}
+
+.web-form.web-form-comment .web-form-field.web-form-field-textarea label,
+.web-form.web-form-comment .web-form-field.web-form-field-textarea:is(:focus-within, :has(textarea:not(:placeholder-shown))) label {
+  position: static;
+  display: block;
+  margin: 0;
+  font-size: 16px;
+  line-height: 30px;
+  pointer-events: auto;
+}
+
+.web-form.web-form-comment .web-form-field textarea {
+  height: 285px;
+  min-height: 0;
+  margin-top: 32px;
+  border: 1px solid rgb(241 242 242);
+  border-bottom: 2px solid var(--brand-navy);
+  border-radius: 0;
+  padding: 18px 24px 24px 28px;
+  color: #000;
+}
+
+.web-form.web-form-comment .web-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin: 28px 0 0;
+}
+
+main .web-form.web-form-comment .web-form-actions .button {
+  width: auto;
+  margin: 0 0 16px;
+  border: 2px solid transparent;
+  border-radius: var(--button-radius);
+  padding: 12px 28px;
+  background-color: var(--brand-red);
+  color: rgb(255 255 255);
+  font-size: 16px;
+  line-height: 12px;
+  text-transform: capitalize;
+}
+
+main .web-form.web-form-comment .web-form-actions .button:not(:disabled):hover,
+main .web-form.web-form-comment .web-form-actions .button:not(:disabled):focus {
+  background-color: var(--brand-red-hover);
+  color: rgb(255 255 255);
+}
+
+/* ---- search layout (JS: one text field, no content rows) - source video library search:
+   60px grey bar, label visually hidden, red magnifier button inside the right edge ---- */
+.web-form.web-form-search {
+  padding: 0;
+}
+
+.web-form.web-form-search .web-form-form {
+  position: relative;
+  display: block;
+}
+
+.web-form.web-form-search .web-form-field label {
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.web-form.web-form-search .web-form-field input:not([type="checkbox"]) {
+  height: 60px;
+  border: 2px solid rgb(128 128 128);
+  border-radius: 5px;
+  padding: 0 125px 0 25px;
+  background-color: rgb(241 242 242);
+  color: #000;
+  line-height: 16px;
+}
+
+.web-form.web-form-search .web-form-field input::placeholder {
+  color: rgb(117 117 117);
+}
+
+.web-form.web-form-search .web-form-actions {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+}
+
+main .web-form.web-form-search .web-form-actions .button {
+  position: relative;
+  width: 100px;
+  height: 60px;
+  margin: 0;
+  border: 2px solid var(--brand-red);
+  border-radius: 0 5px 5px 0;
+  padding: 0;
+  background-color: var(--brand-red);
+  color: transparent;
+  font-size: 0;
+}
+
+main .web-form.web-form-search .web-form-actions .button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 30px;
+  height: 30px;
+  background-color: rgb(255 255 255);
+  mask: url('../../icons/search.svg') center / contain no-repeat;
+}
+
+main .web-form.web-form-search .web-form-actions .button:not(:disabled):hover,
+main .web-form.web-form-search .web-form-actions .button:not(:disabled):focus {
+  border-color: var(--brand-red-hover);
+  background-color: var(--brand-red-hover);
+  color: transparent;
+}
+
+.web-form.web-form-search .web-form-status:not(:empty) {
+  margin-top: 8px;
+}

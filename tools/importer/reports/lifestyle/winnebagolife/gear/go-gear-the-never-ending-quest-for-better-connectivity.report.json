@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/go-gear-the-never-ending-quest-for-better-connectivity",
+  "path": "lifestyle/winnebagolife/gear/go-gear-the-never-ending-quest-for-better-connectivity",
+  "timestamp": "2026-12-04T07:45:31.913Z",
+  "title": "Go Gear: The Never-Ending Quest for Better Connectivity - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

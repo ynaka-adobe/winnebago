@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/preview-the-new-winnebago-view-24r-floorplan",
+  "path": "lifestyle/winnebagolife/showroom/preview-the-new-winnebago-view-24r-floorplan",
+  "timestamp": "2026-12-04T08:10:34.527Z",
+  "title": "Preview the New Winnebago View 24R Floorplan!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

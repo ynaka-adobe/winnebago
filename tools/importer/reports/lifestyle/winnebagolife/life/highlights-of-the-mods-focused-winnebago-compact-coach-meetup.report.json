@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/highlights-of-the-mods-focused-winnebago-compact-coach-meetup",
+  "path": "lifestyle/winnebagolife/life/highlights-of-the-mods-focused-winnebago-compact-coach-meetup",
+  "timestamp": "2026-12-04T07:56:29.169Z",
+  "title": "Highlights of the Mods-Focused Winnebago Compact Coach Meetup",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

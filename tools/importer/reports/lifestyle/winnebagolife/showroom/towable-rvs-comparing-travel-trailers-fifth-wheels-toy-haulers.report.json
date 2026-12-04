@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/towable-rvs-comparing-travel-trailers-fifth-wheels-toy-haulers",
+  "path": "lifestyle/winnebagolife/showroom/towable-rvs-comparing-travel-trailers-fifth-wheels-toy-haulers",
+  "timestamp": "2026-12-04T08:13:09.933Z",
+  "title": "Towable RVs: Comparing Travel Trailers, Fifth Wheels & Toy Haulers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

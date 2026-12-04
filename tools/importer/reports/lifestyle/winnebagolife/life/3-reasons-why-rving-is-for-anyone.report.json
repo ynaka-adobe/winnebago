@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/3-reasons-why-rving-is-for-anyone",
+  "path": "lifestyle/winnebagolife/life/3-reasons-why-rving-is-for-anyone",
+  "timestamp": "2026-12-04T07:50:12.851Z",
+  "title": "3 Reasons Why RVing is for Anyone - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/buckling-up-kids-in-an-rv-1",
+  "path": "lifestyle/winnebagolife/life/buckling-up-kids-in-an-rv-1",
+  "timestamp": "2026-12-04T07:53:43.818Z",
+  "title": "Buckling Up Kids in an RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

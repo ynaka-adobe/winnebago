@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/what-a-truma-is-and-why-you-want-one",
+  "path": "lifestyle/winnebagolife/showroom/what-a-truma-is-and-why-you-want-one",
+  "timestamp": "2026-12-04T08:13:32.703Z",
+  "title": "What a Truma is, and Why You Want One! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

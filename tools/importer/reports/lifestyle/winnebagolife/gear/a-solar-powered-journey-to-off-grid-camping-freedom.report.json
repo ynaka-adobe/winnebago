@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/a-solar-powered-journey-to-off-grid-camping-freedom",
+  "path": "lifestyle/winnebagolife/gear/a-solar-powered-journey-to-off-grid-camping-freedom",
+  "timestamp": "2026-12-04T07:44:32.004Z",
+  "title": "A Solar-Powered Journey to Off-Grid Camping Freedom - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

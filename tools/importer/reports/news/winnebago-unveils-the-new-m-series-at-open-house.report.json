@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-unveils-the-new-m-series-at-open-house",
+  "path": "news/winnebago-unveils-the-new-m-series-at-open-house",
+  "timestamp": "2026-12-04T07:51:53.464Z",
+  "title": "Winnebago Unveils the New M Series at Open House",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/upgrading-rv-battery-capacity",
+  "path": "lifestyle/winnebagolife/gear/upgrading-rv-battery-capacity",
+  "timestamp": "2026-12-04T07:49:19.212Z",
+  "title": "Upgrading RV Battery Capacity - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

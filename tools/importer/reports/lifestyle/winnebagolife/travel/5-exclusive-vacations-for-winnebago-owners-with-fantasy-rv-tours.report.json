@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/5-exclusive-vacations-for-winnebago-owners-with-fantasy-rv-tours",
+  "path": "lifestyle/winnebagolife/travel/5-exclusive-vacations-for-winnebago-owners-with-fantasy-rv-tours",
+  "timestamp": "2026-12-04T08:15:19.184Z",
+  "title": "5 Vacations for Winnebago Owners with Fantasy RV Tours",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

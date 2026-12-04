@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/winnebago-erv2-charging-the-lithium-house-system",
+  "path": "owners/owner-resources/video-library/winnebago-erv2-charging-the-lithium-house-system",
+  "timestamp": "2026-12-04T08:14:24.123Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "web-form",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

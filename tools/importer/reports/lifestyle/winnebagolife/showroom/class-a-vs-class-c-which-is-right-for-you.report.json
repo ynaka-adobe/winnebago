@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/class-a-vs-class-c-which-is-right-for-you",
+  "path": "lifestyle/winnebagolife/showroom/class-a-vs-class-c-which-is-right-for-you",
+  "timestamp": "2026-12-04T08:08:14.653Z",
+  "title": "Class A vs. Class C: Which is Right for You? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

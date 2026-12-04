@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive",
+  "path": "models/thrive",
+  "timestamp": "2026-12-04T05:39:28.657Z",
+  "title": "Winnebago Thrive Travel Trailer | Camping Trailers for Half-Ton Trucks",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic"
+  ],
+  "fragments": [
+    "fragments/gallery/models/thrive/exterior",
+    "fragments/gallery/models/thrive/interior",
+    "fragments/gallery/models/thrive/video"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rving-to-5-awe-inspiring-national-parks-in-the-canadian-rockies",
+  "path": "lifestyle/winnebagolife/travel/rving-to-5-awe-inspiring-national-parks-in-the-canadian-rockies",
+  "timestamp": "2026-12-04T07:45:39.358Z",
+  "title": "RVing to 5 Awe-Inspiring Canadian National Parks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

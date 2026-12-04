@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-business-approach-to-buying-a-motorhome",
+  "path": "lifestyle/winnebagolife/life/a-business-approach-to-buying-a-motorhome",
+  "timestamp": "2026-12-04T07:51:31.583Z",
+  "title": "A business approach to buying a motorhome - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

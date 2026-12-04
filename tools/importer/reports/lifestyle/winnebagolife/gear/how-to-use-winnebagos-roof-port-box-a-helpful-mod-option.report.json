@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/how-to-use-winnebagos-roof-port-box-a-helpful-mod-option",
+  "path": "lifestyle/winnebagolife/gear/how-to-use-winnebagos-roof-port-box-a-helpful-mod-option",
+  "timestamp": "2026-12-04T07:47:03.292Z",
+  "title": "How to Use Winnebago's Roof Port Box (+ A Helpful Mod)",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

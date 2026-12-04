@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/why-the-berkey-water-filter-is-our-1-rv-must-have",
+  "path": "lifestyle/winnebagolife/gear/why-the-berkey-water-filter-is-our-1-rv-must-have",
+  "timestamp": "2026-12-04T07:49:39.973Z",
+  "title": "Why the Berkey Water Filter is our #1 RV Must-Have - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

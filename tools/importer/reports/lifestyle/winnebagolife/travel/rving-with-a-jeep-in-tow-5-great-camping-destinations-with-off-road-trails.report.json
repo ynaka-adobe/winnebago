@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rving-with-a-jeep-in-tow-5-great-camping-destinations-with-off-road-trails",
+  "path": "lifestyle/winnebagolife/travel/rving-with-a-jeep-in-tow-5-great-camping-destinations-with-off-road-trails",
+  "timestamp": "2026-12-04T07:45:46.070Z",
+  "title": "5 Great Camping Destinations with Off-Road Jeep Trails - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/liftoff-the-herzogs-hit-the-highway",
   "path": "lifestyle/winnebagolife/travel/liftoff-the-herzogs-hit-the-highway",
-  "timestamp": "2026-12-04T04:45:33.500Z",
+  "timestamp": "2026-12-04T07:43:21.273Z",
   "title": "Liftoff: the Herzogs hit the highway - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

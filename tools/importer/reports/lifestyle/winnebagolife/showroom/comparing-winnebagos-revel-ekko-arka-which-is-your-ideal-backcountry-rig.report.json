@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/comparing-winnebagos-revel-ekko-arka-which-is-your-ideal-backcountry-rig",
+  "path": "lifestyle/winnebagolife/showroom/comparing-winnebagos-revel-ekko-arka-which-is-your-ideal-backcountry-rig",
+  "timestamp": "2026-12-04T08:08:23.532Z",
+  "title": "Comparing Winnebago’s Revel, EKKO & ARKA Off-Road RVs",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

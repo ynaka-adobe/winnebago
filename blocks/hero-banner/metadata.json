@@ -68,6 +68,10 @@
     {
       "class": "centered",
       "label": "Centered"
+    },
+    {
+      "class": "center",
+      "label": "Center"
     }
   ],
   "canonicalModel": "standalone",

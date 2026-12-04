@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/alaska-10-things-you-have-to-do",
+  "path": "lifestyle/winnebagolife/travel/alaska-10-things-you-have-to-do",
+  "timestamp": "2026-12-04T08:17:28.916Z",
+  "title": "Alaska: 10 Things You Have To Do - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

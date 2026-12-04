@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/healthy-rv-eating-curried-cauliflower-bisque",
+  "path": "lifestyle/winnebagolife/gear/healthy-rv-eating-curried-cauliflower-bisque",
+  "timestamp": "2026-12-04T07:46:32.265Z",
+  "title": "Healthy RV Eating: Curried Cauliflower Bisque - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

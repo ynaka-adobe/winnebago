@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/top-5-benefits-of-getting-service-done-at-the-winnebago-factory",
+  "path": "lifestyle/winnebagolife/education/top-5-benefits-of-getting-service-done-at-the-winnebago-factory",
+  "timestamp": "2026-12-04T07:43:09.299Z",
+  "title": "Benefits of Getting Service at the Winnebago Factory",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

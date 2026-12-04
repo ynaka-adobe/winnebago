@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/new-to-rving-learn-about-the-basics",
+  "path": "lifestyle/winnebagolife/showroom/new-to-rving-learn-about-the-basics",
+  "timestamp": "2026-12-04T08:10:27.715Z",
+  "title": "New to RVing? Learn About the Basics - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article",
+    "table-comparison"
+  ],
+  "importScript": "6001c6309c53"
+}

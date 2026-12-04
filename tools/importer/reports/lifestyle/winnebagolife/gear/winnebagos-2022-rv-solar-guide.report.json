@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/winnebagos-2022-rv-solar-guide",
+  "path": "lifestyle/winnebagolife/gear/winnebagos-2022-rv-solar-guide",
+  "timestamp": "2026-12-04T07:49:45.778Z",
+  "title": "Guide to RV Solar Upgrades from Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

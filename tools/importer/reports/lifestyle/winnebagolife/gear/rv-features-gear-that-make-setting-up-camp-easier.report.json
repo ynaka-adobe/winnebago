@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/rv-features-gear-that-make-setting-up-camp-easier",
+  "path": "lifestyle/winnebagolife/gear/rv-features-gear-that-make-setting-up-camp-easier",
+  "timestamp": "2026-12-04T07:47:55.165Z",
+  "title": "RV Features & Gear that Make Setting Up Camp Easier! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

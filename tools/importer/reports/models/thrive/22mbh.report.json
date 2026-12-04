@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive/22mbh",
+  "path": "models/thrive/22mbh",
+  "timestamp": "2026-12-04T05:41:14.064Z",
+  "title": "22MBH - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/thrive/22mbh/interior",
+    "fragments/gallery/models/thrive/22mbh/exterior",
+    "fragments/gallery/models/thrive/22mbh/360"
+  ],
+  "importScript": "94644fe54025"
+}

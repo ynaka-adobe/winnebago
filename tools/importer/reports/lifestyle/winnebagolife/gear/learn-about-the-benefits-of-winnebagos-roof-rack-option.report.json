@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/learn-about-the-benefits-of-winnebagos-roof-rack-option",
+  "path": "lifestyle/winnebagolife/gear/learn-about-the-benefits-of-winnebagos-roof-rack-option",
+  "timestamp": "2026-12-04T07:47:26.127Z",
+  "title": "Benefits of Winnebago's Roof Rack Option",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

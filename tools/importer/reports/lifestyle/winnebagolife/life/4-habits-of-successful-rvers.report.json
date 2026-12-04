@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/4-habits-of-successful-rvers",
+  "path": "lifestyle/winnebagolife/life/4-habits-of-successful-rvers",
+  "timestamp": "2026-12-04T07:50:22.927Z",
+  "title": "4 Habits of Successful RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

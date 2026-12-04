@@ -104,6 +104,35 @@ export default function transform(hookName, element, payload) {
   }
 
   if (hookName === 'afterTransform') {
+    // Inline YouTube links that the site script turned into modal triggers
+    // (<a href="javascript:void(0)" onclick="Video.OpenVideoModal('pzaybe87q3A')">, article
+    // bodies): restore the real video URL before the onclick attribute is dropped below.
+    safeQueryAll(root, 'a[onclick*="OpenVideoModal"]').forEach((a) => {
+      const m = (a.getAttribute('onclick') || '').match(/OpenVideoModal\(\s*['"`]([\w-]{6,})['"`]/);
+      if (m) a.setAttribute('href', `https://www.youtube.com/watch?v=${m[1]}`);
+      a.removeAttribute('role');
+      if (/^play video$/i.test(a.getAttribute('title') || '')) a.removeAttribute('title');
+    });
+
+    // Article comments (#Block__UserComments): keep the posted comments, drop the script-only
+    // "Reply" buttons, keep the bold author name; the italic moderation note becomes <em>.
+    safeQueryAll(root, '#Block__UserComments .comment-detail button').forEach((el) => el.remove());
+    safeQueryAll(root, '#Block__UserComments span.u-bold').forEach((span) => {
+      const strong = document.createElement('strong');
+      while (span.firstChild) strong.appendChild(span.firstChild);
+      span.replaceWith(strong);
+    });
+    safeQueryAll(root, '#Block__UserComments p.u-italic').forEach((p) => {
+      if (p.querySelector('em, i')) return;
+      const em = document.createElement('em');
+      while (p.firstChild) em.appendChild(p.firstChild);
+      p.appendChild(em);
+    });
+
+    // Video library pagination: the prev/next buttons only carry screen-reader text
+    // ("Previous Page" / "Next Page"); the visible copy is "Page 1 of 1".
+    safeQueryAll(root, '.video-library__pagination button').forEach((el) => el.remove());
+
     // Site chrome
     removeAll(root, [
       '#Top',

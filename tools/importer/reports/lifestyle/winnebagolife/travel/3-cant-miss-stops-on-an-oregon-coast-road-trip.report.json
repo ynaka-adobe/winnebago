@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/3-cant-miss-stops-on-an-oregon-coast-road-trip",
+  "path": "lifestyle/winnebagolife/travel/3-cant-miss-stops-on-an-oregon-coast-road-trip",
+  "timestamp": "2026-12-04T08:15:03.662Z",
+  "title": "3 Can't-Miss Stops on an Oregon Coast Road Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

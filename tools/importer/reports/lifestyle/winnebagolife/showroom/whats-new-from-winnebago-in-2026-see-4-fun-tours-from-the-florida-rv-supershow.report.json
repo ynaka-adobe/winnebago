@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/whats-new-from-winnebago-in-2026-see-4-fun-tours-from-the-florida-rv-supershow",
+  "path": "lifestyle/winnebagolife/showroom/whats-new-from-winnebago-in-2026-see-4-fun-tours-from-the-florida-rv-supershow",
+  "timestamp": "2026-12-04T08:13:35.503Z",
+  "title": "What’s New from Winnebago in 2026? See 4 Fun RV Tours!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

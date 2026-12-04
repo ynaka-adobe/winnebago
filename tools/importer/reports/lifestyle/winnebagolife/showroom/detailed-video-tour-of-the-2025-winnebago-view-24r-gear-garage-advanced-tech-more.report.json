@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/detailed-video-tour-of-the-2025-winnebago-view-24r-gear-garage-advanced-tech-more",
+  "path": "lifestyle/winnebagolife/showroom/detailed-video-tour-of-the-2025-winnebago-view-24r-gear-garage-advanced-tech-more",
+  "timestamp": "2026-12-04T08:08:51.199Z",
+  "title": "Detailed Video Tour of the 2025 Winnebago View 24R",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

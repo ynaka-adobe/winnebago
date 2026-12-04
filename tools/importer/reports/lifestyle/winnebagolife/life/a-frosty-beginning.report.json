@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-frosty-beginning",
+  "path": "lifestyle/winnebagolife/life/a-frosty-beginning",
+  "timestamp": "2026-12-04T07:51:47.518Z",
+  "title": "A Frosty Beginning - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/8-tips-for-hiking-with-young-kids",
+  "path": "lifestyle/winnebagolife/life/8-tips-for-hiking-with-young-kids",
+  "timestamp": "2026-12-04T07:51:25.712Z",
+  "title": "8 Tips for Hiking with Young Kids - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

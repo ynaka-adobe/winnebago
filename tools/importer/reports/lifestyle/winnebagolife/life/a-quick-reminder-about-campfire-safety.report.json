@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-quick-reminder-about-campfire-safety",
+  "path": "lifestyle/winnebagolife/life/a-quick-reminder-about-campfire-safety",
+  "timestamp": "2026-12-04T07:52:06.272Z",
+  "title": "A Quick Reminder About Campfire Safety - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/7-ways-to-add-adventure-along-your-rv-route",
+  "path": "lifestyle/winnebagolife/travel/7-ways-to-add-adventure-along-your-rv-route",
+  "timestamp": "2026-12-04T08:16:19.667Z",
+  "title": "7 Ways to Add Adventure Along Your RV Route - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

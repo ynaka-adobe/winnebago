@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/locker-love",
+  "path": "lifestyle/winnebagolife/gear/locker-love",
+  "timestamp": "2026-12-04T07:47:28.800Z",
+  "title": "Locker Love - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

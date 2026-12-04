@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/in-depth-guide-for-an-rv-spring-cleaning-check",
+  "path": "lifestyle/winnebagolife/gear/in-depth-guide-for-an-rv-spring-cleaning-check",
+  "timestamp": "2026-12-04T07:47:15.119Z",
+  "title": "In-Depth Guide for an RV Spring Cleaning & Check - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "embed-media",
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

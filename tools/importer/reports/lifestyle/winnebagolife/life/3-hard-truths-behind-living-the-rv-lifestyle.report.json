@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/3-hard-truths-behind-living-the-rv-lifestyle",
+  "path": "lifestyle/winnebagolife/life/3-hard-truths-behind-living-the-rv-lifestyle",
+  "timestamp": "2026-12-04T07:50:10.465Z",
+  "title": "3 Hard Truths Behind Living the RV Lifestyle - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

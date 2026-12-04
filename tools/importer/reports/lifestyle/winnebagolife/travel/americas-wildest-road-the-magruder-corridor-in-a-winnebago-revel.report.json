@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/americas-wildest-road-the-magruder-corridor-in-a-winnebago-revel",
+  "path": "lifestyle/winnebagolife/travel/americas-wildest-road-the-magruder-corridor-in-a-winnebago-revel",
+  "timestamp": "2026-12-04T08:17:36.615Z",
+  "title": "Guide to the Magruder Corridor in a Winnebago Revel",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

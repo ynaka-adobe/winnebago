@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gogear-cell-boosters",
+  "path": "lifestyle/winnebagolife/gear/gogear-cell-boosters",
+  "timestamp": "2026-12-04T07:45:43.714Z",
+  "title": "GoGear: Cell Boosters - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

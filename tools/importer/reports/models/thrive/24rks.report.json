@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive/24rks",
+  "path": "models/thrive/24rks",
+  "timestamp": "2026-12-04T05:43:52.938Z",
+  "title": "24RKS - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/thrive/24rks/interior",
+    "fragments/gallery/models/thrive/24rks/360"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rvers-guide-to-the-redwood-parks-in-california",
+  "path": "lifestyle/winnebagolife/travel/rvers-guide-to-the-redwood-parks-in-california",
+  "timestamp": "2026-12-04T07:45:18.607Z",
+  "title": "RVers Guide to the Redwood Parks in California - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

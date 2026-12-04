@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/how-it-started-vs-how-its-going-5-years-of-towing-a-winnebago-with-an-electric-vehicle",
+  "path": "lifestyle/winnebagolife/life/how-it-started-vs-how-its-going-5-years-of-towing-a-winnebago-with-an-electric-vehicle",
+  "timestamp": "2026-12-04T07:56:44.309Z",
+  "title": "5 Years of Towing a Winnebago with an Electric Vehicle",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

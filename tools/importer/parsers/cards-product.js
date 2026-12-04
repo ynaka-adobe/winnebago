@@ -222,6 +222,11 @@ function floorplanCard(card, document) {
   }
   const callout = cleanText(card.querySelector('.floorplan-tab-callout'));
   if (callout) body.push(makeP(callout, document));
+  // Text cell (title, price, specs, description, CTA); image stays in the first cell.
+  // Optional price line under the floorplan name (span.starting-price "Starting At: $156,254"):
+  // present on some series pages (Solis), absent on others, so only added when found.
+  const price = cleanText(card.querySelector('.starting-price'));
+  if (price) body.push(makeP(price, document));
   const stats = Array.from(card.querySelectorAll('.floorplan-data--cell')).map((cell) => {
     const label = cleanText(cell.querySelector('strong, b'));
     const value = cleanText(cell).replace(label, '').trim();

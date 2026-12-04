@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/4-tips-for-minimizing-your-possessions",
+  "path": "lifestyle/winnebagolife/life/4-tips-for-minimizing-your-possessions",
+  "timestamp": "2026-12-04T07:50:32.436Z",
+  "title": "4 Tips for Minimizing Your Possessions - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

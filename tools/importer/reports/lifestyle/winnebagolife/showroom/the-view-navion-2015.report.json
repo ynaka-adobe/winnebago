@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-view-navion-2015",
+  "path": "lifestyle/winnebagolife/showroom/the-view-navion-2015",
+  "timestamp": "2026-12-04T08:12:37.545Z",
+  "title": "The View/Navion 2015 - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

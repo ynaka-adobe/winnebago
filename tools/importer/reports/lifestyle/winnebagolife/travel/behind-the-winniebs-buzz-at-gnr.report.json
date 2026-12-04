@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/behind-the-winniebs-buzz-at-gnr",
   "path": "lifestyle/winnebagolife/travel/behind-the-winniebs-buzz-at-gnr",
-  "timestamp": "2026-12-04T04:38:55.614Z",
+  "timestamp": "2026-12-04T07:37:49.512Z",
   "title": "Behind the WinnieBs Buzz at GNR - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

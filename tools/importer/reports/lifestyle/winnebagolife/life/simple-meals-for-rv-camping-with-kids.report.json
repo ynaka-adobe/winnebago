@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/simple-meals-for-rv-camping-with-kids",
+  "path": "lifestyle/winnebagolife/life/simple-meals-for-rv-camping-with-kids",
+  "timestamp": "2026-12-04T08:01:54.519Z",
+  "title": "Simple Meals for RV Camping with Kids - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

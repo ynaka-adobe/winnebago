@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-beautiful-failure",
+  "path": "lifestyle/winnebagolife/travel/a-beautiful-failure",
+  "timestamp": "2026-12-04T08:16:22.072Z",
+  "title": "A Beautiful Failure - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

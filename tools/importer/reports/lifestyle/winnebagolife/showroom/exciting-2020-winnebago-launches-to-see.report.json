@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/exciting-2020-winnebago-launches-to-see",
+  "path": "lifestyle/winnebagolife/showroom/exciting-2020-winnebago-launches-to-see",
+  "timestamp": "2026-12-04T08:08:57.516Z",
+  "title": "Exciting 2020 Winnebago Launches to See!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

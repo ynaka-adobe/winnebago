@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-launches-solis-and-voyage-at-elkhart-open-house",
+  "path": "news/winnebago-launches-solis-and-voyage-at-elkhart-open-house",
+  "timestamp": "2026-12-04T07:51:27.250Z",
+  "title": "Winnebago Launches Solis and Voyage at Elkhart Open House",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

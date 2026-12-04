@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/lights-camera-rving",
+  "path": "lifestyle/winnebagolife/life/lights-camera-rving",
+  "timestamp": "2026-12-04T07:58:24.132Z",
+  "title": "Lights, Camera, RVing! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

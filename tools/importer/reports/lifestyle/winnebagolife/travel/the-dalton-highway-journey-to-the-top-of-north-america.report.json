@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-dalton-highway-journey-to-the-top-of-north-america",
+  "path": "lifestyle/winnebagolife/travel/the-dalton-highway-journey-to-the-top-of-north-america",
+  "timestamp": "2026-12-04T07:46:42.581Z",
+  "title": "The Dalton Highway: Journey to the Top of North America - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

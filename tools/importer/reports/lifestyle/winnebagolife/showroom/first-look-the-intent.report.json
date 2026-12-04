@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/first-look-the-intent",
+  "path": "lifestyle/winnebagolife/showroom/first-look-the-intent",
+  "timestamp": "2026-12-04T08:09:18.937Z",
+  "title": "First Look: The Intent - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

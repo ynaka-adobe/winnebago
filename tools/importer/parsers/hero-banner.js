@@ -151,6 +151,9 @@ export default function parse(element, { document }) {
   else if (greyBackdrop && section.classList.contains('paragraphContainerDesignLayout1')) variant = darkened ? 'dark-grey' : 'grey';
   else if (hiddenHeading || element.querySelector('.screen-height, .paragraph-container--height-screen')) variant = 'dark-2';
   else if (element.querySelector('.image-filter--darken')) variant = 'dark';
+  // plain photo hero whose title + subtitle are centred white text (.u-ta-center, section
+  // color #fff, e.g. the owners video library "Video Library" banner) -> 'center'
+  else if (element.querySelector('.u-ta-center :is(h1, h2, h3)') && /(^|;)\s*color\s*:\s*#fff(fff)?\b/.test(sectionStyle)) variant = 'center';
   const name = variant ? `hero-banner (${variant})` : 'hero-banner';
 
   const block = WebImporter.Blocks.createBlock(document, { name, cells });

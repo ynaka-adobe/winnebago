@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/winnebago-hike-100-flx-quick-tour",
+  "path": "owners/owner-resources/video-library/winnebago-hike-100-flx-quick-tour",
+  "timestamp": "2026-12-04T08:15:40.867Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "embed-media",
+    "web-form",
+    "section-nav",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

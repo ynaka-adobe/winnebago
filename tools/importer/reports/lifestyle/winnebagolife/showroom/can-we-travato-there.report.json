@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/can-we-travato-there",
+  "path": "lifestyle/winnebagolife/showroom/can-we-travato-there",
+  "timestamp": "2026-12-04T08:08:05.563Z",
+  "title": "Can We Travato There? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

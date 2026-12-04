@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/preventative-rv-maintenance-care-part-2-inside-checks",
+  "path": "lifestyle/winnebagolife/life/preventative-rv-maintenance-care-part-2-inside-checks",
+  "timestamp": "2026-12-04T08:00:17.518Z",
+  "title": "Preventative RV Maintenance & Care: Part 2 -- Inside Checks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

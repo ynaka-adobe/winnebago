@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-perfect-fall-foliage-rv-trip",
+  "path": "lifestyle/winnebagolife/travel/the-perfect-fall-foliage-rv-trip",
+  "timestamp": "2026-12-04T07:47:18.868Z",
+  "title": "The Perfect Fall Foliage RV Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

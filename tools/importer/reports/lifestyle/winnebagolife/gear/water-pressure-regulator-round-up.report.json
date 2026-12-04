@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/water-pressure-regulator-round-up",
+  "path": "lifestyle/winnebagolife/gear/water-pressure-regulator-round-up",
+  "timestamp": "2026-12-04T07:49:27.307Z",
+  "title": "RV Water Pressure Regulator Round-Up - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

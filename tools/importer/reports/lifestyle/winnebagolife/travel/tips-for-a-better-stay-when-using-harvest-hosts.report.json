@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/tips-for-a-better-stay-when-using-harvest-hosts",
+  "path": "lifestyle/winnebagolife/travel/tips-for-a-better-stay-when-using-harvest-hosts",
+  "timestamp": "2026-12-04T07:47:50.683Z",
+  "title": "Tips for a Better Stay When Using Harvest Hosts - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

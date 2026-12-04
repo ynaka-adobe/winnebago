@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-long-day-of-driving-now-what",
+  "path": "lifestyle/winnebagolife/life/a-long-day-of-driving-now-what",
+  "timestamp": "2026-12-04T07:51:57.647Z",
+  "title": "A Long Day of Driving: Now What? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/rv-maintenance-without-the-overwhelm",
+  "path": "lifestyle/winnebagolife/education/rv-maintenance-without-the-overwhelm",
+  "timestamp": "2026-12-04T07:42:26.368Z",
+  "title": "RV Maintenance Without the Overwhelm - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

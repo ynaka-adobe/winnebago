@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/going-small-to-go-big",
+  "path": "lifestyle/winnebagolife/life/going-small-to-go-big",
+  "timestamp": "2026-12-04T07:56:05.153Z",
+  "title": "Going Small to Go Big - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/top-things-to-do-when-visiting-miami",
+  "path": "lifestyle/winnebagolife/travel/top-things-to-do-when-visiting-miami",
+  "timestamp": "2026-12-04T07:48:19.966Z",
+  "title": "Top Things to Do When Visiting Miami - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

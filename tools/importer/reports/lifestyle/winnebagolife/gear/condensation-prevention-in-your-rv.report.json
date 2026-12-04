@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/condensation-prevention-in-your-rv",
+  "path": "lifestyle/winnebagolife/gear/condensation-prevention-in-your-rv",
+  "timestamp": "2026-12-04T07:45:06.479Z",
+  "title": "Condensation Prevention in your RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebagos-all-new-access-travel-trailer-makes-it-easier-and-more-affordable-to-enjoy-the-outdoors",
+  "path": "news/winnebagos-all-new-access-travel-trailer-makes-it-easier-and-more-affordable-to-enjoy-the-outdoors",
+  "timestamp": "2026-12-04T07:52:00.067Z",
+  "title": "Winnebago’s All-New “Access” Travel Trailer Makes it Easier and More Affordable to Enjoy the Outdoors",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

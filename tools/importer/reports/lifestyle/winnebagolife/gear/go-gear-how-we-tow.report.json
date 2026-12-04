@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/go-gear-how-we-tow",
+  "path": "lifestyle/winnebagolife/gear/go-gear-how-we-tow",
+  "timestamp": "2026-12-04T07:45:26.621Z",
+  "title": "Go Gear: How we tow - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

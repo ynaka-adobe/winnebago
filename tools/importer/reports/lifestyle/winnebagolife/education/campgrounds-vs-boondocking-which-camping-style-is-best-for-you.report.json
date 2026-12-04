@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/campgrounds-vs-boondocking-which-camping-style-is-best-for-you",
   "path": "lifestyle/winnebagolife/education/campgrounds-vs-boondocking-which-camping-style-is-best-for-you",
-  "timestamp": "2026-12-04T04:46:37.044Z",
+  "timestamp": "2026-12-04T07:40:29.502Z",
   "title": "Campgrounds vs. Boondocking: Pros & Cons of Each - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

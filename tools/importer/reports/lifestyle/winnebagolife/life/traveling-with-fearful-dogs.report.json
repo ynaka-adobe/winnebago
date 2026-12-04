@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/traveling-with-fearful-dogs",
+  "path": "lifestyle/winnebagolife/life/traveling-with-fearful-dogs",
+  "timestamp": "2026-12-04T08:05:07.073Z",
+  "title": "Traveling with Fearful Dogs - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

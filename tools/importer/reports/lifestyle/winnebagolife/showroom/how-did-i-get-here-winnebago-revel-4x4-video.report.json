@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/how-did-i-get-here-winnebago-revel-4x4-video",
+  "path": "lifestyle/winnebagolife/showroom/how-did-i-get-here-winnebago-revel-4x4-video",
+  "timestamp": "2026-12-04T08:09:48.657Z",
+  "title": "How did I get here? - Winnebago Revel 4X4 Video",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/how-to-add-learning-to-your-travels",
+  "path": "lifestyle/winnebagolife/life/how-to-add-learning-to-your-travels",
+  "timestamp": "2026-12-04T07:56:50.296Z",
+  "title": "How to Add Learning to Your Travels - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

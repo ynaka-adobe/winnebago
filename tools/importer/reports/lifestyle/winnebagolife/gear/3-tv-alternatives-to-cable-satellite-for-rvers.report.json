@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/3-tv-alternatives-to-cable-satellite-for-rvers",
+  "path": "lifestyle/winnebagolife/gear/3-tv-alternatives-to-cable-satellite-for-rvers",
+  "timestamp": "2026-12-04T07:43:48.999Z",
+  "title": "3 TV Alternatives to Cable & Satellite for RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

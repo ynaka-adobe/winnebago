@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-debuts-enhanced-online-tools-that-make-shopping-easier-and-more-convenient",
+  "path": "news/winnebago-debuts-enhanced-online-tools-that-make-shopping-easier-and-more-convenient",
+  "timestamp": "2026-12-04T07:50:59.717Z",
+  "title": "Winnebago Debuts Enhanced Online Tools that Make Shopping Easier and More Convenient",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

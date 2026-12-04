@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/first-timers-guide-to-beach-boondocking",
   "path": "lifestyle/winnebagolife/travel/first-timers-guide-to-beach-boondocking",
-  "timestamp": "2026-12-04T04:42:18.521Z",
+  "timestamp": "2026-12-04T07:40:35.909Z",
   "title": "First-Timers Guide to Beach Boondocking - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

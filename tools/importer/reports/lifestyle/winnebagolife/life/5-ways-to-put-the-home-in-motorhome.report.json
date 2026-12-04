@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/5-ways-to-put-the-home-in-motorhome",
+  "path": "lifestyle/winnebagolife/life/5-ways-to-put-the-home-in-motorhome",
+  "timestamp": "2026-12-04T07:50:57.837Z",
+  "title": "5 Ways to Put the 'Home' in Motorhome - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

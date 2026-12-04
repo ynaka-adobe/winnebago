@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/25bh",
+  "path": "models/access/25bh",
+  "timestamp": "2026-12-04T04:49:21.333Z",
+  "title": "Access 25BH Travel Trailer | Family Bunkhouse Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/access/25bh/interior",
+    "fragments/gallery/models/access/25bh/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

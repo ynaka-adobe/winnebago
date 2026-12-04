@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/whats-new-whats-hot-notes-from-the-rvia-show",
+  "path": "lifestyle/winnebagolife/gear/whats-new-whats-hot-notes-from-the-rvia-show",
+  "timestamp": "2026-12-04T07:49:33.718Z",
+  "title": "What's new. What's hot. Notes from the RVIA Show. - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

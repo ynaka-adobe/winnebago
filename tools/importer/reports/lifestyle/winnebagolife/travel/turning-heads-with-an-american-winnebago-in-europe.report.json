@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/turning-heads-with-an-american-winnebago-in-europe",
+  "path": "lifestyle/winnebagolife/travel/turning-heads-with-an-american-winnebago-in-europe",
+  "timestamp": "2026-12-04T07:48:34.507Z",
+  "title": "Turning Heads with an American Winnebago in Europe",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

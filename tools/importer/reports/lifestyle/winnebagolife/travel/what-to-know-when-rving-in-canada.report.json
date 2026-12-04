@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/what-to-know-when-rving-in-canada",
+  "path": "lifestyle/winnebagolife/travel/what-to-know-when-rving-in-canada",
+  "timestamp": "2026-12-04T07:49:17.316Z",
+  "title": "What to Know When RVing in Canada - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-2017-view-navion-arrives",
+  "path": "lifestyle/winnebagolife/showroom/the-2017-view-navion-arrives",
+  "timestamp": "2026-12-04T08:11:35.930Z",
+  "title": "The 2017 View/Navion Arrives - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

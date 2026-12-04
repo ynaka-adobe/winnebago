@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-golf-channel-comes-to-visit",
+  "path": "lifestyle/winnebagolife/life/the-golf-channel-comes-to-visit",
+  "timestamp": "2026-12-04T08:03:16.414Z",
+  "title": "The Golf Channel Comes to Visit - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

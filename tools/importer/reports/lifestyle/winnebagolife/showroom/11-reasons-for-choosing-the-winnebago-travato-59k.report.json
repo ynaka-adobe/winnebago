@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/11-reasons-for-choosing-the-winnebago-travato-59k",
+  "path": "lifestyle/winnebagolife/showroom/11-reasons-for-choosing-the-winnebago-travato-59k",
+  "timestamp": "2026-12-04T08:07:01.284Z",
+  "title": "11 Reasons for Choosing the Winnebago Travato 59K",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

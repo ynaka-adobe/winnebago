@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/pros-cons-of-minimalist-van-life-travel",
+  "path": "lifestyle/winnebagolife/life/pros-cons-of-minimalist-van-life-travel",
+  "timestamp": "2026-12-04T08:00:24.421Z",
+  "title": "Pros & Cons of Minimalist Van Life Travel - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

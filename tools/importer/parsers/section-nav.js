@@ -34,6 +34,21 @@ function linkLabel(a) {
 
 export default function parse(element, ctx) {
   const { document } = ctx;
+  // Video library pages: the catalog also filed the video card header
+  // (.video__content--top: h3.video__title + date + view count) under section-nav. It is
+  // not navigation: keep it as default content (title heading, date and views paragraphs).
+  if (element.closest('.video__content')) {
+    const out = [];
+    element.querySelectorAll('h1, h2, h3, h4, h5, h6, p').forEach((el) => {
+      const t = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      if (!t) return;
+      const n = document.createElement(/^H[1-6]$/.test(el.tagName) ? el.tagName.toLowerCase() : 'p');
+      n.textContent = t;
+      out.push(n);
+    });
+    if (out.length) element.replaceWith(...out);
+    return;
+  }
   // The catalog also filed image + text feature panels (gowhereyoufeel's model features)
   // under section-nav. A panel with a photo and a real paragraph is a columns-media block.
   const hasPhoto = element.querySelector('img, picture');

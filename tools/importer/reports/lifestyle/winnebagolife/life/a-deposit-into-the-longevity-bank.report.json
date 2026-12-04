@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-deposit-into-the-longevity-bank",
+  "path": "lifestyle/winnebagolife/life/a-deposit-into-the-longevity-bank",
+  "timestamp": "2026-12-04T07:51:40.075Z",
+  "title": "A Deposit into the Longevity Bank - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

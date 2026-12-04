@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/golife-goes-big",
+  "path": "lifestyle/winnebagolife/life/golife-goes-big",
+  "timestamp": "2026-12-04T07:56:07.752Z",
+  "title": "GoLife Goes Big - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

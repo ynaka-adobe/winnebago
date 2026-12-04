@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/5-unforgettable-places-to-take-your-4x4",
+  "path": "lifestyle/winnebagolife/travel/5-unforgettable-places-to-take-your-4x4",
+  "timestamp": "2026-12-04T08:15:50.479Z",
+  "title": "5 Unforgettable Places to Take Your 4X4 - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

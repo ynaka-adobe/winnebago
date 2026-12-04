@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/tackling-utahs-5-national-parks-in-5-days",
+  "path": "lifestyle/winnebagolife/travel/tackling-utahs-5-national-parks-in-5-days",
+  "timestamp": "2026-12-04T07:46:21.238Z",
+  "title": "Tackling Utah's 5 National Parks in 5 Days - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

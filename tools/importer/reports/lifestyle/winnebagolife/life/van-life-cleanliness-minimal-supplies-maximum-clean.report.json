@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/van-life-cleanliness-minimal-supplies-maximum-clean",
+  "path": "lifestyle/winnebagolife/life/van-life-cleanliness-minimal-supplies-maximum-clean",
+  "timestamp": "2026-12-04T08:05:15.540Z",
+  "title": "Van Life Cleanliness: Minimal Supplies, Maximum Clean - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

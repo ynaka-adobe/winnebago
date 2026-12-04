@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/5-ekko-owner-gear-garage-tours",
+  "path": "lifestyle/winnebagolife/gear/5-ekko-owner-gear-garage-tours",
+  "timestamp": "2026-12-04T07:43:55.520Z",
+  "title": "5 EKKO Owner Gear Garage Tours - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

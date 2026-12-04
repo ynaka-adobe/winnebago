@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/sunflyer-suncruiser-family",
+  "path": "models/sunflyer-suncruiser-family",
+  "timestamp": "2026-12-04T05:36:48.590Z",
+  "title": "Winnebago Sunflyer and Suncruiser | Class C Motorhomes",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/sunflyer-suncruiser-family/exterior",
+    "fragments/gallery/models/sunflyer-suncruiser-family/interior",
+    "fragments/gallery/models/sunflyer-suncruiser-family/video"
+  ],
+  "importScript": "94644fe54025"
+}

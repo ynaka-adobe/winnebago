@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/finding-comfort-in-a-winnebago-after-hurricane-florence",
+  "path": "lifestyle/winnebagolife/life/finding-comfort-in-a-winnebago-after-hurricane-florence",
+  "timestamp": "2026-12-04T07:55:26.981Z",
+  "title": "Finding Comfort in a Winnebago after Hurricane Florence",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

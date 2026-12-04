@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/go-gear-music-for-your-rv",
+  "path": "lifestyle/winnebagolife/gear/go-gear-music-for-your-rv",
+  "timestamp": "2026-12-04T07:45:29.315Z",
+  "title": "Go Gear: Music for your RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

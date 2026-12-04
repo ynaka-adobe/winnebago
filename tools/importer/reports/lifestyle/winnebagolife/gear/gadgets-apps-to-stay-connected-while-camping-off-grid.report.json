@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gadgets-apps-to-stay-connected-while-camping-off-grid",
+  "path": "lifestyle/winnebagolife/gear/gadgets-apps-to-stay-connected-while-camping-off-grid",
+  "timestamp": "2026-12-04T07:45:15.370Z",
+  "title": "Off-Grid RVing Gadgets & Apps to Stay Connected - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/27bh",
+  "path": "models/access/27bh",
+  "timestamp": "2026-12-04T04:51:12.775Z",
+  "title": "Winnebago Access 27BH Travel Trailer | Bunkhouse RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/access/27bh/interior",
+    "fragments/gallery/models/access/27bh/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

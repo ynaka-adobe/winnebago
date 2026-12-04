@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/12-passes-memberships-to-gift-to-rvers",
+  "path": "lifestyle/winnebagolife/gear/12-passes-memberships-to-gift-to-rvers",
+  "timestamp": "2026-12-04T07:43:43.429Z",
+  "title": "12 Passes & Memberships to Gift to RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

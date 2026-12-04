@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/save-money-and-drive-safer",
+  "path": "lifestyle/winnebagolife/gear/save-money-and-drive-safer",
+  "timestamp": "2026-12-04T07:48:06.928Z",
+  "title": "Save Money and Drive Safer! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

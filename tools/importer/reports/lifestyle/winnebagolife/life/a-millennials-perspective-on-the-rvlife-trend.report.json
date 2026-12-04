@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-millennials-perspective-on-the-rvlife-trend",
+  "path": "lifestyle/winnebagolife/life/a-millennials-perspective-on-the-rvlife-trend",
+  "timestamp": "2026-12-04T07:52:00.907Z",
+  "title": "A Millennial's Perspective on the #RVLife Trend - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

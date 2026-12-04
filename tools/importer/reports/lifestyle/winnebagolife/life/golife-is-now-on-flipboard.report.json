@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/golife-is-now-on-flipboard",
+  "path": "lifestyle/winnebagolife/life/golife-is-now-on-flipboard",
+  "timestamp": "2026-12-04T07:56:10.950Z",
+  "title": "GoLife is Now on Flipboard - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

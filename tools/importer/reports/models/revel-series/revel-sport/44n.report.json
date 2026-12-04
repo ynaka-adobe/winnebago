@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/revel-series/revel-sport/44n",
+  "path": "models/revel-series/revel-sport/44n",
+  "timestamp": "2026-12-04T05:24:44.304Z",
+  "title": "Winnebago Revel Sport 44N | Off-Grid AWD RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/revel-series/revel-sport/44n/exterior",
+    "fragments/gallery/models/revel-series/revel-sport/44n/interior",
+    "fragments/gallery/models/revel-series/revel-sport/44n/360"
+  ],
+  "importScript": "94644fe54025"
+}

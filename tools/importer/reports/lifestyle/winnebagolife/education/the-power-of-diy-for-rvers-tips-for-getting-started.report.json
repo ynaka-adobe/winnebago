@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/the-power-of-diy-for-rvers-tips-for-getting-started",
+  "path": "lifestyle/winnebagolife/education/the-power-of-diy-for-rvers-tips-for-getting-started",
+  "timestamp": "2026-12-04T07:42:52.881Z",
+  "title": "Power of DIY for RVers & Tips for Getting Started - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

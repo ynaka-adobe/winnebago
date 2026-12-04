@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/where-the-soul-of-the-west-lives",
+  "path": "lifestyle/winnebagolife/travel/where-the-soul-of-the-west-lives",
+  "timestamp": "2026-12-04T07:49:28.811Z",
+  "title": "Where the Soul of the West Lives - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

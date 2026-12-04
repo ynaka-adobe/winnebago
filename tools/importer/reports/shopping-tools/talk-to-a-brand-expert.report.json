@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/talk-to-a-brand-expert",
+  "path": "shopping-tools/talk-to-a-brand-expert",
+  "timestamp": "2026-12-04T05:34:51.638Z",
+  "title": "Talk to a Product Expert - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "web-form",
+    "section-nav"
+  ],
+  "importScript": "94644fe54025"
+}

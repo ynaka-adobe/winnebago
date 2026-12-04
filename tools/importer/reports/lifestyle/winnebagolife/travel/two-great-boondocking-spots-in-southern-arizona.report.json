@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/two-great-boondocking-spots-in-southern-arizona",
+  "path": "lifestyle/winnebagolife/travel/two-great-boondocking-spots-in-southern-arizona",
+  "timestamp": "2026-12-04T07:48:36.713Z",
+  "title": "Two Great Boondocking Spots in Southern Arizona - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

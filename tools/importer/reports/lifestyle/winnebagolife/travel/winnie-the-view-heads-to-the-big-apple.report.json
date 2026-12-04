@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/winnie-the-view-heads-to-the-big-apple",
+  "path": "lifestyle/winnebagolife/travel/winnie-the-view-heads-to-the-big-apple",
+  "timestamp": "2026-12-04T07:49:58.942Z",
+  "title": "Winnie the View Heads to the Big Apple - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

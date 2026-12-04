@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/4-easy-one-pot-meals-for-rvers",
+  "path": "lifestyle/winnebagolife/life/4-easy-one-pot-meals-for-rvers",
+  "timestamp": "2026-12-04T07:50:19.355Z",
+  "title": "4 Easy One-Pot Meals for RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

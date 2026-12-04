@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/revel-series/revel/44ec",
+  "path": "models/revel-series/revel/44ec",
+  "timestamp": "2026-12-04T05:26:37.033Z",
+  "title": "Winnebago Revel 44EC | AWD Off-Grid Adventure RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/revel-series/revel/44ec/exterior",
+    "fragments/gallery/models/revel-series/revel/44ec/interior",
+    "fragments/gallery/models/revel-series/revel/44ec/360"
+  ],
+  "importScript": "94644fe54025"
+}

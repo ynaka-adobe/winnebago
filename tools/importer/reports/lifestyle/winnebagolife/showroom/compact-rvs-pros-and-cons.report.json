@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/compact-rvs-pros-and-cons",
+  "path": "lifestyle/winnebagolife/showroom/compact-rvs-pros-and-cons",
+  "timestamp": "2026-12-04T08:08:17.401Z",
+  "title": "Compact RVs Pros and Cons - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

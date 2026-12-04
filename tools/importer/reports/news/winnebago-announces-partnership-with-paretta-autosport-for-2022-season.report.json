@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-announces-partnership-with-paretta-autosport-for-2022-season",
+  "path": "news/winnebago-announces-partnership-with-paretta-autosport-for-2022-season",
+  "timestamp": "2026-12-04T07:50:47.432Z",
+  "title": "Winnebago announces partnership with Paretta Autosport for 2022 Season",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

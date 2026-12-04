@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/making-friends-on-the-road",
+  "path": "lifestyle/winnebagolife/life/making-friends-on-the-road",
+  "timestamp": "2026-12-04T07:58:37.669Z",
+  "title": "Making Friends on the Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

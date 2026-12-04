@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-expands-innovative-digital-customer-shopping-experience",
+  "path": "news/winnebago-expands-innovative-digital-customer-shopping-experience",
+  "timestamp": "2026-12-04T07:51:10.609Z",
+  "title": "Winnebago Expands Innovative Digital Customer Shopping Experience",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

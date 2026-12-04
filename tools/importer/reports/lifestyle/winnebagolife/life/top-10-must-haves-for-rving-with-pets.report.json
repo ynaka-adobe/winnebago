@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/top-10-must-haves-for-rving-with-pets",
+  "path": "lifestyle/winnebagolife/life/top-10-must-haves-for-rving-with-pets",
+  "timestamp": "2026-12-04T08:04:37.423Z",
+  "title": "Top 10 Must-Haves for RVing with Pets - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

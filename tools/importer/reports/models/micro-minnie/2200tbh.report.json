@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/2200tbh",
+  "path": "models/micro-minnie/2200tbh",
+  "timestamp": "2026-12-04T05:09:00.237Z",
+  "title": "Micro Minnie 2200TBH Travel Trailer | Twin Bed Bunkhouse - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/2200tbh/interior",
+    "fragments/gallery/models/micro-minnie/2200tbh/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

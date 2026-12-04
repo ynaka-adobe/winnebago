@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/camp-winnebago/schedule",
+  "path": "owners/camp-winnebago/schedule",
+  "timestamp": "2026-12-04T05:00:30.976Z",
+  "title": "Camp Winnebago On the Road 2025-26 Schedule",
+  "template": "content-page",
+  "blocks": [
+    "cards-category",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq"
+  ],
+  "importScript": "94644fe54025"
+}

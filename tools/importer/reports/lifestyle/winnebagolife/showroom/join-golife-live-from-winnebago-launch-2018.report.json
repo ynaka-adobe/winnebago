@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/join-golife-live-from-winnebago-launch-2018",
+  "path": "lifestyle/winnebagolife/showroom/join-golife-live-from-winnebago-launch-2018",
+  "timestamp": "2026-12-04T08:10:03.671Z",
+  "title": "Join GoLife Live from Winnebago Launch 2018",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

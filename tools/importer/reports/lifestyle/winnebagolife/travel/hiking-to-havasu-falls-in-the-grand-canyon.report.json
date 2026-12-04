@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/hiking-to-havasu-falls-in-the-grand-canyon",
   "path": "lifestyle/winnebagolife/travel/hiking-to-havasu-falls-in-the-grand-canyon",
-  "timestamp": "2026-12-04T04:44:22.841Z",
+  "timestamp": "2026-12-04T07:42:18.773Z",
   "title": "Hiking to Havasu Falls in the Grand Canyon - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

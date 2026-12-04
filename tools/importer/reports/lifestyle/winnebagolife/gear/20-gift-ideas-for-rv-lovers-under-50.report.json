@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/20-gift-ideas-for-rv-lovers-under-50",
+  "path": "lifestyle/winnebagolife/gear/20-gift-ideas-for-rv-lovers-under-50",
+  "timestamp": "2026-12-04T07:43:46.423Z",
+  "title": "20 Gift Ideas for RV Lovers (Under $50) - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

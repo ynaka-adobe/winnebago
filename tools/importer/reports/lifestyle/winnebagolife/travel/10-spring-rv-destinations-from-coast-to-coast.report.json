@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/10-spring-rv-destinations-from-coast-to-coast",
+  "path": "lifestyle/winnebagolife/travel/10-spring-rv-destinations-from-coast-to-coast",
+  "timestamp": "2026-12-04T08:14:41.919Z",
+  "title": "10 Spring RV Destinations from Coast to Coast - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

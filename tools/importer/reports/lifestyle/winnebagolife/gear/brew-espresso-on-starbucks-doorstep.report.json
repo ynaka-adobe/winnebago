@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/brew-espresso-on-starbucks-doorstep",
+  "path": "lifestyle/winnebagolife/gear/brew-espresso-on-starbucks-doorstep",
+  "timestamp": "2026-12-04T07:44:55.591Z",
+  "title": "Brew Espresso on Starbucks' Doorstep - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

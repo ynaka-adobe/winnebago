@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/how-to-set-up-a-mobile-rv-gym",
+  "path": "lifestyle/winnebagolife/gear/how-to-set-up-a-mobile-rv-gym",
+  "timestamp": "2026-12-04T07:46:56.845Z",
+  "title": "How to Set Up a Mobile RV Gym - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}
