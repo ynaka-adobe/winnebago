@@ -110,6 +110,14 @@ and footer. It never writes DA or CDN configuration. The hero image is the
 source inventory page's `Library-header-V2.jpg`; all product images remain live
 catalog URLs.
 
+The hero is delivered as WebP (1920x600, 187,500 bytes), with a 960x300
+variant (59,784 bytes) for 1x screens below 600px and the full image at 2x.
+Both preserve the original sRGB profile and center/cover crop; loading remains
+an immediate CSS background, not lazy-loaded. Encoded with `cwebp -q 87 -m 6
+-sharp_yuv -metadata icc` (plus `-resize 960 0` for mobile).
+The JPEG is retained only as the encoding source, not a rendered fallback:
+the EDS `width`/`format` optimization query does not transform this Git asset.
+
 Deployment requires separate approval: integrate any new remote EMA changes
 without overwriting them, push code through existing Code Sync, upload only
 the new inventory DA source, then preview/publish `/inventory`. Verify both the

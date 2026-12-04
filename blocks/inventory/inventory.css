@@ -20,7 +20,7 @@ main .section > .inventory-wrapper {
   min-height: 350px;
   box-sizing: border-box;
   padding: 40px 24px;
-  background: url('./inventory-hero.jpg') center / cover;
+  background: url('./inventory-hero.webp') center / cover;
   text-align: center;
 }
 
@@ -619,6 +619,10 @@ dialog.inventory-contact-dialog {
 
   .inventory .inventory-hero {
     min-height: 300px;
+    background-image: image-set(
+      url('./inventory-hero-mobile.webp') 1x,
+      url('./inventory-hero.webp') 2x
+    );
   }
 
   .inventory .inventory-pagination {
