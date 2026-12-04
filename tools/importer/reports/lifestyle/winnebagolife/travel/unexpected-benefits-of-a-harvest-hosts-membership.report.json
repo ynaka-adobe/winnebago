@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/unexpected-benefits-of-a-harvest-hosts-membership",
+  "path": "lifestyle/winnebagolife/travel/unexpected-benefits-of-a-harvest-hosts-membership",
+  "timestamp": "2026-12-04T07:48:45.914Z",
+  "title": "Unexpected Benefits of a Harvest Hosts Membership - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

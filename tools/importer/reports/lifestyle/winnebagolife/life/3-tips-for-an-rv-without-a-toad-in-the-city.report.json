@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/3-tips-for-an-rv-without-a-toad-in-the-city",
+  "path": "lifestyle/winnebagolife/life/3-tips-for-an-rv-without-a-toad-in-the-city",
+  "timestamp": "2026-12-04T07:50:16.354Z",
+  "title": "3 Tips for an RV without a Toad in the City - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

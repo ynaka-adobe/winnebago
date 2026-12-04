@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/5-must-see-rv-bunkhouse-floorplans",
+  "path": "lifestyle/winnebagolife/showroom/5-must-see-rv-bunkhouse-floorplans",
+  "timestamp": "2026-12-04T08:07:11.180Z",
+  "title": "5 Must-See RV Bunkhouse Floorplans - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

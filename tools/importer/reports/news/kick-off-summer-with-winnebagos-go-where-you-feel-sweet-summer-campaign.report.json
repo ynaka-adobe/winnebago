@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/kick-off-summer-with-winnebagos-go-where-you-feel-sweet-summer-campaign",
+  "path": "news/kick-off-summer-with-winnebagos-go-where-you-feel-sweet-summer-campaign",
+  "timestamp": "2026-12-04T07:50:26.264Z",
+  "title": "Kick off summer with Winnebago’s Go Where You Feel: Sweet Summer Campaign",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/rv-consumer-warranties-and-dealers",
+  "path": "lifestyle/winnebagolife/life/rv-consumer-warranties-and-dealers",
+  "timestamp": "2026-12-04T08:01:07.356Z",
+  "title": "RV Consumer: Warranties and Dealers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

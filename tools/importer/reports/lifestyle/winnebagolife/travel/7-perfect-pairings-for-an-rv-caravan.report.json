@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/7-perfect-pairings-for-an-rv-caravan",
+  "path": "lifestyle/winnebagolife/travel/7-perfect-pairings-for-an-rv-caravan",
+  "timestamp": "2026-12-04T08:16:08.874Z",
+  "title": "7 Perfect Pairings for an RV Caravan - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

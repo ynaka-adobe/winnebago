@@ -1,0 +1,28 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/arka",
+  "path": "models/arka",
+  "timestamp": "2026-12-04T04:56:51.773Z",
+  "title": "Winnebago ARKA | Off-Road, All-Season, Off-Grid Ready RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "photo-mosaic",
+    "carousel-feature",
+    "carousel-feature",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/arka/exterior",
+    "fragments/gallery/models/arka/interior",
+    "fragments/gallery/models/arka/video"
+  ],
+  "importScript": "94644fe54025"
+}

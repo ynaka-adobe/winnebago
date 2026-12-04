@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-fuse-ignites",
+  "path": "lifestyle/winnebagolife/showroom/the-fuse-ignites",
+  "timestamp": "2026-12-04T08:11:57.972Z",
+  "title": "The Fuse Ignites - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

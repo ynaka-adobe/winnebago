@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/canyon-de-chelly",
   "path": "lifestyle/winnebagolife/travel/canyon-de-chelly",
-  "timestamp": "2026-12-04T04:39:38.252Z",
+  "timestamp": "2026-12-04T07:38:21.196Z",
   "title": "Canyon De Chelly - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

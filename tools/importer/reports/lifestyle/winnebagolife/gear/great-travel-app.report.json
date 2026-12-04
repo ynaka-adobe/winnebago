@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/great-travel-app",
+  "path": "lifestyle/winnebagolife/gear/great-travel-app",
+  "timestamp": "2026-12-04T07:46:29.586Z",
+  "title": "Great Travel App - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/join-us-for-winnebagos-facebook-live-rvx-reveal-2019",
+  "path": "lifestyle/winnebagolife/showroom/join-us-for-winnebagos-facebook-live-rvx-reveal-2019",
+  "timestamp": "2026-12-04T08:10:06.667Z",
+  "title": "Join Us for Winnebago's Facebook Live RVX Reveal 2019",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

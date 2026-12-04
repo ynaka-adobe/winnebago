@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/comparing-three-compact-rvs-traveling-in-the-winnebago-view-solis-ekko",
+  "path": "lifestyle/winnebagolife/showroom/comparing-three-compact-rvs-traveling-in-the-winnebago-view-solis-ekko",
+  "timestamp": "2026-12-04T08:08:20.853Z",
+  "title": "Comparing 3 Compact RVs: Winnebago View, Solis & EKKO",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

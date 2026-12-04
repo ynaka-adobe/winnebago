@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/top-reasons-for-choosing-the-winnebago-trend",
+  "path": "lifestyle/winnebagolife/showroom/top-reasons-for-choosing-the-winnebago-trend",
+  "timestamp": "2026-12-04T08:12:45.410Z",
+  "title": "Top Reasons for Choosing the Winnebago Trend",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

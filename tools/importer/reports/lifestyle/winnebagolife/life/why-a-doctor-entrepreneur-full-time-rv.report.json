@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/why-a-doctor-entrepreneur-full-time-rv",
+  "path": "lifestyle/winnebagolife/life/why-a-doctor-entrepreneur-full-time-rv",
+  "timestamp": "2026-12-04T08:05:56.308Z",
+  "title": "Why a Doctor & Entrepreneur Full-Time RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

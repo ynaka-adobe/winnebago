@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-american-descriptions",
   "path": "lifestyle/winnebagolife/travel/great-8-american-descriptions",
-  "timestamp": "2026-12-04T04:42:48.463Z",
+  "timestamp": "2026-12-04T07:41:01.013Z",
   "title": "Great 8: American Descriptions - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-introduces-arka",
+  "path": "news/winnebago-introduces-arka",
+  "timestamp": "2026-12-04T07:51:23.972Z",
+  "title": "Winnebago Introduces ARKA",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/an-inside-look-at-the-winnebago-product-launch-annual-rv-open-house",
+  "path": "lifestyle/winnebagolife/showroom/an-inside-look-at-the-winnebago-product-launch-annual-rv-open-house",
+  "timestamp": "2026-12-04T08:07:42.325Z",
+  "title": "An Inside Look at the Winnebago Product Launch & Annual RV Open House",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/parts",
+  "path": "owners/owner-resources/parts",
+  "timestamp": "2026-12-04T05:02:38.177Z",
+  "title": "Winnebago Parts | OEM | Buy Winnebago Parts",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

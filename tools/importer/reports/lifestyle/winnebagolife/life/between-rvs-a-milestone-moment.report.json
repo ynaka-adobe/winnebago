@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/between-rvs-a-milestone-moment",
+  "path": "lifestyle/winnebagolife/life/between-rvs-a-milestone-moment",
+  "timestamp": "2026-12-04T07:53:26.128Z",
+  "title": "Between RVs: A Milestone Moment - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

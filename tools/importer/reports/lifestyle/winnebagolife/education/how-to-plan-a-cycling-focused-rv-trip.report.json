@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/how-to-plan-a-cycling-focused-rv-trip",
+  "path": "lifestyle/winnebagolife/education/how-to-plan-a-cycling-focused-rv-trip",
+  "timestamp": "2026-12-04T07:41:21.303Z",
+  "title": "How to Plan a Cycling-Focused RV Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

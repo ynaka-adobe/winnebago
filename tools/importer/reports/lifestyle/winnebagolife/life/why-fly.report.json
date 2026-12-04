@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/why-fly",
+  "path": "lifestyle/winnebagolife/life/why-fly",
+  "timestamp": "2026-12-04T08:06:05.880Z",
+  "title": "Why Fly? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

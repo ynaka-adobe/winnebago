@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/what-not-to-do-when-winter-rving",
+  "path": "lifestyle/winnebagolife/travel/what-not-to-do-when-winter-rving",
+  "timestamp": "2026-12-04T07:49:11.563Z",
+  "title": "What NOT to Do When Winter RVing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

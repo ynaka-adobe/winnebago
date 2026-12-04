@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/banff-national-park-rv-camping-guide",
+  "path": "lifestyle/winnebagolife/travel/banff-national-park-rv-camping-guide",
+  "timestamp": "2026-12-04T08:18:22.126Z",
+  "title": "Banff National Park RV Camping Guide - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

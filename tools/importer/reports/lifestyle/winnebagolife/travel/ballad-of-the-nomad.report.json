@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/ballad-of-the-nomad",
+  "path": "lifestyle/winnebagolife/travel/ballad-of-the-nomad",
+  "timestamp": "2026-12-04T08:18:16.247Z",
+  "title": "Ballad of the Nomad - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

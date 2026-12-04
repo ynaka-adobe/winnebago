@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/top-to-bottom-the-travato-59k",
+  "path": "lifestyle/winnebagolife/showroom/top-to-bottom-the-travato-59k",
+  "timestamp": "2026-12-04T08:12:51.150Z",
+  "title": "Top to bottom: The Travato 59K - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

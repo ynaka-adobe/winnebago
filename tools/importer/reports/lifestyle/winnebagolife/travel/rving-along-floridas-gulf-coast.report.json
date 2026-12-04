@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rving-along-floridas-gulf-coast",
+  "path": "lifestyle/winnebagolife/travel/rving-along-floridas-gulf-coast",
+  "timestamp": "2026-12-04T07:45:21.866Z",
+  "title": "RVing Along Florida's Gulf Coast - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-view-that-drove-to-russia",
+  "path": "lifestyle/winnebagolife/life/the-view-that-drove-to-russia",
+  "timestamp": "2026-12-04T08:03:58.809Z",
+  "title": "The View that Drove to Russia - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

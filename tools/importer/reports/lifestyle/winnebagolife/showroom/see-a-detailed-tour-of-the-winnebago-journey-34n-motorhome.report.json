@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/see-a-detailed-tour-of-the-winnebago-journey-34n-motorhome",
+  "path": "lifestyle/winnebagolife/showroom/see-a-detailed-tour-of-the-winnebago-journey-34n-motorhome",
+  "timestamp": "2026-12-04T08:11:00.878Z",
+  "title": "See a Detailed Tour of the Winnebago Journey 34N",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/exploring-down-the-shore-of-new-jersey",
   "path": "lifestyle/winnebagolife/travel/exploring-down-the-shore-of-new-jersey",
-  "timestamp": "2026-12-04T04:41:32.104Z",
+  "timestamp": "2026-12-04T07:39:59.066Z",
   "title": "Exploring Down the Shore of New Jersey - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

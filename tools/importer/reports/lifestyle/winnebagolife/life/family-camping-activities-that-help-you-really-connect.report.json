@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/family-camping-activities-that-help-you-really-connect",
+  "path": "lifestyle/winnebagolife/life/family-camping-activities-that-help-you-really-connect",
+  "timestamp": "2026-12-04T07:55:15.109Z",
+  "title": "Family Camping Activities that Help You Really Connect - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

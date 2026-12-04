@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/roxannes-first-date",
+  "path": "lifestyle/winnebagolife/life/roxannes-first-date",
+  "timestamp": "2026-12-04T08:00:52.186Z",
+  "title": "Roxanne's First Date - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

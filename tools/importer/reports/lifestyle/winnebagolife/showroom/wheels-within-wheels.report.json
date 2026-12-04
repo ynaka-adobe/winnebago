@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/wheels-within-wheels",
+  "path": "lifestyle/winnebagolife/showroom/wheels-within-wheels",
+  "timestamp": "2026-12-04T08:13:38.594Z",
+  "title": "Wheels Within Wheels - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

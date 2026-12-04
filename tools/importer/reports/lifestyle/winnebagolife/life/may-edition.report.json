@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/may-edition",
+  "path": "lifestyle/winnebagolife/life/may-edition",
+  "timestamp": "2026-12-04T07:58:43.766Z",
+  "title": "May Edition - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

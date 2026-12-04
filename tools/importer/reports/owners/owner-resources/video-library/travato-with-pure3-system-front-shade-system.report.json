@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/travato-with-pure3-system-front-shade-system",
+  "path": "owners/owner-resources/video-library/travato-with-pure3-system-front-shade-system",
+  "timestamp": "2026-12-04T08:10:38.715Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "embed-media",
+    "web-form",
+    "section-nav",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

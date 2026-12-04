@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/access-hike-minnie-micro-minnie-m-series-thrive-and-voyage-slide-functions",
+  "path": "owners/owner-resources/video-library/access-hike-minnie-micro-minnie-m-series-thrive-and-voyage-slide-functions",
+  "timestamp": "2026-12-04T07:53:24.772Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "embed-media",
+    "web-form",
+    "section-nav",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

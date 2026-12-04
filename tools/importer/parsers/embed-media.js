@@ -8,9 +8,10 @@
  * Variant 'player' (no poster, player loads in view) when the source has no
  * poster image, e.g. div.all-electric-video-container with a bare iframe.
  * Content-page shapes:
- *  - video-library detail (div.video__image-wrapper): ytimg thumbnail, a.video__play-button
- *    [data-yt-id] (its href is the page itself), duration p -> 'embed-media' (poster +
- *    YouTube link + duration caption)
+ *  - video-library detail (div.video__image-wrapper, widened to div.video-library__video): ytimg
+ *    thumbnail, a.video__play-button [data-yt-id] (its href is the page itself), duration p,
+ *    h3.video__title, date / views p, p.video__subtitle -> 'embed-media (card)' (poster, duration,
+ *    title, date, views, description, YouTube link)
  *  - YouTube overlay player (.youtube-video-embed[data-video] + .video-embed-overlay poster
  *    and a "Play Video" button, /owners/support-your-parks) -> 'embed-media (red)', the link
  *    labelled with the button text (the block's red pill)
@@ -75,6 +76,17 @@ function mapUrl(element, document) {
 
 export default function parse(element, { document }) {
   const content = [];
+
+  // Video library card: the catalog scopes the thumbnail (div.video__image-wrapper) only; the
+  // card (div.video-library__video) also holds the title, date, views and description
+  // (div.video__content). Widen to the card -> 'embed-media (card)': one cell, poster image
+  // above the text (duration, title, date, views, description) and the YouTube link. The
+  // separate .video__content--top mapping is then detached and skipped.
+  const card = element.closest('.video-library__video');
+  if (card && card !== element && card.querySelector('.video__content')) {
+    element = card;
+  }
+  const isCard = element.matches('.video-library__video');
 
   if (element.querySelector('.dynamicweb-map') || element.matches('.dynamicweb-map')) {
     const href = mapUrl(element, document);
@@ -156,6 +168,7 @@ export default function parse(element, { document }) {
   const cells = [[content.length ? content : '']];
   let name = poster ? 'embed-media' : 'embed-media (player)';
   if (isRed && poster) name = 'embed-media (red)';
+  if (isCard && poster) name = 'embed-media (card)';
   const block = WebImporter.Blocks.createBlock(document, { name, cells });
   element.replaceWith(block);
 }

@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/bound-by-the-w-means-building-bonds",
   "path": "lifestyle/winnebagolife/travel/bound-by-the-w-means-building-bonds",
-  "timestamp": "2026-12-04T04:39:22.425Z",
+  "timestamp": "2026-12-04T07:38:06.873Z",
   "title": "Bound by the W Means Building Bonds - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

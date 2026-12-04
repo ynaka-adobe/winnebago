@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/showly-or-ralshow-whatever-it-is-its-fun",
+  "path": "lifestyle/winnebagolife/life/showly-or-ralshow-whatever-it-is-its-fun",
+  "timestamp": "2026-12-04T08:01:52.016Z",
+  "title": "Showly or Ralshow? Whatever it is, it's fun! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

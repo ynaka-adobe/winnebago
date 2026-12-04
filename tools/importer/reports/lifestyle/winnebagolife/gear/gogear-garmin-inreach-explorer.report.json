@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gogear-garmin-inreach-explorer",
+  "path": "lifestyle/winnebagolife/gear/gogear-garmin-inreach-explorer",
+  "timestamp": "2026-12-04T07:45:52.820Z",
+  "title": "GoGear: Garmin InReach Explorer+ - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

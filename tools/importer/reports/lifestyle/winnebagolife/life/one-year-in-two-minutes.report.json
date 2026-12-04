@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/one-year-in-two-minutes",
+  "path": "lifestyle/winnebagolife/life/one-year-in-two-minutes",
+  "timestamp": "2026-12-04T07:59:41.503Z",
+  "title": "One Year in Two Minutes - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/revel-series/revel-sport",
+  "path": "models/revel-series/revel-sport",
+  "timestamp": "2026-12-04T06:24:43.347Z",
+  "title": "Winnebago Revel Sport | AWD Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/revel-series/revel-sport/exterior",
+    "fragments/gallery/models/revel-series/revel-sport/interior"
+  ],
+  "importScript": "ce51e9369224"
+}

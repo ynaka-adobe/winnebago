@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/embracing-the-ekko-lifestyle-our-ownership-journey",
+  "path": "lifestyle/winnebagolife/life/embracing-the-ekko-lifestyle-our-ownership-journey",
+  "timestamp": "2026-12-04T07:55:05.809Z",
+  "title": "Embracing the Winnebago EKKO Lifestyle",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/see-the-2025-winnebago-revels-exciting-new-upgrades",
+  "path": "lifestyle/winnebagolife/showroom/see-the-2025-winnebago-revels-exciting-new-upgrades",
+  "timestamp": "2026-12-04T08:11:09.516Z",
+  "title": "See the 2025 Winnebago Revel's Exciting Upgrades!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/first-timers-gnr-checklist",
   "path": "lifestyle/winnebagolife/travel/first-timers-gnr-checklist",
-  "timestamp": "2026-12-04T04:42:15.898Z",
+  "timestamp": "2026-12-04T07:40:33.582Z",
   "title": "First Timer's GNR Checklist - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

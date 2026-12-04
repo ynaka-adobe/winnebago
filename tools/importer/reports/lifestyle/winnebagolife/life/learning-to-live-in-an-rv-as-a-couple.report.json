@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/learning-to-live-in-an-rv-as-a-couple",
+  "path": "lifestyle/winnebagolife/life/learning-to-live-in-an-rv-as-a-couple",
+  "timestamp": "2026-12-04T07:58:14.676Z",
+  "title": "Learning to Live in an RV as a Couple - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

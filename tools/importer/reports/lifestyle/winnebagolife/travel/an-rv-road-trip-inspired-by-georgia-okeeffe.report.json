@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/an-rv-road-trip-inspired-by-georgia-okeeffe",
+  "path": "lifestyle/winnebagolife/travel/an-rv-road-trip-inspired-by-georgia-okeeffe",
+  "timestamp": "2026-12-04T08:17:57.818Z",
+  "title": "An RV Road Trip Inspired by Georgia O'Keeffe - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

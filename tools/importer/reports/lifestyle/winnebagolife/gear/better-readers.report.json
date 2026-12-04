@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/better-readers",
   "path": "lifestyle/winnebagolife/gear/better-readers",
-  "timestamp": "2026-12-04T03:56:54.606Z",
+  "timestamp": "2026-12-04T07:44:49.525Z",
   "title": "Better readers - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "20c229f02a2c"
+  "importScript": "6001c6309c53"
 }

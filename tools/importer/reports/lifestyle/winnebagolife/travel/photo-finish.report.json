@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/photo-finish",
   "path": "lifestyle/winnebagolife/travel/photo-finish",
-  "timestamp": "2026-12-04T04:46:39.025Z",
+  "timestamp": "2026-12-04T07:44:15.715Z",
   "title": "Photo Finish - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

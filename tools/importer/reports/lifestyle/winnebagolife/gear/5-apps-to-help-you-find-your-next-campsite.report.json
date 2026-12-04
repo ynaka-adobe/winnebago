@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/5-apps-to-help-you-find-your-next-campsite",
+  "path": "lifestyle/winnebagolife/gear/5-apps-to-help-you-find-your-next-campsite",
+  "timestamp": "2026-12-04T07:43:51.418Z",
+  "title": "5 Apps to Help You Find Your Next Campsite - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

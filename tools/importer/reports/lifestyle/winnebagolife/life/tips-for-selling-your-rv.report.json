@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/tips-for-selling-your-rv",
+  "path": "lifestyle/winnebagolife/life/tips-for-selling-your-rv",
+  "timestamp": "2026-12-04T08:04:32.394Z",
+  "title": "Tips for Selling Your RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/6-months-of-highlights-from-an-epic-national-parks-road-trip",
+  "path": "lifestyle/winnebagolife/travel/6-months-of-highlights-from-an-epic-national-parks-road-trip",
+  "timestamp": "2026-12-04T08:15:57.257Z",
+  "title": "Highlights from an Epic National Parks RV Road Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

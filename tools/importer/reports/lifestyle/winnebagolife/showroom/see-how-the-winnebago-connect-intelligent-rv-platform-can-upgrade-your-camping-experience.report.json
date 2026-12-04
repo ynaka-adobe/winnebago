@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/see-how-the-winnebago-connect-intelligent-rv-platform-can-upgrade-your-camping-experience",
+  "path": "lifestyle/winnebagolife/showroom/see-how-the-winnebago-connect-intelligent-rv-platform-can-upgrade-your-camping-experience",
+  "timestamp": "2026-12-04T08:11:03.926Z",
+  "title": "Winnebago Connect Intelligent RV Platform Benefits",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

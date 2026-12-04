@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/uncovering-a-photo-mystery-in-the-desert-southwest",
+  "path": "lifestyle/winnebagolife/travel/uncovering-a-photo-mystery-in-the-desert-southwest",
+  "timestamp": "2026-12-04T07:48:42.723Z",
+  "title": "Uncovering a Photo Mystery in the Desert Southwest - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

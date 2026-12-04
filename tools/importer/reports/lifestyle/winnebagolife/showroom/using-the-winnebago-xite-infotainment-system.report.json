@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/using-the-winnebago-xite-infotainment-system",
+  "path": "lifestyle/winnebagolife/showroom/using-the-winnebago-xite-infotainment-system",
+  "timestamp": "2026-12-04T08:13:24.908Z",
+  "title": "Using the Winnebago Xite Infotainment System",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

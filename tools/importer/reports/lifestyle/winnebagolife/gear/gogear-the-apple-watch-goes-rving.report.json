@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gogear-the-apple-watch-goes-rving",
+  "path": "lifestyle/winnebagolife/gear/gogear-the-apple-watch-goes-rving",
+  "timestamp": "2026-12-04T07:46:20.180Z",
+  "title": "GoGear: The Apple Watch Goes RVing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

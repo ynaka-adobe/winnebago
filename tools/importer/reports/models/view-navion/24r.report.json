@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/view-navion/24r",
+  "path": "models/view-navion/24r",
+  "timestamp": "2026-12-04T05:51:01.482Z",
+  "title": "Winnebago View & Navion 24R | Versatile Class C RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/view-navion/24r/exterior",
+    "fragments/gallery/models/view-navion/24r/interior",
+    "fragments/gallery/models/view-navion/24r/video",
+    "fragments/gallery/models/view-navion/24r/360"
+  ],
+  "importScript": "94644fe54025"
+}

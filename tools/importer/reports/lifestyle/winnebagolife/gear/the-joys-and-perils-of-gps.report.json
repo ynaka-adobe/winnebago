@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/the-joys-and-perils-of-gps",
+  "path": "lifestyle/winnebagolife/gear/the-joys-and-perils-of-gps",
+  "timestamp": "2026-12-04T07:48:38.272Z",
+  "title": "The Joys and Perils of GPS - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

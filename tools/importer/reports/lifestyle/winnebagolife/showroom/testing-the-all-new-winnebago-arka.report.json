@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/testing-the-all-new-winnebago-arka",
+  "path": "lifestyle/winnebagolife/showroom/testing-the-all-new-winnebago-arka",
+  "timestamp": "2026-12-04T08:11:29.772Z",
+  "title": "Testing the All-New Winnebago ARKA",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

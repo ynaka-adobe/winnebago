@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/learn-the-basics-of-rv-air-conditioners",
+  "path": "lifestyle/winnebagolife/education/learn-the-basics-of-rv-air-conditioners",
+  "timestamp": "2026-12-04T07:41:57.009Z",
+  "title": "Learn the Basics of RV Air Conditioners - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

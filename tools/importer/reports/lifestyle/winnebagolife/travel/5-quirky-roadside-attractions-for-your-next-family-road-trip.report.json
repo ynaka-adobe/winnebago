@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/5-quirky-roadside-attractions-for-your-next-family-road-trip",
+  "path": "lifestyle/winnebagolife/travel/5-quirky-roadside-attractions-for-your-next-family-road-trip",
+  "timestamp": "2026-12-04T08:15:33.630Z",
+  "title": "5 Quirky Roadside Attractions for Your Next Family Road Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "section-nav",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

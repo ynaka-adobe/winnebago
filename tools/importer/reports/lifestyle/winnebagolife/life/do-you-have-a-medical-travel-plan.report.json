@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/do-you-have-a-medical-travel-plan",
+  "path": "lifestyle/winnebagolife/life/do-you-have-a-medical-travel-plan",
+  "timestamp": "2026-12-04T07:54:41.026Z",
+  "title": "Do you have a medical travel plan? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

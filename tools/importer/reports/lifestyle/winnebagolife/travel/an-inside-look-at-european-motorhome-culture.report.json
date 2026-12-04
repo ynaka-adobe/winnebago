@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/an-inside-look-at-european-motorhome-culture",
+  "path": "lifestyle/winnebagolife/travel/an-inside-look-at-european-motorhome-culture",
+  "timestamp": "2026-12-04T08:17:48.735Z",
+  "title": "An Inside Look at European Motorhome Culture - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

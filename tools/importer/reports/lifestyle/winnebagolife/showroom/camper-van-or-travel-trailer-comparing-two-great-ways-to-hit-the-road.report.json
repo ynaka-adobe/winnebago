@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/camper-van-or-travel-trailer-comparing-two-great-ways-to-hit-the-road",
+  "path": "lifestyle/winnebagolife/showroom/camper-van-or-travel-trailer-comparing-two-great-ways-to-hit-the-road",
+  "timestamp": "2026-12-04T08:08:02.083Z",
+  "title": "Camper Van or Travel Trailer? In-Depth Comparison - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

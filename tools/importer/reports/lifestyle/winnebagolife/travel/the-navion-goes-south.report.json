@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-navion-goes-south",
+  "path": "lifestyle/winnebagolife/travel/the-navion-goes-south",
+  "timestamp": "2026-12-04T07:47:11.895Z",
+  "title": "The Navion Goes South - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

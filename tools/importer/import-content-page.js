@@ -23228,6 +23228,36 @@ const PAGE_TEMPLATE = {
       "defaultContent": []
     },
     {
+      "id": "article-body",
+      "name": "article-body",
+      "selector": [
+        "#Block__ArticleBody"
+      ],
+      "style": "article",
+      "blocks": [],
+      "defaultContent": []
+    },
+    {
+      "id": "video-library",
+      "name": "video-library",
+      "selector": [
+        "#VideoLibraryContainer"
+      ],
+      "style": "video-library",
+      "blocks": [],
+      "defaultContent": []
+    },
+    {
+      "id": "video-library-after",
+      "name": "video-library-after",
+      "selector": [
+        "#VideoLibraryContainer ~ div"
+      ],
+      "style": null,
+      "blocks": [],
+      "defaultContent": []
+    },
+    {
       "id": "page-content",
       "name": "page-content",
       "selector": [

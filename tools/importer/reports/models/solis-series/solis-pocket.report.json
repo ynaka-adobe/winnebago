@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series/solis-pocket",
+  "path": "models/solis-series/solis-pocket",
+  "timestamp": "2026-12-04T06:27:22.823Z",
+  "title": "Winnebago Solis Pocket | Compact Class B Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/solis-pocket/exterior",
+    "fragments/gallery/models/solis-series/solis-pocket/interior",
+    "fragments/gallery/models/solis-series/solis-pocket/video",
+    "fragments/gallery/models/solis-series/solis-pocket/360"
+  ],
+  "importScript": "ce51e9369224"
+}

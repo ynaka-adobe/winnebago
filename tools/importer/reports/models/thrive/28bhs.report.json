@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive/28bhs",
+  "path": "models/thrive/28bhs",
+  "timestamp": "2026-12-04T05:46:34.647Z",
+  "title": "Thrive 28BHS Travel Trailer | Modern Bunkhouse Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/thrive/28bhs/interior",
+    "fragments/gallery/models/thrive/28bhs/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

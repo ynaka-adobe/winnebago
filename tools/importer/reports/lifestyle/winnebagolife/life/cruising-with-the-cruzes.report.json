@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/cruising-with-the-cruzes",
+  "path": "lifestyle/winnebagolife/life/cruising-with-the-cruzes",
+  "timestamp": "2026-12-04T07:54:22.031Z",
+  "title": "Cruising with the Cruzes - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

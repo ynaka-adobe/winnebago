@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/5-ways-to-optimize-storage-in-a-travel-trailer",
+  "path": "lifestyle/winnebagolife/life/5-ways-to-optimize-storage-in-a-travel-trailer",
+  "timestamp": "2026-12-04T07:50:54.780Z",
+  "title": "5 Ways to Optimize Storage in a Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

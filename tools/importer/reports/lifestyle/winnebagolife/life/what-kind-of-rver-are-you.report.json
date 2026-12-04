@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/what-kind-of-rver-are-you",
+  "path": "lifestyle/winnebagolife/life/what-kind-of-rver-are-you",
+  "timestamp": "2026-12-04T08:05:42.614Z",
+  "title": "What Kind of RVer Are You? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

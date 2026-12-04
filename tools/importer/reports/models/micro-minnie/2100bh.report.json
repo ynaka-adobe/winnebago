@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/2100bh",
+  "path": "models/micro-minnie/2100bh",
+  "timestamp": "2026-12-04T05:03:23.311Z",
+  "title": "Micro Minnie 2100BH Travel Trailer | Bunkhouse Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/2100bh/interior",
+    "fragments/gallery/models/micro-minnie/2100bh/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

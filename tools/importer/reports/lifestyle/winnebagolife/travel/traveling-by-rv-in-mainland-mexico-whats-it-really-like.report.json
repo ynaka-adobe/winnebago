@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/traveling-by-rv-in-mainland-mexico-whats-it-really-like",
+  "path": "lifestyle/winnebagolife/travel/traveling-by-rv-in-mainland-mexico-whats-it-really-like",
+  "timestamp": "2026-12-04T07:48:25.495Z",
+  "title": "Traveling By RV in Mainland Mexico Guide - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

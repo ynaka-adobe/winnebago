@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/32br",
+  "path": "models/access/32br",
+  "timestamp": "2026-12-04T04:52:08.499Z",
+  "title": "Access 32BR Travel Trailer | Rear Bath Comfort Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/access/32br/interior",
+    "fragments/gallery/models/access/32br/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

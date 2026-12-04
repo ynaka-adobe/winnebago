@@ -64,26 +64,90 @@ main > .section > .hero-article-wrapper {
   }
 }
 
-/* option: image-blue - article header: navy byline / date sticker above an uppercase title */
+/* option: image-blue - source #Block__ArticleHead: 350px darkened band, navy
+   "byline / CATEGORY" sticker row centred above a white uppercase title */
 .hero-article.image-blue {
-  height: auto;
-  min-height: 350px;
+  height: 350px;
+  color: rgb(255 255 255);
+}
+
+/* source stacks two image-filter--darken layers (2 x 30% black) over the image */
+.hero-article.image-blue .hero-article-media::after {
+  background-color: rgb(0 0 0 / 51%);
+}
+
+/* no image: source shows its placeholder through the same darken layers */
+.hero-article.image-blue.no-image {
+  background-color: rgb(124 124 124);
+}
+
+.hero-article.image-blue .hero-article-content,
+.hero-article.image-blue.no-image .hero-article-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+  /* source mobile: 20px 10px column padding + 60px top margin on the sticker row */
+  padding: 80px 10px 20px;
+  color: rgb(255 255 255);
 }
 
 .hero-article.image-blue .hero-article-content :is(h1, h2) {
-  margin: 0;
+  width: 100%;
+  margin: 10px 0 0;
+  color: rgb(255 255 255);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
   text-transform: uppercase;
 }
 
 .hero-article.image-blue .hero-article-content p.hero-article-tag {
-  display: inline-block;
-  margin: 0 0 12px;
-  padding: 8px 10px;
-  background-color: var(--brand-navy);
+  margin: 0;
+  padding: 5.95px;
+  background-color: rgb(7 39 64);
   color: rgb(255 255 255);
+  font-family: var(--heading-font-family);
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.hero-article.image-blue .hero-article-content p.hero-article-category {
+  padding: 5.1px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.hero-article.image-blue .hero-article-content p.hero-article-category::before {
+  content: '/';
+  margin-right: 1em;
 }
 
 .hero-article.image-blue .hero-article-content p.hero-article-tag a:any-link {
   color: inherit;
   text-decoration: none;
+}
+
+@media (width >= 900px) {
+  .hero-article.image-blue .hero-article-content,
+  .hero-article.image-blue.no-image .hero-article-content {
+    max-width: 853px;
+    padding: 20px;
+  }
+
+  .hero-article.image-blue .hero-article-content :is(h1, h2) {
+    font-size: 52px;
+  }
+
+  .hero-article.image-blue .hero-article-content p.hero-article-tag {
+    padding: 10px;
+    font-size: 20px;
+  }
+
+  .hero-article.image-blue .hero-article-content p.hero-article-category {
+    font-size: 16px;
+  }
 }

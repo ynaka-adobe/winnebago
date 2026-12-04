@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/summer-rv-essentials-fun-accessories",
+  "path": "lifestyle/winnebagolife/gear/summer-rv-essentials-fun-accessories",
+  "timestamp": "2026-12-04T07:48:24.623Z",
+  "title": "Summer RV Essentials & Fun Accessories - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

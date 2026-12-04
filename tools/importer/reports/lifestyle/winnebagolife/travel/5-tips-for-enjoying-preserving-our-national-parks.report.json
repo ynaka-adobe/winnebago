@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/5-tips-for-enjoying-preserving-our-national-parks",
+  "path": "lifestyle/winnebagolife/travel/5-tips-for-enjoying-preserving-our-national-parks",
+  "timestamp": "2026-12-04T08:15:44.625Z",
+  "title": "5 Tips for Enjoying & Preserving Our National Parks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

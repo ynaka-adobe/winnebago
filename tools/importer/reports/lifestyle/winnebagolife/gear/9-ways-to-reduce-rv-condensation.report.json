@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/9-ways-to-reduce-rv-condensation",
+  "path": "lifestyle/winnebagolife/gear/9-ways-to-reduce-rv-condensation",
+  "timestamp": "2026-12-04T07:44:28.126Z",
+  "title": "9 Ways to Reduce RV Condensation - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

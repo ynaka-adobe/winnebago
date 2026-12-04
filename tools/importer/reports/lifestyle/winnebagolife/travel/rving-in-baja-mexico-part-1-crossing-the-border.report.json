@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rving-in-baja-mexico-part-1-crossing-the-border",
+  "path": "lifestyle/winnebagolife/travel/rving-in-baja-mexico-part-1-crossing-the-border",
+  "timestamp": "2026-12-04T07:45:24.578Z",
+  "title": "Tips for RVing Across the Border into Baja, Mexico - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

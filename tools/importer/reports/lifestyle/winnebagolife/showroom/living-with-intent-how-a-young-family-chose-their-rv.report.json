@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/living-with-intent-how-a-young-family-chose-their-rv",
+  "path": "lifestyle/winnebagolife/showroom/living-with-intent-how-a-young-family-chose-their-rv",
+  "timestamp": "2026-12-04T08:10:22.131Z",
+  "title": "Living with Intent: How a Young Family Chose Their RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/7-unique-jobs-for-full-time-rvers",
+  "path": "lifestyle/winnebagolife/life/7-unique-jobs-for-full-time-rvers",
+  "timestamp": "2026-12-04T07:51:19.940Z",
+  "title": "7 Unique Jobs for Avid RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

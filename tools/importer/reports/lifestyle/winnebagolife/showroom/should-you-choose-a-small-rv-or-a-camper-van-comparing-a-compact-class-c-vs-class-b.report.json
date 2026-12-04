@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/should-you-choose-a-small-rv-or-a-camper-van-comparing-a-compact-class-c-vs-class-b",
+  "path": "lifestyle/winnebagolife/showroom/should-you-choose-a-small-rv-or-a-camper-van-comparing-a-compact-class-c-vs-class-b",
+  "timestamp": "2026-12-04T08:11:12.565Z",
+  "title": "Comparing a Compact Class C vs. Class B Camper Van - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

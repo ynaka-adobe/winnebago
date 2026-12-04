@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/what-every-rver-should-know-about-hurricane-season",
+  "path": "lifestyle/winnebagolife/travel/what-every-rver-should-know-about-hurricane-season",
+  "timestamp": "2026-12-04T07:49:05.532Z",
+  "title": "What Every RVer Should Know About Hurricane Season - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

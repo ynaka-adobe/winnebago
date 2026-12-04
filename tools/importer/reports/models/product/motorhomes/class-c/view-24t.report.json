@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/view-24t",
+  "path": "models/product/motorhomes/class-c/view-24t",
+  "timestamp": "2026-12-04T05:17:19.265Z",
+  "title": "Winnebago View & Navion | Luxury Class C Motorhomes",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "carousel-feature",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/product/motorhomes/class-c/view-24t/exterior",
+    "fragments/gallery/models/product/motorhomes/class-c/view-24t/interior",
+    "fragments/gallery/models/product/motorhomes/class-c/view-24t/video"
+  ],
+  "importScript": "94644fe54025"
+}

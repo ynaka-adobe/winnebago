@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/upgrading-class-a-rv-batteries-to-go-unplugged",
+  "path": "lifestyle/winnebagolife/gear/upgrading-class-a-rv-batteries-to-go-unplugged",
+  "timestamp": "2026-12-04T07:49:16.917Z",
+  "title": "Upgrading Class A RV Batteries to Go Unplugged - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

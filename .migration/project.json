@@ -5,8 +5,7 @@
       "previewOrg": "ynaka-adobe",
       "previewSite": "winnebago",
       "contentHostUrl": "https://content.da.live/ynaka-adobe/winnebago/",
-      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json",
-      "botProtected": true
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
     }
   }
 }

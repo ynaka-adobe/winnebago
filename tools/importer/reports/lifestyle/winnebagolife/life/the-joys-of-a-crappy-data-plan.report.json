@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-joys-of-a-crappy-data-plan",
+  "path": "lifestyle/winnebagolife/life/the-joys-of-a-crappy-data-plan",
+  "timestamp": "2026-12-04T08:03:28.169Z",
+  "title": "The Joys of a Crappy Data Plan - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

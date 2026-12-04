@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/why-the-arka-adventure-vehicle-for-backcountry-rving",
+  "path": "lifestyle/winnebagolife/showroom/why-the-arka-adventure-vehicle-for-backcountry-rving",
+  "timestamp": "2026-12-04T08:13:47.719Z",
+  "title": "Why the Winnebago ARKA is the Ultimate Backcountry RV",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article",
+    "table-comparison"
+  ],
+  "importScript": "6001c6309c53"
+}

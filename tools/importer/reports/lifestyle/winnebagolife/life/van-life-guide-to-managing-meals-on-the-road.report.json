@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/van-life-guide-to-managing-meals-on-the-road",
+  "path": "lifestyle/winnebagolife/life/van-life-guide-to-managing-meals-on-the-road",
+  "timestamp": "2026-12-04T08:05:18.540Z",
+  "title": "Van Life Guide to Managing Meals on the Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

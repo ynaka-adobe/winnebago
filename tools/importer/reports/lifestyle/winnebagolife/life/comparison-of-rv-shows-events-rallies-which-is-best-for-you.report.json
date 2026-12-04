@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/comparison-of-rv-shows-events-rallies-which-is-best-for-you",
+  "path": "lifestyle/winnebagolife/life/comparison-of-rv-shows-events-rallies-which-is-best-for-you",
+  "timestamp": "2026-12-04T07:54:10.470Z",
+  "title": "Comparison of RV Shows, Events & Rallies – Which is Best for You? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/q-a-driving-the-pan-american-highway-in-a-camper-van",
   "path": "lifestyle/winnebagolife/travel/q-a-driving-the-pan-american-highway-in-a-camper-van",
-  "timestamp": "2026-12-04T04:47:03.588Z",
+  "timestamp": "2026-12-04T07:44:37.017Z",
   "title": "Q&A: Driving the Pan-American Highway in a Camper Van - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

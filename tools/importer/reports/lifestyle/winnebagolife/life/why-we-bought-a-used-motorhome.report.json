@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/why-we-bought-a-used-motorhome",
+  "path": "lifestyle/winnebagolife/life/why-we-bought-a-used-motorhome",
+  "timestamp": "2026-12-04T08:06:24.316Z",
+  "title": "Why We Bought a Used Motorhome - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

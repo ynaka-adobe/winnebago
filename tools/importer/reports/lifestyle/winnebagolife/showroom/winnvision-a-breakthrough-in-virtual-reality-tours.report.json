@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/winnvision-a-breakthrough-in-virtual-reality-tours",
+  "path": "lifestyle/winnebagolife/showroom/winnvision-a-breakthrough-in-virtual-reality-tours",
+  "timestamp": "2026-12-04T08:14:25.571Z",
+  "title": "WinnVision: A breakthrough in virtual reality tours - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

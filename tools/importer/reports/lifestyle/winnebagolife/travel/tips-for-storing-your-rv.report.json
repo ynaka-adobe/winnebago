@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/tips-for-storing-your-rv",
+  "path": "lifestyle/winnebagolife/travel/tips-for-storing-your-rv",
+  "timestamp": "2026-12-04T07:48:08.164Z",
+  "title": "Tips for Storing Your RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

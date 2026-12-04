@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gogear-outdoor-movie-night-setup-for-your-rv",
+  "path": "lifestyle/winnebagolife/gear/gogear-outdoor-movie-night-setup-for-your-rv",
+  "timestamp": "2026-12-04T07:46:09.963Z",
+  "title": "GoGear: Outdoor Movie Night Setup for Your RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

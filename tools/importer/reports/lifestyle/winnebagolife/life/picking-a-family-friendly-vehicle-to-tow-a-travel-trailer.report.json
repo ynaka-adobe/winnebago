@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/picking-a-family-friendly-vehicle-to-tow-a-travel-trailer",
+  "path": "lifestyle/winnebagolife/life/picking-a-family-friendly-vehicle-to-tow-a-travel-trailer",
+  "timestamp": "2026-12-04T08:00:05.810Z",
+  "title": "Picking a Family-Friendly Vehicle to Tow a Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

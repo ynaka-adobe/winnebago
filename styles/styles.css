@@ -493,6 +493,88 @@ main .section.feature-row .default-content-wrapper p:not(:has(picture)) {
   }
 }
 
+/* Section style: article - WinnebagoLife article body and comments (#Block__ArticleBody,
+   #Block__UserComments): a centred 813px reading column. Inline images (WordPress
+   img.aligncenter inside a paragraph) sit centred on their own line, the text follows below. */
+main .section.article {
+  padding-top: 20px;
+}
+
+main .section.article > div {
+  max-width: 813px;
+}
+
+main .section.article .default-content-wrapper p picture {
+  display: block;
+  margin-bottom: 3px;
+  text-align: center;
+}
+
+main .section.article .default-content-wrapper p picture img {
+  max-width: 100%;
+  height: auto;
+}
+
+main .section.article .default-content-wrapper h2 {
+  font-weight: 300;
+}
+
+main .section.article .default-content-wrapper ul {
+  padding-left: 3px;
+  list-style-type: disc;
+}
+
+main .section.article .default-content-wrapper ul li {
+  margin-left: 20px;
+  color: var(--text-color);
+  line-height: normal;
+}
+
+/* restored YouTube links (source modal triggers, a[role=button]: 16px, 4px 8px, no underline) */
+main .section.article .default-content-wrapper p a[href^="https://www.youtube.com/watch"]:any-link {
+  padding: 4px 8px;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+main .section.article .default-content-wrapper p em:has(a[href*="/contact-us"]) {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+main .section.article .default-content-wrapper h2#comments {
+  margin-top: 84px;
+}
+
+/* Section style: video-library - owners video library (#VideoLibraryContainer): category
+   links, search bar, video card and page count in a 1080px column (source margin 0 180px). */
+main .section.video-library > .web-form-wrapper,
+main .section.video-library > .embed-media-wrapper {
+  max-width: 1080px;
+}
+
+main .section.video-library > .section-nav-wrapper {
+  max-width: none;
+}
+
+main .section.video-library > .web-form-wrapper {
+  margin: 30px auto 0;
+}
+
+main .section.video-library > .embed-media-wrapper {
+  margin: 24px auto 0;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+main .section.video-library .default-content-wrapper p {
+  margin: 30px 0 15px;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 34.5px;
+  text-align: center;
+}
+
 /* A lone decorative image (the outlined "FEATURES" title graphic) keeps its own width. */
 main .section.centered .default-content-wrapper p:has(> picture:only-child) img {
   width: 1024px;

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rver-guide-to-summer-in-western-colorado",
+  "path": "lifestyle/winnebagolife/travel/rver-guide-to-summer-in-western-colorado",
+  "timestamp": "2026-12-04T07:45:13.340Z",
+  "title": "RVer Guide to Summer in Western Colorado - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

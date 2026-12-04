@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/2108ds",
+  "path": "models/micro-minnie/2108ds",
+  "timestamp": "2026-12-04T05:04:18.543Z",
+  "title": "Micro Minnie 2108DS Travel Trailer | Murphy Bed Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/2108ds/interior",
+    "fragments/gallery/models/micro-minnie/2108ds/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

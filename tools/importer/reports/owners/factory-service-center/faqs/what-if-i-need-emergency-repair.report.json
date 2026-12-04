@@ -1,0 +1,31 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/factory-service-center/faqs/what-if-i-need-emergency-repair",
+  "path": "owners/factory-service-center/faqs/what-if-i-need-emergency-repair",
+  "timestamp": "2026-12-04T05:01:48.347Z",
+  "title": "Factory Service Center FAQs - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq"
+  ],
+  "importScript": "94644fe54025"
+}

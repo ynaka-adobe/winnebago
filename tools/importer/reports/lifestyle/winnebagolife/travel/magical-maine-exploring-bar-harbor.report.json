@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/magical-maine-exploring-bar-harbor",
   "path": "lifestyle/winnebagolife/travel/magical-maine-exploring-bar-harbor",
-  "timestamp": "2026-12-04T04:45:48.522Z",
+  "timestamp": "2026-12-04T07:43:29.780Z",
   "title": "Magical Maine: Exploring Bar Harbor - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

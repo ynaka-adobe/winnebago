@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-industries-foundation-supports-advanced-manufacturing-in-north-iowa",
+  "path": "news/winnebago-industries-foundation-supports-advanced-manufacturing-in-north-iowa",
+  "timestamp": "2026-12-04T07:51:21.473Z",
+  "title": "Winnebago Industries Foundation Supports Advanced Manufacturing in North Iowa",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

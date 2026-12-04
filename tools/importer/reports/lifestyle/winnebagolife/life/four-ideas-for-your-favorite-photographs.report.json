@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/four-ideas-for-your-favorite-photographs",
+  "path": "lifestyle/winnebagolife/life/four-ideas-for-your-favorite-photographs",
+  "timestamp": "2026-12-04T07:55:35.829Z",
+  "title": "Four Ideas for your Favorite Photographs - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-vista-26he-one-of-the-best-values-on-the-road",
+  "path": "lifestyle/winnebagolife/showroom/the-vista-26he-one-of-the-best-values-on-the-road",
+  "timestamp": "2026-12-04T08:12:40.024Z",
+  "title": "The Vista 26HE: One of the best values on the road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

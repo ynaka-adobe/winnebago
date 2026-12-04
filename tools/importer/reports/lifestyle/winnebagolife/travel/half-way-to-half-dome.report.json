@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/half-way-to-half-dome",
   "path": "lifestyle/winnebagolife/travel/half-way-to-half-dome",
-  "timestamp": "2026-12-04T04:44:11.027Z",
+  "timestamp": "2026-12-04T07:42:07.221Z",
   "title": "Half way to Half Dome - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

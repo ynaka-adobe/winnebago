@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gogear-high-tech-camping-chair",
+  "path": "lifestyle/winnebagolife/gear/gogear-high-tech-camping-chair",
+  "timestamp": "2026-12-04T07:45:59.372Z",
+  "title": "GoGear: High-tech Camping Chair - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

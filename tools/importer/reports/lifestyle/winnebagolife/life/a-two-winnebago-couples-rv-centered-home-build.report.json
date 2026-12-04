@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-two-winnebago-couples-rv-centered-home-build",
+  "path": "lifestyle/winnebagolife/life/a-two-winnebago-couples-rv-centered-home-build",
+  "timestamp": "2026-12-04T07:52:28.901Z",
+  "title": "A Two-Winnebago Couple's RV-Centered Home Build",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

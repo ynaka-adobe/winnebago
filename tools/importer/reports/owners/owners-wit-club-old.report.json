@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owners-wit-club-old",
+  "path": "owners/owners-wit-club-old",
+  "timestamp": "2026-12-04T05:34:35.516Z",
+  "title": "GoLife Perks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "web-form",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "tabs-specs"
+  ],
+  "importScript": "94644fe54025"
+}

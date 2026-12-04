@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/my-5-must-haves-for-summer",
+  "path": "lifestyle/winnebagolife/life/my-5-must-haves-for-summer",
+  "timestamp": "2026-12-04T07:59:04.172Z",
+  "title": "My 5 Must Haves for Summer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

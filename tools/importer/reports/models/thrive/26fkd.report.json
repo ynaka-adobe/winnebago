@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive/26fkd",
+  "path": "models/thrive/26fkd",
+  "timestamp": "2026-12-04T05:45:40.645Z",
+  "title": "26FKD - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs",
+    "media-tabs"
+  ],
+  "importScript": "94644fe54025"
+}

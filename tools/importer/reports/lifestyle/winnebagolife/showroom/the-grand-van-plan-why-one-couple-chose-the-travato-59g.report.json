@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-grand-van-plan-why-one-couple-chose-the-travato-59g",
+  "path": "lifestyle/winnebagolife/showroom/the-grand-van-plan-why-one-couple-chose-the-travato-59g",
+  "timestamp": "2026-12-04T08:12:01.167Z",
+  "title": "The Grand Van Plan: Why One Couple Chose the Travato 59g - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

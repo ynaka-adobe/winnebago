@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rver-guide-to-joshua-tree-national-park",
+  "path": "lifestyle/winnebagolife/travel/rver-guide-to-joshua-tree-national-park",
+  "timestamp": "2026-12-04T07:45:10.627Z",
+  "title": "RVer Guide to Joshua Tree National Park - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

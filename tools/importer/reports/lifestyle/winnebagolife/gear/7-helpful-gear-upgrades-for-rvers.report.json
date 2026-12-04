@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/7-helpful-gear-upgrades-for-rvers",
+  "path": "lifestyle/winnebagolife/gear/7-helpful-gear-upgrades-for-rvers",
+  "timestamp": "2026-12-04T07:44:14.598Z",
+  "title": "7 Helpful Gear Upgrades for RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

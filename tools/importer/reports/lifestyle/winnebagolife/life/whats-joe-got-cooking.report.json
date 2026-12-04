@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/whats-joe-got-cooking",
+  "path": "lifestyle/winnebagolife/life/whats-joe-got-cooking",
+  "timestamp": "2026-12-04T08:05:47.962Z",
+  "title": "What's Joe got cooking? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

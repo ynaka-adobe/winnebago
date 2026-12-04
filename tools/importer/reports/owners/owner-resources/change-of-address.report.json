@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/change-of-address",
+  "path": "owners/owner-resources/change-of-address",
+  "timestamp": "2026-12-04T05:02:16.716Z",
+  "title": "Change Your Winnebago Registration Address",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "cards-category"
+  ],
+  "importScript": "94644fe54025"
+}

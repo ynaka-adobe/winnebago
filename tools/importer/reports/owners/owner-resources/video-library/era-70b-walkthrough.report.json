@@ -2,7 +2,7 @@
   "status": "success",
   "url": "https://www.winnebago.com/owners/owner-resources/video-library/era-70b-walkthrough",
   "path": "owners/owner-resources/video-library/era-70b-walkthrough",
-  "timestamp": "2026-12-04T04:11:11.631Z",
+  "timestamp": "2026-12-04T07:54:37.480Z",
   "title": "Video Library - Winnebago",
   "template": "content-page",
   "blocks": [
@@ -13,5 +13,5 @@
     "section-nav",
     "section-nav"
   ],
-  "importScript": "20c229f02a2c"
+  "importScript": "6001c6309c53"
 }

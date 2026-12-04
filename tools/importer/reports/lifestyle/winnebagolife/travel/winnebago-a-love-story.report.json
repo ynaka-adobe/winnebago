@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/winnebago-a-love-story",
+  "path": "lifestyle/winnebagolife/travel/winnebago-a-love-story",
+  "timestamp": "2026-12-04T07:49:52.799Z",
+  "title": "Winnebago: A Love Story",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

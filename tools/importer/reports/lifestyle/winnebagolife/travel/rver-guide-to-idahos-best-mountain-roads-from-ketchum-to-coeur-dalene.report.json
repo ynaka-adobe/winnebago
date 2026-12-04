@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rver-guide-to-idahos-best-mountain-roads-from-ketchum-to-coeur-dalene",
+  "path": "lifestyle/winnebagolife/travel/rver-guide-to-idahos-best-mountain-roads-from-ketchum-to-coeur-dalene",
+  "timestamp": "2026-12-04T07:45:07.932Z",
+  "title": "RVer Guide to Idaho's Best Mountain Roads - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/why-winnebago-top-reasons-rvers-choose-this-iconic-rv-brand",
+  "path": "lifestyle/winnebagolife/life/why-winnebago-top-reasons-rvers-choose-this-iconic-rv-brand",
+  "timestamp": "2026-12-04T08:06:29.425Z",
+  "title": "Why Winnebago? Top Reasons RVers Choose This RV Brand",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

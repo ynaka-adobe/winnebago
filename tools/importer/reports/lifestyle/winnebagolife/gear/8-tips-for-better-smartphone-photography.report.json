@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/8-tips-for-better-smartphone-photography",
+  "path": "lifestyle/winnebagolife/gear/8-tips-for-better-smartphone-photography",
+  "timestamp": "2026-12-04T07:44:24.714Z",
+  "title": "8 Tips for better smartphone photography - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

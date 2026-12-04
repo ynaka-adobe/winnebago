@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/learning-to-adult-on-the-road-van-life-logistics-lessons",
+  "path": "lifestyle/winnebagolife/life/learning-to-adult-on-the-road-van-life-logistics-lessons",
+  "timestamp": "2026-12-04T07:58:08.980Z",
+  "title": "Learning to \"Adult\" as a Solo Van Lifer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

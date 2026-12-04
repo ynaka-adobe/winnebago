@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/shifting-gears-and-slowing-down",
+  "path": "lifestyle/winnebagolife/life/shifting-gears-and-slowing-down",
+  "timestamp": "2026-12-04T08:01:49.467Z",
+  "title": "Shifting Gears and Slowing Down - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

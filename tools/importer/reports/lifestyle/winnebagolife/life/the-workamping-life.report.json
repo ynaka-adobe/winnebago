@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-workamping-life",
+  "path": "lifestyle/winnebagolife/life/the-workamping-life",
+  "timestamp": "2026-12-04T08:04:01.429Z",
+  "title": "The Workamping Life - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/how-to-use-toll-passes-for-multi-state-travel-to-save-on-cross-country-rving",
+  "path": "lifestyle/winnebagolife/education/how-to-use-toll-passes-for-multi-state-travel-to-save-on-cross-country-rving",
+  "timestamp": "2026-12-04T07:41:41.564Z",
+  "title": "How to Use Toll Passes for Multi-State Travel - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebagos-industry-first-technology-helps-owners-better-manage-rv-systems-for-easier-more-convenient-travel",
+  "path": "news/winnebagos-industry-first-technology-helps-owners-better-manage-rv-systems-for-easier-more-convenient-travel",
+  "timestamp": "2026-12-04T07:52:02.400Z",
+  "title": "Winnebago’s Industry-First Technology Helps Owners Better Manage RV Systems for Easier, More Convenient Travel",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/touring-the-lakes-falls-of-the-canadian-rockies",
+  "path": "lifestyle/winnebagolife/travel/touring-the-lakes-falls-of-the-canadian-rockies",
+  "timestamp": "2026-12-04T07:48:22.728Z",
+  "title": "Touring the Lakes & Falls of the Canadian Rockies - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/travato-trails-and-tails",
+  "path": "lifestyle/winnebagolife/life/travato-trails-and-tails",
+  "timestamp": "2026-12-04T08:04:58.480Z",
+  "title": "Travato Trails and Tails - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/dealer-days-rolls-into-las-vegas",
+  "path": "lifestyle/winnebagolife/showroom/dealer-days-rolls-into-las-vegas",
+  "timestamp": "2026-12-04T08:08:40.213Z",
+  "title": "Dealer Days Rolls into Las Vegas - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/ucla-health-center-receives-all-electric-winnebago-as-the-nations-first-zero-emission-mobile-surgical-instrument-lab",
+  "path": "news/ucla-health-center-receives-all-electric-winnebago-as-the-nations-first-zero-emission-mobile-surgical-instrument-lab",
+  "timestamp": "2026-12-04T07:50:31.602Z",
+  "title": "UCLA Health Center Receives All-Electric Winnebago As The Nation's First Zero-Emission Mobile Surgical Instrument Lab",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

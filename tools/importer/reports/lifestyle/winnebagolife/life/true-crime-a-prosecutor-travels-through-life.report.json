@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/true-crime-a-prosecutor-travels-through-life",
+  "path": "lifestyle/winnebagolife/life/true-crime-a-prosecutor-travels-through-life",
+  "timestamp": "2026-12-04T08:05:12.505Z",
+  "title": "True Crime: A Prosecutor Travels Through Life - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

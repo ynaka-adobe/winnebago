@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-unveils-new-access-solis-pocket-at-americas-largest-rv-show-in-hershey-pa",
+  "path": "news/winnebago-unveils-new-access-solis-pocket-at-americas-largest-rv-show-in-hershey-pa",
+  "timestamp": "2026-12-04T07:51:50.620Z",
+  "title": "Winnebago Unveils new Access, Solis Pocket at America’s Largest RV Show in Hershey, PA",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/e-gregious",
+  "path": "lifestyle/winnebagolife/life/e-gregious",
+  "timestamp": "2026-12-04T07:54:58.172Z",
+  "title": "E-gregious - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/soakin-up-the-rays-in-pomona",
+  "path": "lifestyle/winnebagolife/showroom/soakin-up-the-rays-in-pomona",
+  "timestamp": "2026-12-04T08:11:18.228Z",
+  "title": "Soakin' Up the Rays in Pomona - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

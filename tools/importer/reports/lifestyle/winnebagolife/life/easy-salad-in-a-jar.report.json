@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/easy-salad-in-a-jar",
+  "path": "lifestyle/winnebagolife/life/easy-salad-in-a-jar",
+  "timestamp": "2026-12-04T07:55:01.920Z",
+  "title": "Easy Salad in a Jar - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

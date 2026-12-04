@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/tips-for-suping-on-your-next-rv-adventure",
+  "path": "lifestyle/winnebagolife/gear/tips-for-suping-on-your-next-rv-adventure",
+  "timestamp": "2026-12-04T07:48:49.686Z",
+  "title": "Tips for SUPing on Your Next RV Adventure - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

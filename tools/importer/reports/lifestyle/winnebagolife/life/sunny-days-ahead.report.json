@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/sunny-days-ahead",
+  "path": "lifestyle/winnebagolife/life/sunny-days-ahead",
+  "timestamp": "2026-12-04T08:02:15.411Z",
+  "title": "Sunny Days Ahead - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

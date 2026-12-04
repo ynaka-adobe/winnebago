@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/forza-solei-36g",
+  "path": "lifestyle/winnebagolife/showroom/forza-solei-36g",
+  "timestamp": "2026-12-04T08:09:24.915Z",
+  "title": "Forza/Solei 36G - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

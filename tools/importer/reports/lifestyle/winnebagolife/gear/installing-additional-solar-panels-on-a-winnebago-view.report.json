@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/installing-additional-solar-panels-on-a-winnebago-view",
+  "path": "lifestyle/winnebagolife/gear/installing-additional-solar-panels-on-a-winnebago-view",
+  "timestamp": "2026-12-04T07:47:20.970Z",
+  "title": "Installing Additional Solar Panels on a Winnebago View",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

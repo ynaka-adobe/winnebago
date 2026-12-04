@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/elora-resa-family/19kc",
+  "path": "models/elora-resa-family/19kc",
+  "timestamp": "2026-12-04T04:58:46.974Z",
+  "title": "Winnebago Elora and Resa 19KC | Compact RV Floorplan",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/elora-resa-family/19kc/exterior",
+    "fragments/gallery/models/elora-resa-family/19kc/interior",
+    "fragments/gallery/models/elora-resa-family/19kc/video"
+  ],
+  "importScript": "94644fe54025"
+}

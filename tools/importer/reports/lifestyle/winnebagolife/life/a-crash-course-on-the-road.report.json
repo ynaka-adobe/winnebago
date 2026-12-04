@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-crash-course-on-the-road",
+  "path": "lifestyle/winnebagolife/life/a-crash-course-on-the-road",
+  "timestamp": "2026-12-04T07:51:37.249Z",
+  "title": "A Crash Course on the Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-father-daughter-rv-trip-to-atlanta",
+  "path": "lifestyle/winnebagolife/travel/a-father-daughter-rv-trip-to-atlanta",
+  "timestamp": "2026-12-04T08:16:36.914Z",
+  "title": "A Father-Daughter RV Trip to Atlanta - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

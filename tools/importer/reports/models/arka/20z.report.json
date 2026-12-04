@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/arka/20z",
+  "path": "models/arka/20z",
+  "timestamp": "2026-12-04T04:57:49.835Z",
+  "title": "Winnebago ARKA 20Z Floorplan | Modular Off-Road RV for 4",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/arka/20z/exterior",
+    "fragments/gallery/models/arka/20z/interior",
+    "fragments/gallery/models/arka/20z/video",
+    "fragments/gallery/models/arka/20z/360"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/going-off-grid-in-our-winnebago-for-an-rving-digital-detox",
+  "path": "lifestyle/winnebagolife/life/going-off-grid-in-our-winnebago-for-an-rving-digital-detox",
+  "timestamp": "2026-12-04T07:56:02.596Z",
+  "title": "Going on an RVing Digital Detox Camping Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

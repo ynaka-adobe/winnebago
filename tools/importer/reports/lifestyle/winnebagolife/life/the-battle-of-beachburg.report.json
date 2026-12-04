@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-battle-of-beachburg",
+  "path": "lifestyle/winnebagolife/life/the-battle-of-beachburg",
+  "timestamp": "2026-12-04T08:02:42.181Z",
+  "title": "The Battle of Beachburg - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

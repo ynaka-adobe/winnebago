@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/2108fbs",
+  "path": "models/micro-minnie/2108fbs",
+  "timestamp": "2026-12-04T05:05:14.576Z",
+  "title": "Micro Minnie 2108FBS Travel Trailer | Front Bed Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/2108fbs/interior",
+    "fragments/gallery/models/micro-minnie/2108fbs/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

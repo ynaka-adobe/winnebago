@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/erv2-welcome-video",
+  "path": "owners/owner-resources/video-library/erv2-welcome-video",
+  "timestamp": "2026-12-04T07:54:40.391Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "web-form",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

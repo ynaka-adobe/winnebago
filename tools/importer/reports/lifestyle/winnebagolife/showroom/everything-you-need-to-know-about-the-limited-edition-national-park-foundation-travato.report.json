@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/everything-you-need-to-know-about-the-limited-edition-national-park-foundation-travato",
+  "path": "lifestyle/winnebagolife/showroom/everything-you-need-to-know-about-the-limited-edition-national-park-foundation-travato",
+  "timestamp": "2026-12-04T08:08:53.729Z",
+  "title": "Everything You Need to Know about the Limited Edition National Park Foundation Travato - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "embed-media",
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

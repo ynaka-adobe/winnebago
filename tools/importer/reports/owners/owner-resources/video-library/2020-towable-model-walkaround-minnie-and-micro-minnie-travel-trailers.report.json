@@ -2,7 +2,7 @@
   "status": "success",
   "url": "https://www.winnebago.com/owners/owner-resources/video-library/2020-towable-model-walkaround-minnie-and-micro-minnie-travel-trailers",
   "path": "owners/owner-resources/video-library/2020-towable-model-walkaround-minnie-and-micro-minnie-travel-trailers",
-  "timestamp": "2026-12-04T04:10:17.812Z",
+  "timestamp": "2026-12-04T07:52:11.457Z",
   "title": "Video Library - Winnebago",
   "template": "content-page",
   "blocks": [
@@ -13,5 +13,5 @@
     "section-nav",
     "section-nav"
   ],
-  "importScript": "20c229f02a2c"
+  "importScript": "6001c6309c53"
 }

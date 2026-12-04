@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/full-timing-in-a-forza",
+  "path": "lifestyle/winnebagolife/showroom/full-timing-in-a-forza",
+  "timestamp": "2026-12-04T08:09:34.216Z",
+  "title": "Full-Timing in a Forza - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

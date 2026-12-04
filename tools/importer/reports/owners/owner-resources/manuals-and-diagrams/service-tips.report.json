@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/service-tips",
+  "path": "owners/owner-resources/manuals-and-diagrams/service-tips",
+  "timestamp": "2026-12-04T05:02:27.420Z",
+  "title": "Service Tips - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "cards-category"
+  ],
+  "importScript": "94644fe54025"
+}

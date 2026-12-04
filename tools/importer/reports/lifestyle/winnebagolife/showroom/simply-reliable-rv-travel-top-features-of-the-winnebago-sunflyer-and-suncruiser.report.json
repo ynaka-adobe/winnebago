@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/simply-reliable-rv-travel-top-features-of-the-winnebago-sunflyer-and-suncruiser",
+  "path": "lifestyle/winnebagolife/showroom/simply-reliable-rv-travel-top-features-of-the-winnebago-sunflyer-and-suncruiser",
+  "timestamp": "2026-12-04T08:11:14.883Z",
+  "title": "Top Features of the Winnebago Sunflyer and Suncruiser",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

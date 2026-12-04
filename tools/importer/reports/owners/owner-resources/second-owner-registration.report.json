@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/second-owner-registration",
+  "path": "owners/owner-resources/second-owner-registration",
+  "timestamp": "2026-12-04T05:02:43.433Z",
+  "title": "Winnebago Second Owner | Used Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "cards-category"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/how-to-find-free-or-almost-free-camping",
   "path": "lifestyle/winnebagolife/travel/how-to-find-free-or-almost-free-camping",
-  "timestamp": "2026-12-04T04:44:34.571Z",
+  "timestamp": "2026-12-04T07:42:30.321Z",
   "title": "How to Find Free (or Almost Free) Camping - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/introducing-the-2021-revel",
+  "path": "owners/owner-resources/video-library/introducing-the-2021-revel",
+  "timestamp": "2026-12-04T07:57:25.738Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "embed-media",
+    "web-form",
+    "section-nav",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

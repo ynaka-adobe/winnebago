@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/guides-and-diagrams",
+  "path": "owners/owner-resources/guides-and-diagrams",
+  "timestamp": "2026-12-04T05:02:21.428Z",
+  "title": "Winnebago Guides and Diagrams",
+  "template": "content-page",
+  "blocks": [
+    "cards-category"
+  ],
+  "importScript": "94644fe54025"
+}

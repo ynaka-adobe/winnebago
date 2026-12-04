@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/an-rv-at-the-waters-edge",
+  "path": "lifestyle/winnebagolife/travel/an-rv-at-the-waters-edge",
+  "timestamp": "2026-12-04T08:17:51.114Z",
+  "title": "An RV at the Water's Edge - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

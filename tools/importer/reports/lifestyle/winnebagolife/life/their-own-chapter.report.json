@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/their-own-chapter",
+  "path": "lifestyle/winnebagolife/life/their-own-chapter",
+  "timestamp": "2026-12-04T08:04:11.899Z",
+  "title": "Their Own Chapter - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

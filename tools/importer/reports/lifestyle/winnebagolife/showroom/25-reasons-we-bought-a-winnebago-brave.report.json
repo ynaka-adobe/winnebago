@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/25-reasons-we-bought-a-winnebago-brave",
+  "path": "lifestyle/winnebagolife/showroom/25-reasons-we-bought-a-winnebago-brave",
+  "timestamp": "2026-12-04T08:07:05.316Z",
+  "title": "25 Reasons We Bought A Winnebago Brave",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

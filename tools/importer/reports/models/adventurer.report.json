@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/adventurer",
+  "path": "models/adventurer",
+  "timestamp": "2026-12-04T04:53:02.717Z",
+  "title": "Winnebago Adventurer | Class A RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/adventurer/photos",
+    "fragments/gallery/models/adventurer/360"
+  ],
+  "importScript": "94644fe54025"
+}

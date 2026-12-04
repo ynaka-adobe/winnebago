@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/i-brake-for-coneheads",
+  "path": "lifestyle/winnebagolife/gear/i-brake-for-coneheads",
+  "timestamp": "2026-12-04T07:47:12.214Z",
+  "title": "I Brake for Coneheads - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

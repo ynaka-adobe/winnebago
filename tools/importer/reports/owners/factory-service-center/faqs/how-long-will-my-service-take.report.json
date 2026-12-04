@@ -1,0 +1,31 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/factory-service-center/faqs/how-long-will-my-service-take",
+  "path": "owners/factory-service-center/faqs/how-long-will-my-service-take",
+  "timestamp": "2026-12-04T05:01:31.991Z",
+  "title": "Factory Service Center FAQs - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq"
+  ],
+  "importScript": "94644fe54025"
+}

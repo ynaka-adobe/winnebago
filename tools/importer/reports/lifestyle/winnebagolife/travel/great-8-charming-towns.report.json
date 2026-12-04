@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-charming-towns",
   "path": "lifestyle/winnebagolife/travel/great-8-charming-towns",
-  "timestamp": "2026-12-04T04:42:58.131Z",
+  "timestamp": "2026-12-04T07:41:08.418Z",
   "title": "Great 8: Charming Towns - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

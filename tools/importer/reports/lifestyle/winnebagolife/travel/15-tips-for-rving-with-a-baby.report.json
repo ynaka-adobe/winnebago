@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/15-tips-for-rving-with-a-baby",
+  "path": "lifestyle/winnebagolife/travel/15-tips-for-rving-with-a-baby",
+  "timestamp": "2026-12-04T08:14:52.622Z",
+  "title": "15 Tips for RVing with a Baby - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

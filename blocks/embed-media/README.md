@@ -15,6 +15,7 @@ Single block table. Content: one cell: optional poster image, video link (YouTub
 | Player | `player` |
 | Light | `light` |
 | Red | `red` |
+| Card | `card` |
 
 ## Universal Editor fields
 

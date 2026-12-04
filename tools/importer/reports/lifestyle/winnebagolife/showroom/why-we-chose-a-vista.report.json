@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/why-we-chose-a-vista",
+  "path": "lifestyle/winnebagolife/showroom/why-we-chose-a-vista",
+  "timestamp": "2026-12-04T08:13:54.031Z",
+  "title": "Why We Chose a Vista - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-debuts-all-new-prototype-of-highly-anticipated-electric-rv-at-florida-rv-supershow",
+  "path": "news/winnebago-debuts-all-new-prototype-of-highly-anticipated-electric-rv-at-florida-rv-supershow",
+  "timestamp": "2026-12-04T07:50:55.984Z",
+  "title": "Winnebago® Debuts All-New Prototype of Highly Anticipated Electric RV at Florida RV SuperShow",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

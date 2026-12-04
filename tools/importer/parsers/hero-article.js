@@ -43,7 +43,7 @@ function pickBackground(element) {
  * source only has the DynamicWeb "Image=" placeholder); row 2: short tag
  * paragraphs (byline/date, category) above the heading - hero-article.js
  * styles them as navy stickers. When the selector scopes only the
- * background-image div, the block stays plain.
+ * background-image div of such a head, parse() widens it to the head.
  */
 function parseArticleHead(element, document) {
   const cells = [];
@@ -83,6 +83,15 @@ function parseArticleHead(element, document) {
 }
 
 export default function parse(element, { document }) {
+  // Most article pages are catalogued with the background-image div only
+  // (#Block__ArticleHead > section > div.background-image...): widen the scope to the
+  // whole article head so the byline, category and title stay inside the hero.
+  if (!element.querySelector('.article--date--and--category, .article__header')) {
+    const head = element.closest('#Block__ArticleHead, .article-head');
+    if (head && head !== element && head.querySelector('.article--date--and--category, .article__header')) {
+      element = head;
+    }
+  }
   if (element.querySelector('.article--date--and--category, .article__header')) {
     const block = WebImporter.Blocks.createBlock(document, {
       name: 'hero-article (image-blue)',

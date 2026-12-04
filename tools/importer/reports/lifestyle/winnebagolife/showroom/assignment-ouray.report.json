@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/assignment-ouray",
+  "path": "lifestyle/winnebagolife/showroom/assignment-ouray",
+  "timestamp": "2026-12-04T08:07:48.143Z",
+  "title": "Assignment: Ouray - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

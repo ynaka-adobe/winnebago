@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/balloon-fiesta",
+  "path": "lifestyle/winnebagolife/travel/balloon-fiesta",
+  "timestamp": "2026-12-04T08:18:19.130Z",
+  "title": "Balloon Fiesta! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

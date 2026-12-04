@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/summers-a-go-at-the-gopro-games",
+  "path": "lifestyle/winnebagolife/life/summers-a-go-at-the-gopro-games",
+  "timestamp": "2026-12-04T08:02:13.121Z",
+  "title": "Summer's a \"Go\" at the GoPro Games - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

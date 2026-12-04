@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-different-choice-for-a-new-family",
+  "path": "lifestyle/winnebagolife/life/a-different-choice-for-a-new-family",
+  "timestamp": "2026-12-04T07:51:43.825Z",
+  "title": "A different choice for a new family. - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

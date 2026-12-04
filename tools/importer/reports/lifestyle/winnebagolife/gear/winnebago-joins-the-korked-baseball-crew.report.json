@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/winnebago-joins-the-korked-baseball-crew",
+  "path": "lifestyle/winnebagolife/gear/winnebago-joins-the-korked-baseball-crew",
+  "timestamp": "2026-12-04T07:49:43.030Z",
+  "title": "Winnebago joins the Korked Baseball crew",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

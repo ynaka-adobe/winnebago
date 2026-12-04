@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-big-sleep-forza-38w",
+  "path": "lifestyle/winnebagolife/showroom/the-big-sleep-forza-38w",
+  "timestamp": "2026-12-04T08:11:48.910Z",
+  "title": "The Big Sleep: Forza 38W - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

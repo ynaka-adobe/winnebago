@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/camp-winnebago-celebrates-winnebago-brand-rv-community",
+  "path": "news/camp-winnebago-celebrates-winnebago-brand-rv-community",
+  "timestamp": "2026-12-04T07:50:22.365Z",
+  "title": "Camp Winnebago Celebrates Winnebago Brand RV Community",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

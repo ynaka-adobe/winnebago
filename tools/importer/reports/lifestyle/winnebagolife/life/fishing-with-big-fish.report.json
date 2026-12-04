@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/fishing-with-big-fish",
+  "path": "lifestyle/winnebagolife/life/fishing-with-big-fish",
+  "timestamp": "2026-12-04T07:55:32.345Z",
+  "title": "Fishing with BIG Fish - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -154,7 +154,13 @@ export default function parse(element, { document }) {
   let name = isAdventureCta || !video ? 'columns-media (image)' : 'columns-media';
   if (isWideImage) name = 'columns-media (wide-image)';
   else if (isNarrow) name = 'columns-media (narrow-image)';
-  else if (isHalves && !isAdventureCta) name = 'columns-media';
+  else if (isHalves && !isAdventureCta) {
+    // halves on the brand-red band (section style background-color #CE0E2D, white text, e.g.
+    // the video-library "New To RVing?" promo) -> 'red'; other halves stay plain
+    const halves = element.matches('section') ? element : element.querySelector('section.paragraphContainerDesignLayout3');
+    const bandStyle = ((halves && halves.getAttribute('style')) || '').toLowerCase();
+    name = /background-color\s*:\s*#ce0e2d\b/.test(bandStyle) ? 'columns-media (red)' : 'columns-media';
+  }
   const block = WebImporter.Blocks.createBlock(document, { name, cells });
   element.replaceWith(block);
 }

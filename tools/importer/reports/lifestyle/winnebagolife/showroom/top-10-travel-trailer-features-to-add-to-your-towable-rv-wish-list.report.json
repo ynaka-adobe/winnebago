@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/top-10-travel-trailer-features-to-add-to-your-towable-rv-wish-list",
+  "path": "lifestyle/winnebagolife/showroom/top-10-travel-trailer-features-to-add-to-your-towable-rv-wish-list",
+  "timestamp": "2026-12-04T08:12:42.677Z",
+  "title": "Top 10 Travel Trailer Features to Look Out For! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article",
+    "table-comparison"
+  ],
+  "importScript": "6001c6309c53"
+}

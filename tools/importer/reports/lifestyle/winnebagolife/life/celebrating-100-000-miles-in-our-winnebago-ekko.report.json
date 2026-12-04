@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/celebrating-100-000-miles-in-our-winnebago-ekko",
+  "path": "lifestyle/winnebagolife/life/celebrating-100-000-miles-in-our-winnebago-ekko",
+  "timestamp": "2026-12-04T07:53:57.514Z",
+  "title": "100,000 Miles in a Winnebago EKKO",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

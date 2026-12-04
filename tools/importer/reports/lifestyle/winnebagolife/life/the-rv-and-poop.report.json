@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-rv-and-poop",
+  "path": "lifestyle/winnebagolife/life/the-rv-and-poop",
+  "timestamp": "2026-12-04T08:03:47.119Z",
+  "title": "The RV and Poop - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

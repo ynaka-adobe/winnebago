@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/visiting-disneyland-in-an-rv-where-to-stay",
+  "path": "lifestyle/winnebagolife/travel/visiting-disneyland-in-an-rv-where-to-stay",
+  "timestamp": "2026-12-04T07:48:53.750Z",
+  "title": "Visiting Disneyland in an RV: Where to Stay - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

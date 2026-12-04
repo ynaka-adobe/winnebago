@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/explore-the-winnebago-ekko-series-transit-vs-sprinter-chassis",
+  "path": "lifestyle/winnebagolife/showroom/explore-the-winnebago-ekko-series-transit-vs-sprinter-chassis",
+  "timestamp": "2026-12-04T08:09:00.981Z",
+  "title": "Compare the Winnebago EKKO Transit vs. Sprinter",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article",
+    "table-comparison"
+  ],
+  "importScript": "6001c6309c53"
+}

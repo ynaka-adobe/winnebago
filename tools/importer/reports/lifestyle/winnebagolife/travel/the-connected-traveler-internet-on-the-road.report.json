@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-connected-traveler-internet-on-the-road",
+  "path": "lifestyle/winnebagolife/travel/the-connected-traveler-internet-on-the-road",
+  "timestamp": "2026-12-04T07:46:39.574Z",
+  "title": "The Connected Traveler: Internet on the Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

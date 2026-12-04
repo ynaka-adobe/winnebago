@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/tips-for-staying-overnight-at-a-rest-area",
+  "path": "lifestyle/winnebagolife/travel/tips-for-staying-overnight-at-a-rest-area",
+  "timestamp": "2026-12-04T07:48:05.323Z",
+  "title": "Tips for Staying Overnight at a Rest Area - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

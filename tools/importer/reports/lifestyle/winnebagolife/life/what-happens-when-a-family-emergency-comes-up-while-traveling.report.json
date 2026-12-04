@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/what-happens-when-a-family-emergency-comes-up-while-traveling",
+  "path": "lifestyle/winnebagolife/life/what-happens-when-a-family-emergency-comes-up-while-traveling",
+  "timestamp": "2026-12-04T08:05:36.205Z",
+  "title": "What Happens When a Family Emergency Comes Up While Traveling? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

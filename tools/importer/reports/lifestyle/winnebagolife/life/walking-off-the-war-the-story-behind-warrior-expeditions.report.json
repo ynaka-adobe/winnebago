@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/walking-off-the-war-the-story-behind-warrior-expeditions",
+  "path": "lifestyle/winnebagolife/life/walking-off-the-war-the-story-behind-warrior-expeditions",
+  "timestamp": "2026-12-04T08:05:29.814Z",
+  "title": "Walking Off the War: The Story Behind Warrior Expeditions - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

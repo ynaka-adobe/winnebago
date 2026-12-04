@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-ultimate-horizon-review",
+  "path": "lifestyle/winnebagolife/showroom/the-ultimate-horizon-review",
+  "timestamp": "2026-12-04T08:12:35.339Z",
+  "title": "The Ultimate Horizon Review - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

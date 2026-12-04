@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/5-must-have-mods-for-your-revel-4x4",
+  "path": "lifestyle/winnebagolife/gear/5-must-have-mods-for-your-revel-4x4",
+  "timestamp": "2026-12-04T07:44:03.049Z",
+  "title": "5 Must-Have Mods for your Revel 4X4 - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

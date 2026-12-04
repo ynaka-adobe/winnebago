@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/my-top-10-rv-rookie-mistakes",
+  "path": "lifestyle/winnebagolife/life/my-top-10-rv-rookie-mistakes",
+  "timestamp": "2026-12-04T07:59:22.989Z",
+  "title": "My Top 10 RV Rookie Mistakes - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

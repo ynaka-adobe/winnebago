@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/revel-performance-upgrade-packages-now-available-directly-from-winnebago",
+  "path": "lifestyle/winnebagolife/gear/revel-performance-upgrade-packages-now-available-directly-from-winnebago",
+  "timestamp": "2026-12-04T07:47:52.050Z",
+  "title": "Winnebago Revel Performance Upgrade Packages Available",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

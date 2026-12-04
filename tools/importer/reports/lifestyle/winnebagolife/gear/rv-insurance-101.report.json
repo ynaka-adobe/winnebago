@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/rv-insurance-101",
+  "path": "lifestyle/winnebagolife/gear/rv-insurance-101",
+  "timestamp": "2026-12-04T07:48:00.977Z",
+  "title": "RV Insurance 101 - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

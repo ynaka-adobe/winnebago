@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/newbie-checklist-for-setting-up-an-rv-campsite",
+  "path": "lifestyle/winnebagolife/life/newbie-checklist-for-setting-up-an-rv-campsite",
+  "timestamp": "2026-12-04T07:59:32.697Z",
+  "title": "Newbie Checklist for Setting Up an RV Campsite - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

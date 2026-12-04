@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/recalls",
+  "path": "owners/owner-resources/recalls",
+  "timestamp": "2026-12-04T05:02:40.579Z",
+  "title": "Recalls - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/a-tour-of-the-journey-40j",
+  "path": "lifestyle/winnebagolife/showroom/a-tour-of-the-journey-40j",
+  "timestamp": "2026-12-04T08:07:38.835Z",
+  "title": "A Tour of the Journey 40J - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

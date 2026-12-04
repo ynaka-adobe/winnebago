@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/understanding-power-sources-in-a-camper-van",
+  "path": "lifestyle/winnebagolife/education/understanding-power-sources-in-a-camper-van",
+  "timestamp": "2026-12-04T07:43:28.629Z",
+  "title": "Understanding Power Sources in a Camper Van - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

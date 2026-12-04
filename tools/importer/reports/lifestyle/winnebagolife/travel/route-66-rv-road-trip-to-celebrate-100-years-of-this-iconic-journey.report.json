@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/route-66-rv-road-trip-to-celebrate-100-years-of-this-iconic-journey",
   "path": "lifestyle/winnebagolife/travel/route-66-rv-road-trip-to-celebrate-100-years-of-this-iconic-journey",
-  "timestamp": "2026-12-04T04:47:23.008Z",
+  "timestamp": "2026-12-04T07:44:56.513Z",
   "title": "Route 66 RV Road Trip Guide with Camping Tips & More! - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/recall-display?filename=24V-733+Noncompliance+Turn+Lights&parent=Recalls",
+  "path": "owners/owner-resources/recall-display/24v-733-noncompliance-turn-lights",
+  "timestamp": "2026-12-04T05:52:47.176Z",
+  "title": "Recall Display - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

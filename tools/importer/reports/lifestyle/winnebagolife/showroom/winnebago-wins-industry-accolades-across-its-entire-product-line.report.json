@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/winnebago-wins-industry-accolades-across-its-entire-product-line",
+  "path": "lifestyle/winnebagolife/showroom/winnebago-wins-industry-accolades-across-its-entire-product-line",
+  "timestamp": "2026-12-04T08:14:14.786Z",
+  "title": "Winnebago Wins Industry Accolades Across its Entire Product Line",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

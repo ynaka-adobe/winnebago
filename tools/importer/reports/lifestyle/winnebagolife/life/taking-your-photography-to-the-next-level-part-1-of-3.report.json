@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/taking-your-photography-to-the-next-level-part-1-of-3",
+  "path": "lifestyle/winnebagolife/life/taking-your-photography-to-the-next-level-part-1-of-3",
+  "timestamp": "2026-12-04T08:02:23.299Z",
+  "title": "Taking Your Photography to the Next Level (Part 1 of 3) - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

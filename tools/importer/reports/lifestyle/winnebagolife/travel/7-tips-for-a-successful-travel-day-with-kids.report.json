@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/7-tips-for-a-successful-travel-day-with-kids",
+  "path": "lifestyle/winnebagolife/travel/7-tips-for-a-successful-travel-day-with-kids",
+  "timestamp": "2026-12-04T08:16:14.164Z",
+  "title": "7 Tips for a Successful Travel Day With Kids - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

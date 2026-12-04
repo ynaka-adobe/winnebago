@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-beginners-how-to-guide-for-dry-camping",
+  "path": "lifestyle/winnebagolife/travel/the-beginners-how-to-guide-for-dry-camping",
+  "timestamp": "2026-12-04T07:46:31.711Z",
+  "title": "The Beginner’s How-To Guide for Dry Camping - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

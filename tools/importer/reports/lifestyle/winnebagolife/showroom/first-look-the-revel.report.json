@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/first-look-the-revel",
+  "path": "lifestyle/winnebagolife/showroom/first-look-the-revel",
+  "timestamp": "2026-12-04T08:09:21.965Z",
+  "title": "First Look: The Revel - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

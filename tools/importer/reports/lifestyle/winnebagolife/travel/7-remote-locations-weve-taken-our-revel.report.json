@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/7-remote-locations-weve-taken-our-revel",
+  "path": "lifestyle/winnebagolife/travel/7-remote-locations-weve-taken-our-revel",
+  "timestamp": "2026-12-04T08:16:11.599Z",
+  "title": "7 Remote Locations We’ve Taken our Revel - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

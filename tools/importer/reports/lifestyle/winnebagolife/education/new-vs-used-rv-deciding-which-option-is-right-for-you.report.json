@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/new-vs-used-rv-deciding-which-option-is-right-for-you",
+  "path": "lifestyle/winnebagolife/education/new-vs-used-rv-deciding-which-option-is-right-for-you",
+  "timestamp": "2026-12-04T07:42:08.772Z",
+  "title": "New vs. Used RV: Deciding Which Option is Best for You - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

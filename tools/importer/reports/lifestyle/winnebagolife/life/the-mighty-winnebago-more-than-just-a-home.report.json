@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-mighty-winnebago-more-than-just-a-home",
+  "path": "lifestyle/winnebagolife/life/the-mighty-winnebago-more-than-just-a-home",
+  "timestamp": "2026-12-04T08:03:33.525Z",
+  "title": "The Mighty Winnebago: More Than Just a Home",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

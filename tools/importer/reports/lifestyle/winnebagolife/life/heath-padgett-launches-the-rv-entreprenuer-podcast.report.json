@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/heath-padgett-launches-the-rv-entreprenuer-podcast",
+  "path": "lifestyle/winnebagolife/life/heath-padgett-launches-the-rv-entreprenuer-podcast",
+  "timestamp": "2026-12-04T07:56:25.500Z",
+  "title": "Heath Padgett Launches \"The RV Entreprenuer\" podcast - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

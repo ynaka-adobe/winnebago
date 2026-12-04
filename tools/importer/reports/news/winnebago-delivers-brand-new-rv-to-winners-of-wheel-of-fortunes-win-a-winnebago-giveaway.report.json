@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-delivers-brand-new-rv-to-winners-of-wheel-of-fortunes-win-a-winnebago-giveaway",
+  "path": "news/winnebago-delivers-brand-new-rv-to-winners-of-wheel-of-fortunes-win-a-winnebago-giveaway",
+  "timestamp": "2026-12-04T07:51:02.773Z",
+  "title": "Winnebago Delivers Brand-New RV to Winners of “Wheel of Fortune’s Win a Winnebago Giveaway”",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

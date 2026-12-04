@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-revel-first-look-video",
+  "path": "lifestyle/winnebagolife/showroom/the-revel-first-look-video",
+  "timestamp": "2026-12-04T08:12:20.910Z",
+  "title": "The Revel: First Look Video - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

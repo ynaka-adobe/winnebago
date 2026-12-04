@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/go-behind-the-scenes-at-the-winnebago-factory-service-center",
   "path": "lifestyle/winnebagolife/education/go-behind-the-scenes-at-the-winnebago-factory-service-center",
-  "timestamp": "2026-12-04T04:47:11.665Z",
+  "timestamp": "2026-12-04T07:40:58.909Z",
   "title": "Behind-the-Scenes at Winnebago Factory Service Center",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

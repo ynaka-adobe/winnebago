@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/next-rv-trip-take-a-hike",
+  "path": "lifestyle/winnebagolife/life/next-rv-trip-take-a-hike",
+  "timestamp": "2026-12-04T07:59:35.403Z",
+  "title": "Next RV Trip, Take a Hike! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/detailed-tour-of-the-2025-winnebago-view-24t",
+  "path": "lifestyle/winnebagolife/showroom/detailed-tour-of-the-2025-winnebago-view-24t",
+  "timestamp": "2026-12-04T08:08:44.417Z",
+  "title": "Detailed Tour of the 2025 Winnebago View 24T",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

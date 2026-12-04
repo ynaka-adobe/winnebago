@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/6-winnebago-floorplans-with-enough-beds-for-bigger-families",
+  "path": "lifestyle/winnebagolife/showroom/6-winnebago-floorplans-with-enough-beds-for-bigger-families",
+  "timestamp": "2026-12-04T08:07:21.191Z",
+  "title": "Winnebago Floorplans with Enough Beds for 6 or More!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

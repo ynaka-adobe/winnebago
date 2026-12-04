@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-7-million-dollar-paint-machine",
+  "path": "lifestyle/winnebagolife/showroom/the-7-million-dollar-paint-machine",
+  "timestamp": "2026-12-04T08:11:38.865Z",
+  "title": "The $7 million dollar paint machine - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

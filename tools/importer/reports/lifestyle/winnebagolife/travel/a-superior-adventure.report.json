@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-superior-adventure",
+  "path": "lifestyle/winnebagolife/travel/a-superior-adventure",
+  "timestamp": "2026-12-04T08:17:05.501Z",
+  "title": "A Superior Adventure - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

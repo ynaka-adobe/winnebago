@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/take-care-of-your-investment-rv-maintenance-checklist",
+  "path": "lifestyle/winnebagolife/education/take-care-of-your-investment-rv-maintenance-checklist",
+  "timestamp": "2026-12-04T07:42:49.617Z",
+  "title": "RV Maintenance Checklists - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

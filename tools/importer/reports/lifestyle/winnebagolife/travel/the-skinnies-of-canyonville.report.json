@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/the-skinnies-of-canyonville",
+  "path": "lifestyle/winnebagolife/travel/the-skinnies-of-canyonville",
+  "timestamp": "2026-12-04T07:47:36.777Z",
+  "title": "The Skinnies of Canyonville - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-featured-on-wheel-of-fortune",
+  "path": "news/winnebago-featured-on-wheel-of-fortune",
+  "timestamp": "2026-12-04T07:51:12.764Z",
+  "title": "Winnebago Featured on Wheel of Fortune",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

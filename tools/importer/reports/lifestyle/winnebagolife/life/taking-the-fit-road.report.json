@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/taking-the-fit-road",
+  "path": "lifestyle/winnebagolife/life/taking-the-fit-road",
+  "timestamp": "2026-12-04T08:02:20.965Z",
+  "title": "Taking the \"Fit\" Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

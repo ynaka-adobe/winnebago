@@ -2,7 +2,7 @@
   "status": "success",
   "url": "https://www.winnebago.com/owners/owner-resources/video-library",
   "path": "owners/owner-resources/video-library",
-  "timestamp": "2026-12-04T04:09:24.953Z",
+  "timestamp": "2026-12-04T07:52:07.603Z",
   "title": "Video Library - Winnebago",
   "template": "content-page",
   "blocks": [
@@ -13,5 +13,5 @@
     "section-nav",
     "cards-article"
   ],
-  "importScript": "20c229f02a2c"
+  "importScript": "6001c6309c53"
 }

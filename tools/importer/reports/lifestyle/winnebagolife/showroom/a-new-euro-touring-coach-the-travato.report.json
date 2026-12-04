@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/a-new-euro-touring-coach-the-travato",
+  "path": "lifestyle/winnebagolife/showroom/a-new-euro-touring-coach-the-travato",
+  "timestamp": "2026-12-04T08:07:36.778Z",
+  "title": "A new Euro touring coach: The Travato - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

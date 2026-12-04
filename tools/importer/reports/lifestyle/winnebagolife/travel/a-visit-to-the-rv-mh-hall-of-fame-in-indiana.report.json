@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-visit-to-the-rv-mh-hall-of-fame-in-indiana",
+  "path": "lifestyle/winnebagolife/travel/a-visit-to-the-rv-mh-hall-of-fame-in-indiana",
+  "timestamp": "2026-12-04T08:17:23.279Z",
+  "title": "A Visit to the RV/MH Hall of Fame in Indiana - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

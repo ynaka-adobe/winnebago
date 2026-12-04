@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebagos-new-limited-edition-rvs-among-latest-products-on-display-at-americas-largest-rv-show",
+  "path": "news/winnebagos-new-limited-edition-rvs-among-latest-products-on-display-at-americas-largest-rv-show",
+  "timestamp": "2026-12-04T07:52:04.614Z",
+  "title": "Winnebago’s New Limited-Edition RVs Among Latest Products on Display at America’s Largest RV Show",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

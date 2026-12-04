@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-out-of-this-world-places",
   "path": "lifestyle/winnebagolife/travel/great-8-out-of-this-world-places",
-  "timestamp": "2026-12-04T04:43:23.250Z",
+  "timestamp": "2026-12-04T07:41:30.085Z",
   "title": "Great 8: Out-of-this-world Places - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

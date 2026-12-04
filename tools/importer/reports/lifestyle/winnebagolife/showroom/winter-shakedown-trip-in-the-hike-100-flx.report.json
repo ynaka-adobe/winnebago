@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/winter-shakedown-trip-in-the-hike-100-flx",
+  "path": "lifestyle/winnebagolife/showroom/winter-shakedown-trip-in-the-hike-100-flx",
+  "timestamp": "2026-12-04T08:14:28.724Z",
+  "title": "Winnebago HIKE 100 FLX Winter Shakedown Trip",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

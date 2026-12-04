@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/tips-essentials-for-cooking-in-a-small-rv",
+  "path": "lifestyle/winnebagolife/gear/tips-essentials-for-cooking-in-a-small-rv",
+  "timestamp": "2026-12-04T07:48:47.016Z",
+  "title": "Tips & Essentials for Cooking in a Small RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

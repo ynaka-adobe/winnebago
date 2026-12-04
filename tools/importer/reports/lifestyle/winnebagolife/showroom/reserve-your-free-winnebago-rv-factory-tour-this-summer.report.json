@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/reserve-your-free-winnebago-rv-factory-tour-this-summer",
+  "path": "lifestyle/winnebagolife/showroom/reserve-your-free-winnebago-rv-factory-tour-this-summer",
+  "timestamp": "2026-12-04T08:10:49.664Z",
+  "title": "Reserve Your Free Winnebago RV Factory Tour",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

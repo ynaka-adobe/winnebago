@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-earns-recognition-across-the-classes",
+  "path": "news/winnebago-earns-recognition-across-the-classes",
+  "timestamp": "2026-12-04T07:51:08.226Z",
+  "title": "Winnebago Earns Recognition Across the Classes",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

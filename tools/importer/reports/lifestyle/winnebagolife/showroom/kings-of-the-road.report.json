@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/kings-of-the-road",
+  "path": "lifestyle/winnebagolife/showroom/kings-of-the-road",
+  "timestamp": "2026-12-04T08:10:15.932Z",
+  "title": "Kings of the Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

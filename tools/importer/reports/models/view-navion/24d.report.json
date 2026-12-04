@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/view-navion/24d",
+  "path": "models/view-navion/24d",
+  "timestamp": "2026-12-04T05:50:08.048Z",
+  "title": "Winnebago View & Navion 24D | Comfort-Focused Class C",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/view-navion/24d/exterior",
+    "fragments/gallery/models/view-navion/24d/interior",
+    "fragments/gallery/models/view-navion/24d/360"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/full-tour-of-the-new-winnebago-view-24d-upgraded-features-smart-solutions",
+  "path": "lifestyle/winnebagolife/showroom/full-tour-of-the-new-winnebago-view-24d-upgraded-features-smart-solutions",
+  "timestamp": "2026-12-04T08:09:37.389Z",
+  "title": "Full Tour of the New Winnebago View 24D",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

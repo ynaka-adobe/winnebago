@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-horizon-first-look-video",
+  "path": "lifestyle/winnebagolife/showroom/the-horizon-first-look-video",
+  "timestamp": "2026-12-04T08:12:04.849Z",
+  "title": "The Horizon: First Look Video - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

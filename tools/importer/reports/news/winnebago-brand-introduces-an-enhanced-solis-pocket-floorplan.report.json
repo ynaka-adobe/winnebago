@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-brand-introduces-an-enhanced-solis-pocket-floorplan",
+  "path": "news/winnebago-brand-introduces-an-enhanced-solis-pocket-floorplan",
+  "timestamp": "2026-12-04T07:50:49.819Z",
+  "title": "Winnebago Brand Introduces an Enhanced Solis Pocket Floorplan",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

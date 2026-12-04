@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/10-ways-to-save-on-go-to-rv-gear-services-with-golife-perks",
+  "path": "lifestyle/winnebagolife/gear/10-ways-to-save-on-go-to-rv-gear-services-with-golife-perks",
+  "timestamp": "2026-12-04T07:43:40.766Z",
+  "title": "10 Ways to Save on Go-To RV Gear & Services - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

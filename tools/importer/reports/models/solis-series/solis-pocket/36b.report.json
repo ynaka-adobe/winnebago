@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series/solis-pocket/36b",
+  "path": "models/solis-series/solis-pocket/36b",
+  "timestamp": "2026-12-04T05:34:07.319Z",
+  "title": "36B - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/solis-pocket/36b/photos",
+    "fragments/gallery/models/solis-series/solis-pocket/36b/videos",
+    "fragments/gallery/models/solis-series/solis-pocket/36b/360"
+  ],
+  "importScript": "94644fe54025"
+}

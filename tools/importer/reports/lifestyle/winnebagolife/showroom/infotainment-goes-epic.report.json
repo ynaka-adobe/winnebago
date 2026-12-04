@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/infotainment-goes-epic",
+  "path": "lifestyle/winnebagolife/showroom/infotainment-goes-epic",
+  "timestamp": "2026-12-04T08:09:56.427Z",
+  "title": "Infotainment Goes Epic - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

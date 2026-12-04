@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/a-decade-of-winnebagos-comparing-a-class-c-rv-rugged-vans-a-small-towable",
+  "path": "lifestyle/winnebagolife/showroom/a-decade-of-winnebagos-comparing-a-class-c-rv-rugged-vans-a-small-towable",
+  "timestamp": "2026-12-04T08:07:34.395Z",
+  "title": "Comparing a Class C RV, Rugged Vans & a Small Towable - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/60-years-of-winnebago-memories",
+  "path": "lifestyle/winnebagolife/life/60-years-of-winnebago-memories",
+  "timestamp": "2026-12-04T07:51:10.817Z",
+  "title": "60 Years of Winnebago Memories",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

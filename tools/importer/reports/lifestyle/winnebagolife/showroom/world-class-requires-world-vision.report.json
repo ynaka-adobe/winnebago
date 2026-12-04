@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/world-class-requires-world-vision",
+  "path": "lifestyle/winnebagolife/showroom/world-class-requires-world-vision",
+  "timestamp": "2026-12-04T08:14:33.497Z",
+  "title": "World Class Requires World Vision - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

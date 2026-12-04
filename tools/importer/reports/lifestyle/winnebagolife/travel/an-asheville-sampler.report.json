@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/an-asheville-sampler",
+  "path": "lifestyle/winnebagolife/travel/an-asheville-sampler",
+  "timestamp": "2026-12-04T08:17:43.319Z",
+  "title": "An Asheville Sampler - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

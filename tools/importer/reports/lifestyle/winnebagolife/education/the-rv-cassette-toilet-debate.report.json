@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/the-rv-cassette-toilet-debate",
+  "path": "lifestyle/winnebagolife/education/the-rv-cassette-toilet-debate",
+  "timestamp": "2026-12-04T07:42:55.509Z",
+  "title": "Guide to RV Cassette Toilets - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

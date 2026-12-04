@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/autumn-in-the-great-smoky-mountains",
+  "path": "lifestyle/winnebagolife/travel/autumn-in-the-great-smoky-mountains",
+  "timestamp": "2026-12-04T08:18:10.483Z",
+  "title": "Autumn in the Great Smoky Mountains - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

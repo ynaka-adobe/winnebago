@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-celebrates-national-park-foundation-partnership-through-supportyourparks-campaign",
+  "path": "news/winnebago-celebrates-national-park-foundation-partnership-through-supportyourparks-campaign",
+  "timestamp": "2026-12-04T07:50:52.606Z",
+  "title": "Winnebago Celebrates National Park Foundation Partnership through #SupportYourParks Campaign",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

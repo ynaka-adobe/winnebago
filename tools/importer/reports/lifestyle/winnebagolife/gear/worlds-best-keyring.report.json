@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/worlds-best-keyring",
+  "path": "lifestyle/winnebagolife/gear/worlds-best-keyring",
+  "timestamp": "2026-12-04T07:49:48.753Z",
+  "title": "World's Best Keyring? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

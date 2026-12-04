@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/3-national-parks-perfect-for-fall",
+  "path": "lifestyle/winnebagolife/travel/3-national-parks-perfect-for-fall",
+  "timestamp": "2026-12-04T08:15:06.167Z",
+  "title": "3 National Parks Perfect for Fall - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

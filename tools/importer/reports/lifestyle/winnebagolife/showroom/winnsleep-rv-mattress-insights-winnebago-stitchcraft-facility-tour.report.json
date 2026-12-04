@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/winnsleep-rv-mattress-insights-winnebago-stitchcraft-facility-tour",
+  "path": "lifestyle/winnebagolife/showroom/winnsleep-rv-mattress-insights-winnebago-stitchcraft-facility-tour",
+  "timestamp": "2026-12-04T08:14:23.125Z",
+  "title": "WinnSleep RV Mattress Insights & Winnebago Stitchcraft",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

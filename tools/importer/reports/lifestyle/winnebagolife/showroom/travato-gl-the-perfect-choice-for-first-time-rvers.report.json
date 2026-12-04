@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/travato-gl-the-perfect-choice-for-first-time-rvers",
+  "path": "lifestyle/winnebagolife/showroom/travato-gl-the-perfect-choice-for-first-time-rvers",
+  "timestamp": "2026-12-04T08:13:12.976Z",
+  "title": "Travato GL: The Perfect Choice for First-Time RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "embed-media",
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

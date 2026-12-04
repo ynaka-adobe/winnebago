@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/fallingwater-the-ultimate-home-tour",
   "path": "lifestyle/winnebagolife/travel/fallingwater-the-ultimate-home-tour",
-  "timestamp": "2026-12-04T04:41:49.909Z",
+  "timestamp": "2026-12-04T07:40:15.916Z",
   "title": "Fallingwater: The Ultimate Home Tour - Winnebago",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

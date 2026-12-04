@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/comparison-of-winnebagos-hike-100-1316sb-1316mb-floorplans",
+  "path": "lifestyle/winnebagolife/showroom/comparison-of-winnebagos-hike-100-1316sb-1316mb-floorplans",
+  "timestamp": "2026-12-04T08:08:26.482Z",
+  "title": "Comparison of Winnebago’s HIKE 100 Floorplans",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/thrive/22rbs",
+  "path": "models/thrive/22rbs",
+  "timestamp": "2026-12-04T05:43:00.900Z",
+  "title": "Winnebago Thrive 22RBS Travel Trailer | Rear Bath Camper",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/thrive/22rbs/interior",
+    "fragments/gallery/models/thrive/22rbs/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

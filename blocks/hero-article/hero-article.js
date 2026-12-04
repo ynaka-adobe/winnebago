@@ -41,6 +41,9 @@ export default function decorate(block) {
         el.classList.add('hero-article-tag');
       }
     });
+    // source byline row: "author date" sticker followed by a "/ CATEGORY" sticker
+    const tags = content.querySelectorAll('.hero-article-tag');
+    if (tags.length > 1) tags[tags.length - 1].classList.add('hero-article-category');
   }
 
   if (content.textContent.trim() || content.querySelector('img, a')) {

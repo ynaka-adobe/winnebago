@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/questions-we-ask-while-boondocking",
+  "path": "lifestyle/winnebagolife/life/questions-we-ask-while-boondocking",
+  "timestamp": "2026-12-04T08:00:31.114Z",
+  "title": "Questions We Ask While Boondocking - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

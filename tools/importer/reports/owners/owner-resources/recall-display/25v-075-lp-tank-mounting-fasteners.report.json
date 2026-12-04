@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/recall-display?filename=25V-075+LP+Tank+Mounting+Fasteners&parent=Recalls",
+  "path": "owners/owner-resources/recall-display/25v-075-lp-tank-mounting-fasteners",
+  "timestamp": "2026-12-04T05:54:31.165Z",
+  "title": "Recall Display - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

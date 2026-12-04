@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/video-library/winnebago-erv2-how-to-charge-the-chassis",
+  "path": "owners/owner-resources/video-library/winnebago-erv2-how-to-charge-the-chassis",
+  "timestamp": "2026-12-04T08:14:38.669Z",
+  "title": "Video Library - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "web-form",
+    "section-nav"
+  ],
+  "importScript": "6001c6309c53"
+}

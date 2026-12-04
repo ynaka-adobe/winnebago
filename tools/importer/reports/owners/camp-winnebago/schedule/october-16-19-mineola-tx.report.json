@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/camp-winnebago/schedule/october-16-19-mineola-tx",
+  "path": "owners/camp-winnebago/schedule/october-16-19-mineola-tx",
+  "timestamp": "2026-12-04T05:01:00.498Z",
+  "title": "Camp Winnebago On the Road 2025-26 Schedule",
+  "template": "content-page",
+  "blocks": [
+    "cards-category",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq"
+  ],
+  "importScript": "94644fe54025"
+}

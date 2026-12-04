@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/2000mrb",
+  "path": "models/micro-minnie/2000mrb",
+  "timestamp": "2026-12-04T05:01:31.546Z",
+  "title": "Micro Minnie 2000MRB Travel Trailer | Murphy Bed Layout - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/2000mrb/interior",
+    "fragments/gallery/models/micro-minnie/2000mrb/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

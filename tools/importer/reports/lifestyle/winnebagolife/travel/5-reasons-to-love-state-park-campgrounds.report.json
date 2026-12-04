@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/5-reasons-to-love-state-park-campgrounds",
+  "path": "lifestyle/winnebagolife/travel/5-reasons-to-love-state-park-campgrounds",
+  "timestamp": "2026-12-04T08:15:39.168Z",
+  "title": "5 Reasons to Love State Park Campgrounds - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

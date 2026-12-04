@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/a-tale-of-two-koas",
+  "path": "lifestyle/winnebagolife/travel/a-tale-of-two-koas",
+  "timestamp": "2026-12-04T08:17:08.476Z",
+  "title": "A Tale of Two KOAs - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

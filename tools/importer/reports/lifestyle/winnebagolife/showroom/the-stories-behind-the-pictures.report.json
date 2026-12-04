@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/the-stories-behind-the-pictures",
+  "path": "lifestyle/winnebagolife/showroom/the-stories-behind-the-pictures",
+  "timestamp": "2026-12-04T08:12:23.848Z",
+  "title": "The Stories Behind the Pictures - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/6-ways-to-get-mail-when-you-are-full-time-rving",
+  "path": "lifestyle/winnebagolife/life/6-ways-to-get-mail-when-you-are-full-time-rving",
+  "timestamp": "2026-12-04T07:51:06.974Z",
+  "title": "6 Ways to Get Mail When You Are Traveling by RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

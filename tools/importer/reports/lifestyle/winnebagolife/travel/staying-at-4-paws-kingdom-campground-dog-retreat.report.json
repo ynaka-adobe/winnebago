@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/staying-at-4-paws-kingdom-campground-dog-retreat",
+  "path": "lifestyle/winnebagolife/travel/staying-at-4-paws-kingdom-campground-dog-retreat",
+  "timestamp": "2026-12-04T07:46:10.951Z",
+  "title": "Staying at 4 Paws Kingdom Campground & Dog Retreat - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

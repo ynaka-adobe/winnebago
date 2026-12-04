@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/factory-service-center/service-form",
+  "path": "owners/factory-service-center/service-form",
+  "timestamp": "2026-12-04T05:02:07.323Z",
+  "title": "Service Form - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "embed-media"
+  ],
+  "importScript": "94644fe54025"
+}

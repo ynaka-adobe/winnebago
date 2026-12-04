@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/a-conversation-with-winnebago",
+  "path": "lifestyle/winnebagolife/showroom/a-conversation-with-winnebago",
+  "timestamp": "2026-12-04T08:07:30.803Z",
+  "title": "A Conversation with Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

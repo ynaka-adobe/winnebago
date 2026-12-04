@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/rack-em-up",
+  "path": "lifestyle/winnebagolife/gear/rack-em-up",
+  "timestamp": "2026-12-04T07:47:48.114Z",
+  "title": "Rack 'em up! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

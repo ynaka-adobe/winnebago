@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/how-does-the-winnebago-revel-sport-differ-from-the-winnebago-revel",
+  "path": "lifestyle/winnebagolife/showroom/how-does-the-winnebago-revel-sport-differ-from-the-winnebago-revel",
+  "timestamp": "2026-12-04T08:09:51.676Z",
+  "title": "How Does the Winnebago Revel Sport & Revel Differ?",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

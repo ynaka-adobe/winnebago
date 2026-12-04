@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/why-newfoundland-should-be-on-your-rving-bucket-list",
+  "path": "lifestyle/winnebagolife/travel/why-newfoundland-should-be-on-your-rving-bucket-list",
+  "timestamp": "2026-12-04T07:49:38.541Z",
+  "title": "Why Newfoundland Should Be on Your RVing Bucket List - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

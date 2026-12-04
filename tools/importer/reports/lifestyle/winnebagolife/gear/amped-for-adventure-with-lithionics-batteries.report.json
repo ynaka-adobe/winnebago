@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/amped-for-adventure-with-lithionics-batteries",
+  "path": "lifestyle/winnebagolife/gear/amped-for-adventure-with-lithionics-batteries",
+  "timestamp": "2026-12-04T07:44:37.513Z",
+  "title": "Amped For Adventure with Lithionics Batteries - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

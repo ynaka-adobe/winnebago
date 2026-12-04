@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/a-picture-is-worth-a-thousands-woofs-or-meows",
+  "path": "lifestyle/winnebagolife/life/a-picture-is-worth-a-thousands-woofs-or-meows",
+  "timestamp": "2026-12-04T07:52:03.703Z",
+  "title": "A picture is worth a thousands woofs (or meows). - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

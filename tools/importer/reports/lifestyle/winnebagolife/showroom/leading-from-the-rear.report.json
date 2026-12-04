@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/leading-from-the-rear",
+  "path": "lifestyle/winnebagolife/showroom/leading-from-the-rear",
+  "timestamp": "2026-12-04T08:10:19.528Z",
+  "title": "Leading from the Rear - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

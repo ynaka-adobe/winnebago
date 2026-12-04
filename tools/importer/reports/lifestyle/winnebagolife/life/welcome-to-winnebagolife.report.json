@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/welcome-to-winnebagolife",
+  "path": "lifestyle/winnebagolife/life/welcome-to-winnebagolife",
+  "timestamp": "2026-12-04T08:05:33.777Z",
+  "title": "Welcome to WinnebagoLife",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/four-reasons-to-visit-an-rv-show",
+  "path": "lifestyle/winnebagolife/life/four-reasons-to-visit-an-rv-show",
+  "timestamp": "2026-12-04T07:55:38.383Z",
+  "title": "Four Reasons to Visit an RV Show - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

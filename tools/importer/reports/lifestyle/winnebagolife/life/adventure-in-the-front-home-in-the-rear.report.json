@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/adventure-in-the-front-home-in-the-rear",
+  "path": "lifestyle/winnebagolife/life/adventure-in-the-front-home-in-the-rear",
+  "timestamp": "2026-12-04T07:52:31.514Z",
+  "title": "Adventure in the front, home in the rear. - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

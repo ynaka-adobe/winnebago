@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/whats-in-my-rv-toolbox",
+  "path": "lifestyle/winnebagolife/gear/whats-in-my-rv-toolbox",
+  "timestamp": "2026-12-04T07:49:30.791Z",
+  "title": "Top Tools to Keep in Your RV Toolbox - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

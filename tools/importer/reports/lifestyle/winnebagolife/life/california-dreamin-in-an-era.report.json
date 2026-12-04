@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/california-dreamin-in-an-era",
+  "path": "lifestyle/winnebagolife/life/california-dreamin-in-an-era",
+  "timestamp": "2026-12-04T07:53:46.921Z",
+  "title": "California Dreamin' in an Era - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

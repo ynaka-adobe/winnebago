@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/first-impressions-of-the-all-new-winnebago-elora-small-rv-big-on-features",
+  "path": "lifestyle/winnebagolife/showroom/first-impressions-of-the-all-new-winnebago-elora-small-rv-big-on-features",
+  "timestamp": "2026-12-04T08:09:12.978Z",
+  "title": "First Impressions of the All-New Winnebago Elora",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

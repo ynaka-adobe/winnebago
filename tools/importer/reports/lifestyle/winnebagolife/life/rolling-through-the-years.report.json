@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/rolling-through-the-years",
+  "path": "lifestyle/winnebagolife/life/rolling-through-the-years",
+  "timestamp": "2026-12-04T08:00:49.474Z",
+  "title": "Rolling Through the Years - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

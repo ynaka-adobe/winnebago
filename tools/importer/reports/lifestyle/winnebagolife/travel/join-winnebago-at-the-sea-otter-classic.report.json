@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/join-winnebago-at-the-sea-otter-classic",
   "path": "lifestyle/winnebagolife/travel/join-winnebago-at-the-sea-otter-classic",
-  "timestamp": "2026-12-04T04:45:06.853Z",
+  "timestamp": "2026-12-04T07:42:53.692Z",
   "title": "Join Winnebago at the Sea Otter Classic!",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

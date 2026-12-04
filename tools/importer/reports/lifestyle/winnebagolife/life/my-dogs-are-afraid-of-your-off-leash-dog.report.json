@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/my-dogs-are-afraid-of-your-off-leash-dog",
+  "path": "lifestyle/winnebagolife/life/my-dogs-are-afraid-of-your-off-leash-dog",
+  "timestamp": "2026-12-04T07:59:14.370Z",
+  "title": "My Dogs are Afraid of Your Off-Leash Dog - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

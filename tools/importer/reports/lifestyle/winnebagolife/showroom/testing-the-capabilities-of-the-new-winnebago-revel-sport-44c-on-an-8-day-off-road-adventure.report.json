@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/testing-the-capabilities-of-the-new-winnebago-revel-sport-44c-on-an-8-day-off-road-adventure",
+  "path": "lifestyle/winnebagolife/showroom/testing-the-capabilities-of-the-new-winnebago-revel-sport-44c-on-an-8-day-off-road-adventure",
+  "timestamp": "2026-12-04T08:11:32.547Z",
+  "title": "Testing the New Winnebago Revel Sport 44C Off-Road",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

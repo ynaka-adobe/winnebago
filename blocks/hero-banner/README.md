@@ -19,6 +19,7 @@ Single block table. Content: background image (or a video link for a background 
 | Dark Grey | `dark-grey` |
 | Slim | `slim` |
 | Centered | `centered` |
+| Center | `center` |
 
 ## Universal Editor fields
 

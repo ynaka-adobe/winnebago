@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/how-to-ship-an-rv-abroad",
+  "path": "lifestyle/winnebagolife/education/how-to-ship-an-rv-abroad",
+  "timestamp": "2026-12-04T07:41:33.204Z",
+  "title": "How to Ship an RV Abroad - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

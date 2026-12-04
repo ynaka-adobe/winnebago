@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/blaupunkt-folding-e-bikes-now-offered-at-winnebago-dealers",
+  "path": "lifestyle/winnebagolife/gear/blaupunkt-folding-e-bikes-now-offered-at-winnebago-dealers",
+  "timestamp": "2026-12-04T07:44:52.492Z",
+  "title": "Blaupunkt Folding e-Bikes Now Offered at Winnebago Dealers!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

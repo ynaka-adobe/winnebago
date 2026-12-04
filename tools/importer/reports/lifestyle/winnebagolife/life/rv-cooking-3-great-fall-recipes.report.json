@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/rv-cooking-3-great-fall-recipes",
+  "path": "lifestyle/winnebagolife/life/rv-cooking-3-great-fall-recipes",
+  "timestamp": "2026-12-04T08:01:10.692Z",
+  "title": "RV Cooking: 3 Great Fall Recipes - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

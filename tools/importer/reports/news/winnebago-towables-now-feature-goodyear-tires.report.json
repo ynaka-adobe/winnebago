@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news/winnebago-towables-now-feature-goodyear-tires",
+  "path": "news/winnebago-towables-now-feature-goodyear-tires",
+  "timestamp": "2026-12-04T07:51:48.118Z",
+  "title": "Winnebago Towables Now Feature Goodyear Tires",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/preparing-for-off-road-boondocking-in-the-winnebago-micro-minnie-flx",
+  "path": "lifestyle/winnebagolife/education/preparing-for-off-road-boondocking-in-the-winnebago-micro-minnie-flx",
+  "timestamp": "2026-12-04T07:42:17.056Z",
+  "title": "Preparing for Off-Road Boondocking in a Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

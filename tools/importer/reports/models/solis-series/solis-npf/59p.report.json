@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series/solis-npf/59p",
+  "path": "models/solis-series/solis-npf/59p",
+  "timestamp": "2026-12-04T05:31:18.842Z",
+  "title": "59P - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/solis-npf/59p/photos",
+    "fragments/gallery/models/solis-series/solis-npf/59p/360"
+  ],
+  "importScript": "94644fe54025"
+}

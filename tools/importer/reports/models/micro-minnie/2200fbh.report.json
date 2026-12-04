@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/2200fbh",
+  "path": "models/micro-minnie/2200fbh",
+  "timestamp": "2026-12-04T05:07:08.508Z",
+  "title": "Micro Minnie 2200FBH Travel Trailer | Bunkhouse Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/2200fbh/interior",
+    "fragments/gallery/models/micro-minnie/2200fbh/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

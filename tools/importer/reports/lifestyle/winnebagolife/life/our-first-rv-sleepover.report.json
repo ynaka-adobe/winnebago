@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/our-first-rv-sleepover",
+  "path": "lifestyle/winnebagolife/life/our-first-rv-sleepover",
+  "timestamp": "2026-12-04T07:59:50.576Z",
+  "title": "Our First RV Sleepover - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

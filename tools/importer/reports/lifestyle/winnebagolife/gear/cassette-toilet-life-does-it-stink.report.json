@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/cassette-toilet-life-does-it-stink",
+  "path": "lifestyle/winnebagolife/gear/cassette-toilet-life-does-it-stink",
+  "timestamp": "2026-12-04T07:45:00.837Z",
+  "title": "Tips for RVing with a Cassette Toilet - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

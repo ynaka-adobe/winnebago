@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/rv-overnight-parking-rules-to-remember-helpful-resources",
+  "path": "lifestyle/winnebagolife/education/rv-overnight-parking-rules-to-remember-helpful-resources",
+  "timestamp": "2026-12-04T07:42:28.794Z",
+  "title": "RV Overnight Parking Rules & Resources - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

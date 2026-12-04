@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/unforgettable-free-rv-overnighters-during-our-cross-country-road-trip",
+  "path": "lifestyle/winnebagolife/travel/unforgettable-free-rv-overnighters-during-our-cross-country-road-trip",
+  "timestamp": "2026-12-04T07:48:48.569Z",
+  "title": "Unique FREE RV Overnighters on an RV Road Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

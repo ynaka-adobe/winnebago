@@ -111,3 +111,40 @@
     padding: 0;
   }
 }
+
+/* video library categories (section style video-library, source ul.video-search__categories):
+   large uppercase UnitedSans-Black labels spread across a centred 70% row, no underline */
+main .section.video-library .section-nav.links .section-nav-list ul {
+  justify-content: flex-start;
+  gap: 0;
+  margin: 0 auto;
+}
+
+main .section.video-library .section-nav.links .section-nav-item {
+  margin: 0 10px;
+  font-family: var(--display-font-family);
+  font-size: 30px;
+  letter-spacing: normal;
+  line-height: 45px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+main .section.video-library .section-nav.links a.section-nav-link:any-link {
+  display: block;
+  padding: 0;
+  border-bottom: 0;
+  color: var(--text-color);
+}
+
+main .section.video-library .section-nav.links a.section-nav-link:hover,
+main .section.video-library .section-nav.links a.section-nav-link:focus-visible {
+  color: var(--brand-red);
+}
+
+@media (width >= 900px) {
+  main .section.video-library .section-nav.links .section-nav-list ul {
+    justify-content: space-around;
+    max-width: 70vw;
+  }
+}

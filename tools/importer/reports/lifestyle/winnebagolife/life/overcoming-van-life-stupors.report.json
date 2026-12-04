@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/overcoming-van-life-stupors",
+  "path": "lifestyle/winnebagolife/life/overcoming-van-life-stupors",
+  "timestamp": "2026-12-04T07:59:53.569Z",
+  "title": "Overcoming Van Life Stupors - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

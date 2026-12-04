@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie/2000frb",
+  "path": "models/micro-minnie/2000frb",
+  "timestamp": "2026-12-04T05:00:36.103Z",
+  "title": "Micro Minnie 2000FRB Travel Trailer | Front Bed Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/2000frb/interior",
+    "fragments/gallery/models/micro-minnie/2000frb/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

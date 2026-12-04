@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/dealing-with-wet-dogs-in-an-rv",
+  "path": "lifestyle/winnebagolife/life/dealing-with-wet-dogs-in-an-rv",
+  "timestamp": "2026-12-04T07:54:25.013Z",
+  "title": "Dealing with Wet Dogs in an RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/gogear-our-rv-is-streamin-now",
+  "path": "lifestyle/winnebagolife/gear/gogear-our-rv-is-streamin-now",
+  "timestamp": "2026-12-04T07:46:07.669Z",
+  "title": "GoGear: Our RV is Streamin' now! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

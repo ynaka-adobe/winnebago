@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/creating-a-no-gift-policy-for-the-holidays",
+  "path": "lifestyle/winnebagolife/life/creating-a-no-gift-policy-for-the-holidays",
+  "timestamp": "2026-12-04T07:54:18.646Z",
+  "title": "Creating a \"No Gift Policy\" for the Holidays - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

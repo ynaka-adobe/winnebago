@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/best-practices-for-propane-use-at-high-altitudes",
+  "path": "lifestyle/winnebagolife/gear/best-practices-for-propane-use-at-high-altitudes",
+  "timestamp": "2026-12-04T07:44:47.275Z",
+  "title": "Best Practices for Propane Use at High Altitudes - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

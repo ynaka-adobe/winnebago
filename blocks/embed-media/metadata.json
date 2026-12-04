@@ -35,6 +35,10 @@
     {
       "class": "red",
       "label": "Red"
+    },
+    {
+      "class": "card",
+      "label": "Card"
     }
   ],
   "variants": {

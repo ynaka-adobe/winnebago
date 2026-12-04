@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/rv-trip-checklist-items-to-never-skip",
+  "path": "lifestyle/winnebagolife/education/rv-trip-checklist-items-to-never-skip",
+  "timestamp": "2026-12-04T07:42:37.673Z",
+  "title": "RV Trip Checklist Items to Never Skip! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

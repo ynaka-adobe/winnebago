@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/educational-video-on-winnebagos-power-max-system",
   "path": "lifestyle/winnebagolife/education/educational-video-on-winnebagos-power-max-system",
-  "timestamp": "2026-12-04T04:46:46.588Z",
+  "timestamp": "2026-12-04T07:40:35.870Z",
   "title": "Educational Video on Winnebago's Power Max System",
   "template": "content-page",
   "blocks": [
     "web-form",
     "hero-article"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "6001c6309c53"
 }

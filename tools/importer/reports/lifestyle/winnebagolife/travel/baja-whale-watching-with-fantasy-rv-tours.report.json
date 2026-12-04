@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/baja-whale-watching-with-fantasy-rv-tours",
+  "path": "lifestyle/winnebagolife/travel/baja-whale-watching-with-fantasy-rv-tours",
+  "timestamp": "2026-12-04T08:18:13.557Z",
+  "title": "Baja Whale Watching with Fantasy RV Tours - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

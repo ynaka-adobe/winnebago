@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-meticulous-rver",
+  "path": "lifestyle/winnebagolife/life/the-meticulous-rver",
+  "timestamp": "2026-12-04T08:03:30.881Z",
+  "title": "The Meticulous RVer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

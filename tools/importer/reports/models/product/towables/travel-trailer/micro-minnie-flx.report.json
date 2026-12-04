@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/towables/travel-trailer/micro-minnie-flx",
+  "path": "models/product/towables/travel-trailer/micro-minnie-flx",
+  "timestamp": "2026-12-04T05:21:01.302Z",
+  "title": "Winnebago Micro Minnie Travel Trailer | Compact Camper",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/product/towables/travel-trailer/micro-minnie-flx/exterior",
+    "fragments/gallery/models/product/towables/travel-trailer/micro-minnie-flx/interior"
+  ],
+  "importScript": "94644fe54025"
+}

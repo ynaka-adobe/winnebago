@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/5-winter-rv-destinations-to-delight-your-dog",
+  "path": "lifestyle/winnebagolife/travel/5-winter-rv-destinations-to-delight-your-dog",
+  "timestamp": "2026-12-04T08:15:53.973Z",
+  "title": "5 Winter RV Destinations to Delight Your Dog - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

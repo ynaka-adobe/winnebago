@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/winnebagos-2022-boondocking-guide",
+  "path": "lifestyle/winnebagolife/education/winnebagos-2022-boondocking-guide",
+  "timestamp": "2026-12-04T07:43:31.982Z",
+  "title": "Beginner Boondocking Guide for RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

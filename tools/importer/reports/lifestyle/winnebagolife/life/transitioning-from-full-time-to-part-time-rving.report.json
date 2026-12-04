@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/transitioning-from-full-time-to-part-time-rving",
+  "path": "lifestyle/winnebagolife/life/transitioning-from-full-time-to-part-time-rving",
+  "timestamp": "2026-12-04T08:04:49.611Z",
+  "title": "Transitioning from Full-Time to Part-Time RVing - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

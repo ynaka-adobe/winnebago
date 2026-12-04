@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/breakfast-in-the-rv-french-toast-in-a-mug-yes-a-mug",
+  "path": "lifestyle/winnebagolife/life/breakfast-in-the-rv-french-toast-in-a-mug-yes-a-mug",
+  "timestamp": "2026-12-04T07:53:32.277Z",
+  "title": "Breakfast in the RV: French Toast in a Mug (yes, a mug) - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

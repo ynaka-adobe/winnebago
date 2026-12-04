@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/the-50-state-honeymoon",
+  "path": "lifestyle/winnebagolife/life/the-50-state-honeymoon",
+  "timestamp": "2026-12-04T08:02:32.098Z",
+  "title": "The 50 State Honeymoon - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/entertaining-big-rig-style",
+  "path": "lifestyle/winnebagolife/life/entertaining-big-rig-style",
+  "timestamp": "2026-12-04T07:55:08.902Z",
+  "title": "Entertaining: Big-Rig Style - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

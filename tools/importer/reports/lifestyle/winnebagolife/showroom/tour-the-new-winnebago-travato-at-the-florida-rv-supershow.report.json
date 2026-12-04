@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/tour-the-new-winnebago-travato-at-the-florida-rv-supershow",
+  "path": "lifestyle/winnebagolife/showroom/tour-the-new-winnebago-travato-at-the-florida-rv-supershow",
+  "timestamp": "2026-12-04T08:13:02.812Z",
+  "title": "Two New Winnebago Travato Floorplans!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

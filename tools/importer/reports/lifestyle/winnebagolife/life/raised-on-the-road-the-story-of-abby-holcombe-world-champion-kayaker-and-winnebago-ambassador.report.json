@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/raised-on-the-road-the-story-of-abby-holcombe-world-champion-kayaker-and-winnebago-ambassador",
+  "path": "lifestyle/winnebagolife/life/raised-on-the-road-the-story-of-abby-holcombe-world-champion-kayaker-and-winnebago-ambassador",
+  "timestamp": "2026-12-04T08:00:36.597Z",
+  "title": "Meet an Inspiring Winnebago RVer & Champion Kayaker",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

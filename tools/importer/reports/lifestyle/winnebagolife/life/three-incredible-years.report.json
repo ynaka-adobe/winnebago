@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/three-incredible-years",
+  "path": "lifestyle/winnebagolife/life/three-incredible-years",
+  "timestamp": "2026-12-04T08:04:20.969Z",
+  "title": "Three Incredible Years - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

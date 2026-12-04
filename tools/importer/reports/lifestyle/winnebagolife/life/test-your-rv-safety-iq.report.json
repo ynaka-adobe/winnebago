@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/test-your-rv-safety-iq",
+  "path": "lifestyle/winnebagolife/life/test-your-rv-safety-iq",
+  "timestamp": "2026-12-04T08:02:29.175Z",
+  "title": "Test Your RV Safety IQ - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

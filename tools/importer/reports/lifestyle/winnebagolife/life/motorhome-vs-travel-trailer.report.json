@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/motorhome-vs-travel-trailer",
+  "path": "lifestyle/winnebagolife/life/motorhome-vs-travel-trailer",
+  "timestamp": "2026-12-04T07:59:01.270Z",
+  "title": "Comparing a Motorhome vs. Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

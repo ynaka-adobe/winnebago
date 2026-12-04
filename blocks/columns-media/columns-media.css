@@ -343,3 +343,73 @@ main .columns-media.image a.button:focus {
     line-height: 24px;
   }
 }
+
+/* option: red - photo half beside a brand-red text half (source paragraphContainerDesignLayout3
+   on background-color #CE0E2D, e.g. the video-library "New To RVing?" promo): centred white
+   heading + copy, white-outlined red pill CTA */
+.columns-media.red > div > .columns-media-content-col {
+  padding: 60px 20px;
+  background-color: var(--brand-red);
+  color: rgb(255 255 255);
+}
+
+.columns-media.red .columns-media-content-col :is(h2, h3) {
+  margin: 0 0 20px;
+  color: rgb(255 255 255);
+  font-size: 44px;
+  font-weight: 300;
+  line-height: 44px;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+.columns-media.red .columns-media-content-col p {
+  margin: 0 0 5px;
+  color: rgb(255 255 255);
+}
+
+.columns-media.red .columns-media-content-col p.button-container {
+  margin: 16px 0 0;
+}
+
+main .columns-media.red a.button:any-link {
+  display: inline-block;
+  margin: 0;
+  border: 2px solid rgb(255 255 255);
+  border-radius: var(--button-radius);
+  padding: 12px 28px;
+  background-color: var(--brand-red);
+  color: rgb(255 255 255);
+  font-family: var(--button-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  line-height: 12px;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+main .columns-media.red a.button:hover,
+main .columns-media.red a.button:focus {
+  background-color: rgb(255 255 255);
+  color: var(--brand-red);
+}
+
+@media (width >= 900px) {
+  .columns-media.red > div {
+    min-height: 322px;
+  }
+
+  .columns-media.red > div > .columns-media-img-col {
+    flex: 0 0 50%;
+  }
+
+  .columns-media.red .columns-media-img-col picture {
+    position: absolute;
+    inset: 0;
+  }
+
+  .columns-media.red > div > .columns-media-content-col {
+    flex: 0 0 50%;
+    padding: 60px;
+  }
+}

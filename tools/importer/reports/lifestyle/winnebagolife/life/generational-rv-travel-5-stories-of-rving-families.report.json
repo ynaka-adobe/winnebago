@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/generational-rv-travel-5-stories-of-rving-families",
+  "path": "lifestyle/winnebagolife/life/generational-rv-travel-5-stories-of-rving-families",
+  "timestamp": "2026-12-04T07:55:47.024Z",
+  "title": "Generational RV Travel: 5 Stories of RVing Families - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

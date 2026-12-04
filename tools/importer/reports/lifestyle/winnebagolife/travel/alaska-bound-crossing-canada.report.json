@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/alaska-bound-crossing-canada",
+  "path": "lifestyle/winnebagolife/travel/alaska-bound-crossing-canada",
+  "timestamp": "2026-12-04T08:17:31.532Z",
+  "title": "Alaska bound: Crossing Canada - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

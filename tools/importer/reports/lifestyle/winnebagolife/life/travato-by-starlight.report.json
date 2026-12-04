@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/travato-by-starlight",
+  "path": "lifestyle/winnebagolife/life/travato-by-starlight",
+  "timestamp": "2026-12-04T08:04:52.223Z",
+  "title": "Travato by Starlight - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

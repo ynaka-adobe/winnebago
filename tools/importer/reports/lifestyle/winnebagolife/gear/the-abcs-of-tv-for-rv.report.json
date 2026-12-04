@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/the-abcs-of-tv-for-rv",
+  "path": "lifestyle/winnebagolife/gear/the-abcs-of-tv-for-rv",
+  "timestamp": "2026-12-04T07:48:28.373Z",
+  "title": "The ABC's of TV for RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

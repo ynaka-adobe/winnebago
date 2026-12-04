@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/6-wine-essentials-for-the-rv",
+  "path": "lifestyle/winnebagolife/gear/6-wine-essentials-for-the-rv",
+  "timestamp": "2026-12-04T07:44:11.482Z",
+  "title": "6 Wine Essentials for the RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

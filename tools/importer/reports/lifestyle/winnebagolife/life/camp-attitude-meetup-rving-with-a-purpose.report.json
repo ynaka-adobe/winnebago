@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/camp-attitude-meetup-rving-with-a-purpose",
+  "path": "lifestyle/winnebagolife/life/camp-attitude-meetup-rving-with-a-purpose",
+  "timestamp": "2026-12-04T07:53:50.026Z",
+  "title": "Camp Attitude Meetup: RVing with a Purpose - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

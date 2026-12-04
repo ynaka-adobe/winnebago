@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/rhapsody",
+  "path": "models/rhapsody",
+  "timestamp": "2026-12-04T05:27:34.022Z",
+  "title": "Winnebago Rhapsody Fifth Wheel | R251",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "importScript": "94644fe54025"
+}

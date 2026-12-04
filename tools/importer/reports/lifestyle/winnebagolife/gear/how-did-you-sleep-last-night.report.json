@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/how-did-you-sleep-last-night",
+  "path": "lifestyle/winnebagolife/gear/how-did-you-sleep-last-night",
+  "timestamp": "2026-12-04T07:46:44.611Z",
+  "title": "HOW did you sleep last night? - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

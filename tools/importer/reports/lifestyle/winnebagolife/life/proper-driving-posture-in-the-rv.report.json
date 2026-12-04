@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/proper-driving-posture-in-the-rv",
+  "path": "lifestyle/winnebagolife/life/proper-driving-posture-in-the-rv",
+  "timestamp": "2026-12-04T08:00:20.785Z",
+  "title": "Proper Driving Posture in the RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

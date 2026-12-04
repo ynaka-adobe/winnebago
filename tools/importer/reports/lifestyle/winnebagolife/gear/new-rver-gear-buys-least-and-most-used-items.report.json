@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/new-rver-gear-buys-least-and-most-used-items",
+  "path": "lifestyle/winnebagolife/gear/new-rver-gear-buys-least-and-most-used-items",
+  "timestamp": "2026-12-04T07:47:32.395Z",
+  "title": "New RVer Gear Buys: Least and Most-Used Items - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/join-golife-live-from-gnr",
+  "path": "lifestyle/winnebagolife/life/join-golife-live-from-gnr",
+  "timestamp": "2026-12-04T07:57:48.231Z",
+  "title": "Join GoLife Live from GNR - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

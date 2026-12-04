@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/showroom/winnebagos-facebook-live-ultimate-rv-tour",
+  "path": "lifestyle/winnebagolife/showroom/winnebagos-facebook-live-ultimate-rv-tour",
+  "timestamp": "2026-12-04T08:14:17.494Z",
+  "title": "Winnebago's Facebook Live Ultimate RV Tour",
+  "template": "content-page",
+  "blocks": [
+    "embed-media",
+    "embed-media",
+    "embed-media",
+    "embed-media",
+    "embed-media",
+    "embed-media",
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/life/my-stereotypical-millennial-glamping-experience",
+  "path": "lifestyle/winnebagolife/life/my-stereotypical-millennial-glamping-experience",
+  "timestamp": "2026-12-04T07:59:20.078Z",
+  "title": "My Stereotypical Millennial Glamping Experience - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "6001c6309c53"
+}
