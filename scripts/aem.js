@@ -11,6 +11,8 @@
  */
 
 /* eslint-env browser */
+import { normalizeInventoryLinks } from './inventory-links.js';
+
 function sampleRUM(checkpoint, data) {
   // eslint-disable-next-line max-len
   const timeShift = () => (window.performance ? window.performance.now() : Date.now() - window.hlx.rum.firstReadTime);
@@ -551,6 +553,7 @@ async function loadBlock(block) {
             if (mod.default) {
               await mod.default(block);
             }
+            normalizeInventoryLinks(block);
           } catch (error) {
             // eslint-disable-next-line no-console
             console.log(`failed to load module for ${blockName}`, error);

@@ -1,6 +1,7 @@
 import {
   loadInventory, loadVehicle, selectVehicles, priceLabel, distanceMiles, lookupZIP, VEHICLE_ID,
 } from './inventory-data.js';
+import { localInventoryURL } from '../../scripts/inventory-links.js';
 
 const FIELDS = [
   ['model', 'Model'], ['vehicleClass', 'RV class'], ['floorplan', 'Floorplan'],
@@ -85,6 +86,124 @@ function detailURL(id) {
   return `${url.pathname}${url.search}`;
 }
 
+function showDealerContact(vehicle, trigger) {
+  const active = document.querySelector('.inventory-contact-dialog[open]');
+  if (active) {
+    active.querySelector('button').focus();
+    return;
+  }
+  const dialog = el('dialog', 'inventory-contact-dialog');
+  dialog.setAttribute('aria-label', `Contact Dealer about ${vehicle.title}`);
+  dialog.setAttribute('aria-describedby', 'inventory-contact-notice');
+  const close = button('Close', () => dialog.close(), 'inventory-contact-close');
+  close.setAttribute('aria-label', 'Close dealer contact');
+  close.autofocus = true;
+  const top = el('div', 'inventory-contact-top');
+  const notice = el('p', '', 'Demo only - no submissions');
+  notice.id = 'inventory-contact-notice';
+  top.append(close, notice);
+
+  const layout = el('div', 'inventory-contact-layout');
+  const sidebar = el('aside', 'inventory-contact-sidebar');
+  const tabs = el('div', 'inventory-contact-tabs');
+  tabs.setAttribute('role', 'tablist');
+  tabs.setAttribute('aria-label', 'Dealer contact preview');
+  tabs.setAttribute('aria-orientation', 'vertical');
+  const main = el('div', 'inventory-contact-main');
+  const summary = el('div', 'inventory-contact-vehicle');
+  const image = photo(vehicle);
+  const img = image.querySelector('img');
+  if (img) img.loading = 'eager';
+  const heading = el('div');
+  heading.append(
+    el('p', 'inventory-contact-class', vehicle.vehicleClass),
+    el('h2', '', vehicle.title),
+    el('p', 'inventory-contact-price', priceLabel(vehicle)),
+  );
+  summary.append(image, heading);
+  const panel = el('section', 'inventory-contact-panel');
+  panel.id = 'inventory-contact-panel';
+  panel.setAttribute('role', 'tabpanel');
+  panel.tabIndex = 0;
+  const modules = [
+    ['Request a Quote', 'This preview cannot request a quote. Contact information is not collected and no dealer will be notified.'],
+    ['Schedule Appointment', 'This preview cannot book appointments. No appointment request is sent to the dealer.'],
+    ['Offers', 'No live offers are connected. The displayed price comes from the imported vehicle snapshot.'],
+  ];
+  const tabButtons = [];
+  function select(index, focus = false) {
+    tabButtons.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+    });
+    panel.setAttribute('aria-labelledby', tabButtons[index].id);
+    panel.replaceChildren(
+      el('h3', '', modules[index][0]),
+      el('p', '', modules[index][1]),
+      el('h4', '', 'Dealer information'),
+      el('p', 'inventory-contact-dealer', vehicle.dealer),
+      el('address', '', vehicle.address),
+      el('p', 'inventory-contact-availability', 'Availability and price may have changed since this snapshot. Confirm with the listed dealer.'),
+    );
+    if (focus) tabButtons[index].focus();
+  }
+  modules.forEach(([label], index) => {
+    const tab = button(label, () => select(index));
+    tab.id = `inventory-contact-tab-${index}`;
+    tab.setAttribute('role', 'tab');
+    tab.setAttribute('aria-controls', panel.id);
+    tab.addEventListener('keydown', (event) => {
+      let next;
+      if (event.key === 'ArrowDown') next = (index + 1) % modules.length;
+      if (event.key === 'ArrowUp') next = (index + modules.length - 1) % modules.length;
+      if (event.key === 'Home') next = 0;
+      if (event.key === 'End') next = modules.length - 1;
+      if (next !== undefined) {
+        event.preventDefault();
+        select(next, true);
+      }
+    });
+    tabButtons.push(tab);
+    tabs.append(tab);
+  });
+  const unavailable = el('div', 'inventory-contact-unavailable');
+  ['Estimate Trade-In', 'Estimate Payment', 'Get Pre-Qualified'].forEach((label) => {
+    const item = button(`${label} - unavailable in demo`);
+    item.disabled = true;
+    unavailable.append(item);
+  });
+  sidebar.append(tabs, unavailable);
+  main.append(summary, panel);
+  layout.append(sidebar, main);
+  select(0);
+  dialog.append(top, layout, el('p', 'inventory-contact-footer', 'Rollick is not connected. Finance and credit tools are unavailable.'));
+  const overflow = document.body.style.overflowY;
+  dialog.addEventListener('keydown', (event) => {
+    if (event.key !== 'Tab') return;
+    const focusable = [...dialog.querySelectorAll('button:not(:disabled), [tabindex="0"]')]
+      .filter((node) => node.tabIndex >= 0);
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if ((event.shiftKey && document.activeElement === first)
+      || (!event.shiftKey && document.activeElement === last)) {
+      event.preventDefault();
+      (event.shiftKey ? last : first).focus();
+    }
+  });
+  dialog.addEventListener('close', () => {
+    document.body.style.overflowY = overflow;
+    dialog.remove();
+    if (trigger.isConnected) trigger.focus();
+  }, { once: true });
+  document.body.append(dialog);
+  dialog.showModal();
+  document.body.style.overflowY = 'hidden';
+}
+
+function contactButton(vehicle, label, className = 'inventory-cta') {
+  return button(label, (event) => showDealerContact(vehicle, event.currentTarget), className);
+}
+
 function renderCard(vehicle, location) {
   const card = el('li', 'inventory-card');
   const imageLink = link('', detailURL(vehicle.id));
@@ -105,7 +224,7 @@ function renderCard(vehicle, location) {
   );
   if (distance !== null) body.append(el('p', 'inventory-address', `${Math.round(distance).toLocaleString()} miles away (straight-line)`));
   body.append(link('View Details', detailURL(vehicle.id), 'inventory-cta'));
-  if (vehicle.inquiry) body.append(link('Contact Dealer', vehicle.inquiry, 'inventory-cta inventory-cta-secondary'));
+  body.append(contactButton(vehicle, 'Contact Dealer', 'inventory-cta inventory-cta-secondary'));
   card.append(imageLink, body);
   return card;
 }
@@ -143,12 +262,8 @@ function renderDetail(block, vehicle) {
     el('p', 'inventory-dealer', vehicle.dealer),
     el('p', '', vehicle.address),
   );
-  if (vehicle.inquiry) {
-    overview.append(link('Request Dealer Quote', vehicle.inquiry, 'inventory-cta'));
-    overview.append(el('p', 'inventory-fineprint', 'Continue to the original Winnebago vehicle page to contact the dealer. No inquiry is submitted on this demo.'));
-  } else {
-    overview.append(el('p', '', 'Online inquiry is unavailable for this record. Contact the listed dealer to confirm availability.'));
-  }
+  overview.append(contactButton(vehicle, 'Request Dealer Quote'));
+  overview.append(el('p', 'inventory-fineprint', 'Opens a demo-only dealer contact preview. No personal information is collected, no inquiry is sent, and Rollick is not connected.'));
   layout.append(gallery, overview);
   const specs = el('section', 'inventory-detail-specs');
   specs.append(el('h2', '', 'Vehicle Details'));
@@ -173,6 +288,10 @@ function renderDetail(block, vehicle) {
 
 async function renderListing(block, vehicles) {
   const params = new URLSearchParams(window.location.search);
+  if (params.has('dealerId') && !params.has('dealer')) {
+    const id = params.get('dealerId');
+    params.set('dealer', vehicles.find((vehicle) => vehicle.dealerId === id)?.dealer || `Dealer ID ${id}`);
+  }
   let location;
   let committedZip = '';
   let locationRequest = 0;
@@ -212,9 +331,13 @@ async function renderListing(block, vehicles) {
   FIELDS.forEach(([key, label]) => {
     const values = [...new Set(vehicles.map((vehicle) => String(vehicle[key] ?? '')).filter(Boolean))];
     values.sort((a, b) => (key === 'year' ? Number(b) - Number(a) : a.localeCompare(b)));
-    const wrapper = field(key, label, [['', `All ${label.toLowerCase()}`], ...values.map((value) => [value, value])]);
+    const requested = params.get(key);
+    const selected = values.find((value) => value.toLowerCase() === requested?.toLowerCase());
+    const options = [['', `All ${label.toLowerCase()}`], ...values.map((value) => [value, value])];
+    if (requested && !selected) options.push([requested, `${requested} (not in this snapshot)`]);
+    const wrapper = field(key, label, options);
     const select = wrapper.querySelector('select');
-    if (values.includes(params.get(key))) select.value = params.get(key);
+    if (requested) select.value = selected || requested;
     controls.append(wrapper);
   });
   const currency = controls.querySelector('[name="currency"]');
@@ -233,8 +356,14 @@ async function renderListing(block, vehicles) {
   ]);
   const radius = radiusField.querySelector('select');
   radius.disabled = true;
-  if ([...radius.options].some((option) => option.value === params.get('radius'))) {
-    radius.value = params.get('radius');
+  const requestedRadius = Number(params.get('radius'));
+  if (Number.isFinite(requestedRadius) && requestedRadius > 0) {
+    if (![...radius.options].some((option) => Number(option.value) === requestedRadius)) {
+      const option = el('option', '', `${requestedRadius} miles`);
+      option.value = String(requestedRadius);
+      radius.append(option);
+    }
+    radius.value = String(requestedRadius);
   }
   controls.append(priceField, radiusField);
   const reset = button('Clear Filters', null, 'inventory-clear');
@@ -288,6 +417,7 @@ async function renderListing(block, vehicles) {
       ? `Showing ${start + 1}-${Math.min(start + PAGE_SIZE, matches.length)} of ${matches.length} vehicles`
       : '0 matching vehicles';
     const url = new URL(window.location.href);
+    url.searchParams.delete('dealerId');
     [...FIELDS.map(([key]) => key), 'price', 'sort'].forEach((key) => {
       if (values[key]) url.searchParams.set(key, values[key]);
       else url.searchParams.delete(key);
@@ -408,6 +538,8 @@ async function renderListing(block, vehicles) {
 
 export default async function decorate(block) {
   block.replaceChildren();
+  const local = localInventoryURL(window.location.href, window.location.href);
+  window.history.replaceState(null, '', local);
   const vehicle = new URLSearchParams(window.location.search).get('vehicle');
   const hero = el('div', 'inventory-hero');
   hero.append(el('h1', '', 'Shop Inventory'), el('p', '', 'Find RVs in stock near you, get a quote or schedule a viewing'));
@@ -425,11 +557,11 @@ export default async function decorate(block) {
     }
     status.remove();
   } catch (error) {
-    status.textContent = `${error.message} Please retry or browse the live Winnebago inventory.`;
+    status.textContent = `${error.message} Please retry or return to the local inventory.`;
     status.setAttribute('role', 'alert');
     block.append(
       button('Try Again', () => decorate(block)),
-      link('Browse live inventory', 'https://www.winnebago.com/inventory', 'inventory-back'),
+      link('Browse inventory', '/inventory', 'inventory-back'),
     );
     if (vehicle) {
       block.append(link('Back to inventory', window.location.pathname, 'inventory-back'));

@@ -13,6 +13,17 @@ Model, class, floorplan, year, dealer, state, currency, maximum price, ZIP radiu
 sort and result page persist in the query string and back link. Device location
 and its radius are intentionally ephemeral; reload/back restores ZIP-centered search.
 
+Source-host and relative `/inventory` and `/inventory/detail` browsing links,
+including the source's legacy `Default.aspx?ID=22320&inventoryId=...` route, are
+normalized to the local shell by `scripts/inventory-links.js`, before main
+decoration and after asynchronous block loading (including DA header/footer).
+Search results and Target-rendered content use the same normalization.
+`inventoryId`, `ModelName`, `DealerId` and case variants map to the supported
+vehicle/model/dealer/location/radius parameters. Dealer IDs resolve against the
+imported records; unavailable filter values remain selected with an explicit
+snapshot label and produce no matches, rather than silently showing all vehicles.
+Other hosts, catalog JSON/media and unrelated paths are not rewritten.
+
 ## Live data contract
 
 Fetch only same-origin `/winnebago/inventory/index.json?offset=0&limit=100`,
@@ -57,8 +68,29 @@ distance filtering and allows retry by submitting the ZIP.
 Device geolocation remains opt-in. The active center is always identified;
 device coordinates are not stored or put in URLs. Canadian dealer vehicles
 remain searchable from a US ZIP, but Canadian postal-code geocoding is not
-implemented. Dealer inquiry navigates to the preserved original vehicle page;
-no demo lead submission or checkout is fabricated.
+implemented. **Contact Dealer** and **Request Dealer Quote** open a native modal
+flyout with the selected Edge Commerce vehicle, currency-correct price and actual
+dealer name/address. The owner explicitly chose **demo-only**: it has no
+personal-data fields, form submission, live offers, appointments, finance or
+credit tools. It is visibly labeled as a preview; it does not load Rollick,
+Aimbase or vendor tracking, and does not claim to be powered by a connected SDK.
+Escape/Close restores focus and body scroll; a native dialog with a tab-boundary
+guard keeps keyboard focus in the flyout.
+The catalog has no structured dealer phone or email, so neither is fabricated.
+
+The original site loads `https://widget.rollick.io/oem/winnebago` and calls
+`rollick.getQuote({ inventoryId }, { dealerId, zip, country, module: 'request-a-quote' })`
+after `rollick.widgetReady`. Here `dealerId` is the record's **DealerNumber**, not
+its source **DealerId** (example: `2773`, not `2204`). The public production tenant
+also enables prequalification/payment and initializes tracking; the module argument
+selects an initial tab, not a proven finance-disable switch. Public script access
+does not establish authorization for the demo domain or sandbox operation.
+A genuine embed requires vendor-approved domain/module configuration and explicit
+owner approval before any real lead integration. The SDK also re-resolves the
+selected inventory through Rollick's own service; it is not an Edge Commerce
+renderer. Source inquiry URLs remain provenance in the record, not navigation
+or silently rewritten self-links. The shared normalizer reserves
+`data-inventory-inquiry` for explicitly enabled genuine inquiry exceptions.
 
 ## Preview and checks
 
@@ -66,8 +98,8 @@ From the worktree root:
 
 ```sh
 python3 tools/inventory-preview.py --port 3000
-node --test blocks/inventory/inventory.test.mjs
-npx eslint blocks/inventory/inventory.js blocks/inventory/inventory-data.js blocks/inventory/inventory.test.mjs
+node --test blocks/inventory/inventory.test.mjs scripts/inventory-links.test.mjs
+npx eslint scripts/inventory-links.js scripts/inventory-links.test.mjs scripts/scripts.js scripts/aem.js blocks/search/search.js blocks/inventory/inventory.js blocks/inventory/inventory-data.js blocks/inventory/inventory.test.mjs
 npx stylelint blocks/inventory/inventory.css
 ```
 

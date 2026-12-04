@@ -68,6 +68,7 @@ export function normalize(record, origin) {
     year: number(source.Year),
     vehicleClass: String(source.Class || ''),
     dealer: String(source.DealerName || ''),
+    dealerId: String(source.DealerId || ''),
     address: [source.Address, source.State, source.Zip, source.Country].filter(Boolean).join(', '),
     country: String(source.Country || ''),
     state: String(source.State || ''),

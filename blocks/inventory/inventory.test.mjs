@@ -21,7 +21,7 @@ function record(identifier = id) {
       catalog: 'winnebago',
       source: { inventoryId: identifier },
       sourceRecord: {
-        Year: 2025, ModelName: 'Test', Latitude: '43', Longitude: '-79',
+        Year: 2025, ModelName: 'Test', Latitude: '43', Longitude: '-79', DealerId: '2204',
       },
       dealerInquiry: { sourcePageUrl: 'https://www.winnebago.com/Default.aspx?inventoryId=test' },
     },
@@ -72,6 +72,7 @@ test('invalid ZIP, unavailable lookup, mismatched and malformed coordinates reje
 test('normalizes numeric data and keeps CAD and absent prices accurate', () => {
   const vehicle = normalize(record(), origin);
   assert.equal(vehicle.year, 2025);
+  assert.equal(vehicle.dealerId, '2204');
   assert.equal(vehicle.price, 209990);
   assert.match(priceLabel(vehicle), /209,990 CAD$/);
   ['', '0', null, '-1', 'not-a-price'].forEach((value) => {

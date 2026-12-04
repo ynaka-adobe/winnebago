@@ -22,6 +22,7 @@ import {
   applyTargetHeroMboxIfConfigured,
 } from './target.js';
 import { describeGenericTextLinks } from './link-context.js';
+import { normalizeInventoryLinks } from './inventory-links.js';
 
 export { moveInstrumentation } from '../ue/scripts/ue-utils.js';
 
@@ -137,6 +138,7 @@ function decorateSections(main) {
  */
 // eslint-disable-next-line import/prefer-default-export
 export function decorateMain(main) {
+  normalizeInventoryLinks(main);
   // hopefully forward compatible button decoration
   decorateButtons(main);
   decorateIcons(main);
@@ -223,6 +225,7 @@ async function loadPage() {
   await loadLazy(document);
   await loadTarget();
   await applyTargetHeroMboxIfConfigured();
+  normalizeInventoryLinks(document);
   loadDelayed();
   loadSidekick();
 }

@@ -3,6 +3,7 @@ import {
   decorateIcons,
   fetchPlaceholders,
 } from '../../scripts/aem.js';
+import { localInventoryURL } from '../../scripts/inventory-links.js';
 
 const searchParams = new URLSearchParams(window.location.search);
 
@@ -86,7 +87,7 @@ export async function fetchData(source) {
 function renderResult(result, searchTerms, titleTag) {
   const li = document.createElement('li');
   const a = document.createElement('a');
-  a.href = result.path;
+  a.href = localInventoryURL(result.path, window.location.href);
   if (result.image) {
     const wrapper = document.createElement('div');
     wrapper.className = 'search-result-image';
@@ -98,7 +99,7 @@ function renderResult(result, searchTerms, titleTag) {
     const title = document.createElement(titleTag);
     title.className = 'search-result-title';
     const link = document.createElement('a');
-    link.href = result.path;
+    link.href = localInventoryURL(result.path, window.location.href);
     link.textContent = result.title;
     highlightTextElements(searchTerms, [link]);
     title.append(link);
