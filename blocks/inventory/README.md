@@ -9,9 +9,9 @@ required.
 Listing: `/inventory?UserLocation=94121`. Reusable detail deep link:
 `/inventory?UserLocation=94121&vehicle=003ba944-9c5e-4958-91b3-2a7f134d25b8`.
 The same served EDS page handles both; there are no synthetic product routes.
-Model, class, floorplan, year, dealer, state, currency, maximum price and sort
-selections and result page persist in the query string and back link. Device location/radius
-are intentionally ephemeral and are not retained across navigation.
+Model, class, floorplan, year, dealer, state, currency, maximum price, ZIP radius,
+sort and result page persist in the query string and back link. Device location
+and its radius are intentionally ephemeral; reload/back restores ZIP-centered search.
 
 ## Live data contract
 
@@ -36,11 +36,29 @@ retrieval date. Additional model coverage needs a separate catalog import.
 USD/CAD are explicit; price sorting and ceilings require a single currency.
 No conversion or cross-currency ranking is attempted.
 
-There is no verified ZIP geocoder. ZIP search explicitly navigates to the
-original Winnebago site. Device geolocation is opt-in and enables nearest/radius
-using dealer coordinates and straight-line miles, not driving distance or ZIP
-distance. No location is stored. Dealer inquiry navigates to the preserved
-original vehicle page; no demo lead submission or checkout is fabricated.
+US ZIP search runs on this demo, including initial `UserLocation=94121`, using
+`https://api.zippopotam.us/us/{ZIP}`. The official
+[postal-code endpoint documentation](https://docs.zippopotam.us/docs/v1/)
+defines country/postal-code lookup. Actual `94121` response and browser CORS were
+verified; the service supplies `Access-Control-Allow-Origin: *`, place name,
+state abbreviation, latitude and longitude without a key. Only the five-digit
+ZIP is sent; fetch omits credentials and referrer. Product data still comes
+exclusively from the same-origin Edge Commerce catalog.
+
+The resolved ZIP center enables real straight-line radius and nearest sorting,
+not driving distances. The initial default is nearest with any radius;
+`?UserLocation=94121&radius=100&sort=nearest` restores a 100-mile search. A ZIP
+lookup has a 10-second timeout. Invalid/not-found/unavailable lookups show an
+explicit error and preserve the previous valid center, results and URL. Newer
+ZIP/device requests supersede older ones; stale callbacks cannot change state.
+On an initial lookup failure, the UI explicitly shows the snapshot without
+distance filtering and allows retry by submitting the ZIP.
+
+Device geolocation remains opt-in. The active center is always identified;
+device coordinates are not stored or put in URLs. Canadian dealer vehicles
+remain searchable from a US ZIP, but Canadian postal-code geocoding is not
+implemented. Dealer inquiry navigates to the preserved original vehicle page;
+no demo lead submission or checkout is fabricated.
 
 ## Preview and checks
 

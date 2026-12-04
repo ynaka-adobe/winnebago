@@ -28,6 +28,34 @@ export function number(value) {
   return Number.isFinite(parsed) ? parsed : null;
 }
 
+export async function lookupZIP(value, signal, fetcher = fetch) {
+  const zip = value.trim();
+  if (!/^\d{5}$/.test(zip)) throw new Error('Enter a five-digit US ZIP code.');
+  const response = await fetcher(`https://api.zippopotam.us/us/${zip}`, {
+    signal, credentials: 'omit', referrerPolicy: 'no-referrer',
+  });
+  if (!response.ok) {
+    throw new Error(response.status === 404 ? `US ZIP code ${zip} was not found.`
+      : `ZIP lookup is temporarily unavailable (${response.status}).`);
+  }
+  const data = await response.json();
+  const place = data?.places?.[0];
+  const latitude = number(place?.latitude);
+  const longitude = number(place?.longitude);
+  if (data?.['country abbreviation'] !== 'US' || data?.['post code'] !== zip
+    || latitude === null || longitude === null || Math.abs(latitude) > 90
+    || Math.abs(longitude) > 180 || !place['place name'] || !place['state abbreviation']) {
+    throw new Error('ZIP lookup returned invalid location data.');
+  }
+  return {
+    kind: 'zip',
+    zip,
+    latitude,
+    longitude,
+    label: `${place['place name']}, ${place['state abbreviation']} ${zip}`,
+  };
+}
+
 export function normalize(record, origin) {
   const source = record.custom?.sourceRecord || {};
   const price = number(record.price?.final);

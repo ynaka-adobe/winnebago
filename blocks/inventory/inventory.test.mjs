@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   loadInventory, loadVehicle, normalize, selectVehicles, priceLabel, distanceMiles,
-  mediaURL, inquiryURL,
+  mediaURL, inquiryURL, lookupZIP,
 } from './inventory-data.js';
 
 const origin = 'https://winnebago.xsc.demo.adobe.com';
@@ -28,6 +28,46 @@ function record(identifier = id) {
   };
 }
 const json = (value) => ({ ok: true, json: async () => value });
+
+const zipResponse = {
+  'country abbreviation': 'US',
+  'post code': '94121',
+  places: [{
+    'place name': 'San Francisco', 'state abbreviation': 'CA', latitude: '37.7786', longitude: '-122.4892',
+  }],
+};
+
+test('ZIP lookup uses documented public US endpoint without credentials or referrer', async () => {
+  const controller = new AbortController();
+  const location = await lookupZIP(' 94121 ', controller.signal, async (url, options) => {
+    assert.equal(url, 'https://api.zippopotam.us/us/94121');
+    assert.equal(options.credentials, 'omit');
+    assert.equal(options.referrerPolicy, 'no-referrer');
+    assert.equal(options.signal, controller.signal);
+    return json(zipResponse);
+  });
+  assert.deepEqual(location, {
+    kind: 'zip', zip: '94121', latitude: 37.7786, longitude: -122.4892, label: 'San Francisco, CA 94121',
+  });
+});
+
+test('invalid ZIP, unavailable lookup, mismatched and malformed coordinates reject explicitly', async () => {
+  let fetched = false;
+  const fetcher = async () => {
+    fetched = true;
+    return json(zipResponse);
+  };
+  await assert.rejects(lookupZIP('94abc', undefined, fetcher), /five-digit US ZIP/);
+  assert.equal(fetched, false);
+  await assert.rejects(lookupZIP('00000', undefined, async () => ({ ok: false, status: 404 })), /not found/);
+  await assert.rejects(lookupZIP('94121', undefined, async () => ({ ok: false, status: 503 })), /unavailable \(503\)/);
+  await assert.rejects(lookupZIP('10001', undefined, fetcher), /invalid location/);
+  await assert.rejects(lookupZIP('94121', undefined, async () => json(null)), /invalid location/);
+  const invalid = { ...zipResponse, places: [{ ...zipResponse.places[0], latitude: '91' }] };
+  await assert.rejects(lookupZIP('94121', undefined, async () => json(invalid)), /invalid location/);
+  const blank = { ...zipResponse, places: [{ ...zipResponse.places[0], longitude: '' }] };
+  await assert.rejects(lookupZIP('94121', undefined, async () => json(blank)), /invalid location/);
+});
 
 test('normalizes numeric data and keeps CAD and absent prices accurate', () => {
   const vehicle = normalize(record(), origin);

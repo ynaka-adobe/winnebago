@@ -1,5 +1,5 @@
 import {
-  loadInventory, loadVehicle, selectVehicles, priceLabel, distanceMiles, VEHICLE_ID,
+  loadInventory, loadVehicle, selectVehicles, priceLabel, distanceMiles, lookupZIP, VEHICLE_ID,
 } from './inventory-data.js';
 
 const FIELDS = [
@@ -171,29 +171,35 @@ function renderDetail(block, vehicle) {
   document.title = `${vehicle.title} - Winnebago Inventory`;
 }
 
-function renderListing(block, vehicles) {
+async function renderListing(block, vehicles) {
   const params = new URLSearchParams(window.location.search);
   let location;
+  let committedZip = '';
+  let locationRequest = 0;
+  let lookupController;
   let page = Math.max(1, Number.parseInt(params.get('page'), 10) || 1);
   const toolbar = el('div', 'inventory-location');
   const sourceSearch = el('form');
-  sourceSearch.action = 'https://www.winnebago.com/inventory';
+  sourceSearch.noValidate = true;
   const locationLabel = el('label', 'inventory-field');
-  locationLabel.append(el('span', '', 'ZIP / postal code'));
+  locationLabel.append(el('span', '', 'US ZIP code'));
   const zip = el('input');
   zip.name = 'UserLocation';
-  zip.value = params.get('UserLocation') || '94121';
+  zip.value = params.get('UserLocation') ?? '94121';
   zip.autocomplete = 'postal-code';
+  zip.inputMode = 'numeric';
   zip.required = true;
-  zip.maxLength = 12;
+  zip.maxLength = 5;
   locationLabel.append(zip);
-  const sourceButton = el('button', 'inventory-source-search', 'Search live Winnebago site');
+  const sourceButton = el('button', 'inventory-source-search', 'Search Inventory');
   sourceButton.type = 'submit';
   sourceSearch.append(locationLabel, sourceButton);
-  const geoStatus = el('p', 'inventory-fineprint', 'ZIP search opens the original site. This demo has no ZIP geocoder. Use your device location for straight-line distance and radius within this snapshot.');
+  const geoStatus = el('p', 'inventory-fineprint');
   geoStatus.setAttribute('role', 'status');
+  const provider = el('p', 'inventory-fineprint');
+  provider.append('ZIP coordinates provided by ', link('Zippopotam.us', 'https://www.zippopotam.us/'), '. Only the ZIP code is sent for lookup; no key, cookies or vehicle data.');
   const geoButton = button('Use My Location', null, 'inventory-geo');
-  toolbar.append(sourceSearch, geoButton, geoStatus);
+  toolbar.append(sourceSearch, geoButton, geoStatus, provider);
 
   const layout = el('div', 'inventory-layout');
   const filters = el('form', 'inventory-filters');
@@ -222,11 +228,14 @@ function renderListing(block, vehicles) {
   if (/^[1-9]\d*$/.test(params.get('price') || '')) price.value = params.get('price');
   price.disabled = !currency.value;
   priceField.append(price);
-  const radiusField = field('radius', 'Radius from device location', [
+  const radiusField = field('radius', 'Search radius (straight-line)', [
     ['', 'Any distance'], ['100', '100 miles'], ['250', '250 miles'], ['500', '500 miles'], ['1000', '1,000 miles'],
   ]);
   const radius = radiusField.querySelector('select');
   radius.disabled = true;
+  if ([...radius.options].some((option) => option.value === params.get('radius'))) {
+    radius.value = params.get('radius');
+  }
   controls.append(priceField, radiusField);
   const reset = button('Clear Filters', null, 'inventory-clear');
   controls.append(reset);
@@ -239,7 +248,7 @@ function renderListing(block, vehicles) {
   const count = el('p', 'inventory-count');
   count.setAttribute('role', 'status');
   const sortField = field('sort', 'Sort by', [
-    ['title', 'Model name'], ['nearest', 'Nearest to device location'],
+    ['title', 'Model name'], ['nearest', 'Nearest to search location'],
     ['price-asc', 'Price low - high'], ['price-desc', 'Price high - low'],
     ['year-desc', 'Year newest - oldest'], ['year-asc', 'Year oldest - newest'],
   ]);
@@ -247,7 +256,7 @@ function renderListing(block, vehicles) {
   const nearest = sort.querySelector('[value="nearest"]');
   nearest.disabled = true;
   const requestedSort = params.get('sort');
-  if ([...sort.options].some((option) => option.value === requestedSort && !option.disabled)) {
+  if ([...sort.options].some((option) => option.value === requestedSort)) {
     sort.value = requestedSort;
   }
   resultBar.append(count, sortField);
@@ -283,7 +292,9 @@ function renderListing(block, vehicles) {
       if (values[key]) url.searchParams.set(key, values[key]);
       else url.searchParams.delete(key);
     });
-    url.searchParams.set('UserLocation', zip.value.trim() || '94121');
+    if (committedZip) url.searchParams.set('UserLocation', committedZip);
+    if (location?.kind === 'zip' && radius.value) url.searchParams.set('radius', radius.value);
+    else if (location) url.searchParams.delete('radius');
     if (page > 1) url.searchParams.set('page', page);
     else url.searchParams.delete('page');
     window.history.replaceState(null, '', url);
@@ -307,24 +318,80 @@ function renderListing(block, vehicles) {
       pagination.append(previous, el('span', '', `Page ${page} of ${pages}`), next);
     }
   }
+  async function searchZIP(initial = false) {
+    locationRequest += 1;
+    const request = locationRequest;
+    lookupController?.abort();
+    const controller = new AbortController();
+    lookupController = controller;
+    const timeout = window.setTimeout(() => controller.abort(), 10000);
+    geoButton.disabled = false;
+    sourceSearch.setAttribute('aria-busy', 'true');
+    geoStatus.setAttribute('role', 'status');
+    geoStatus.textContent = `Looking up ZIP ${zip.value.trim()}... ${location ? `Current search center remains ${location.label}.` : 'Distances are not applied until lookup succeeds.'}`;
+    zip.removeAttribute('aria-invalid');
+    let resolved;
+    try {
+      resolved = await lookupZIP(zip.value, controller.signal);
+    } catch (error) {
+      if (request !== locationRequest) return;
+      let { message } = error;
+      if (controller.signal.aborted) message = 'ZIP lookup timed out.';
+      else if (error instanceof TypeError) message = 'ZIP lookup could not be reached. Check your connection.';
+      geoStatus.textContent = `${message} ${location ? `Search center remains ${location.label}; existing results are unchanged.` : 'Showing the snapshot without distance filtering.'} Enter a US ZIP code and try again.`;
+      geoStatus.setAttribute('role', 'alert');
+      zip.setAttribute('aria-invalid', 'true');
+      if (!location) {
+        sort.value = 'title';
+        update(false);
+      }
+      return;
+    } finally {
+      window.clearTimeout(timeout);
+      if (request === locationRequest) sourceSearch.setAttribute('aria-busy', 'false');
+    }
+    if (request !== locationRequest) return;
+    location = resolved;
+    committedZip = resolved.zip;
+    radius.disabled = false;
+    nearest.disabled = false;
+    if (!initial || !params.has('sort')) sort.value = 'nearest';
+    geoStatus.textContent = `Search center: ${location.label}. Distances are approximate straight-line miles from the ZIP center, not driving distances.`;
+    update(!initial);
+  }
+  sourceSearch.addEventListener('submit', (event) => {
+    event.preventDefault();
+    searchZIP();
+  });
   geoButton.addEventListener('click', () => {
+    locationRequest += 1;
+    const request = locationRequest;
+    lookupController?.abort();
+    sourceSearch.setAttribute('aria-busy', 'false');
+    geoStatus.setAttribute('role', 'status');
     if (!navigator.geolocation) {
-      geoStatus.textContent = 'Device location is unavailable in this browser. Model, dealer and other filters remain available.';
+      geoStatus.textContent = 'Device location is unavailable in this browser. The previous search center is unchanged; ZIP search remains available.';
       return;
     }
     geoButton.disabled = true;
     geoStatus.textContent = 'Waiting for location permission...';
     navigator.geolocation.getCurrentPosition(({ coords }) => {
-      location = { latitude: coords.latitude, longitude: coords.longitude };
+      if (request !== locationRequest) return;
+      location = {
+        kind: 'device', label: 'your device location', latitude: coords.latitude, longitude: coords.longitude,
+      };
       radius.disabled = false;
       nearest.disabled = false;
       sort.value = 'nearest';
       geoButton.disabled = false;
-      geoStatus.textContent = 'Distances use your device location, not the ZIP code, and are straight-line estimates (not driving distance). Location is not stored.';
+      geoStatus.textContent = 'Search center: your device location (not the ZIP code). Distances are straight-line estimates. Device location/radius are not retained; reloading returns to ZIP search.';
+      zip.removeAttribute('aria-invalid');
       update();
     }, () => {
+      if (request !== locationRequest) return;
       geoButton.disabled = false;
-      geoStatus.textContent = 'Could not access device location. Allow location access and try again. No radius or nearest sorting has been applied.';
+      geoStatus.setAttribute('role', 'alert');
+      geoStatus.textContent = 'Could not access device location. The previous search center and results are unchanged. Allow location access and try again, or search by ZIP.';
     }, { timeout: 15000, maximumAge: 300000 });
   });
   reset.addEventListener('click', () => {
@@ -336,7 +403,7 @@ function renderListing(block, vehicles) {
   });
   filters.addEventListener('change', () => update());
   sort.addEventListener('change', () => update());
-  update(false);
+  await searchZIP(true);
 }
 
 export default async function decorate(block) {
@@ -354,7 +421,7 @@ export default async function decorate(block) {
       if (!VEHICLE_ID.test(vehicle)) throw new Error('Invalid vehicle identifier.');
       renderDetail(block, await loadVehicle(vehicle, window.location.origin));
     } else {
-      renderListing(block, await loadInventory(window.location.origin));
+      await renderListing(block, await loadInventory(window.location.origin));
     }
     status.remove();
   } catch (error) {
