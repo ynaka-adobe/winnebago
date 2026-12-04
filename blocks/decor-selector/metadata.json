@@ -1,0 +1,66 @@
+{
+  "variantName": "decor-selector",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T02:07:25.297Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "button + image"
+  },
+  "contentPattern": {
+    "structure": "one row per decor: [thumbnail image] [decor name, optional second line] [interior image] [material swatches: list items or image + caption paragraphs]",
+    "buttonCount": 0,
+    "imageCount": 3,
+    "hasDescription": false,
+    "notes": "decor buttons (aria-pressed) switch the interior image and swatch strip"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_5514ea72327c",
+    "v_5514ea72327c-1",
+    "v_5514ea72327c-2"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/models/access/15bh",
+      "/models/access/15rb",
+      "/models/access/16bh",
+      "/models/access/16rb",
+      "/models/access/18dbh",
+      "/models/access/18rk",
+      "/models/access/24rb",
+      "/models/access/24rl",
+      "/models/access/25bh",
+      "/models/access/25rk",
+      "/models/access/27bh",
+      "/models/access/32br",
+      "/models/micro-minnie/1800bh",
+      "/models/micro-minnie/2000frb",
+      "/models/micro-minnie/2000mrb",
+      "/models/micro-minnie/2000trb",
+      "/models/micro-minnie/2100bh",
+      "/models/micro-minnie/2108ds",
+      "/models/micro-minnie/2108fbs",
+      "/models/micro-minnie/2108tb"
+    ],
+    "reuseCount": 55,
+    "lastUsed": "2026-12-04T02:07:25.297Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "interior decor / trim pickers on floorplan pages"
+    ],
+    "notSuitableFor": [
+      "exterior colour pickers (use color-selector)"
+    ]
+  },
+  "updated": "2026-12-04T02:07:25.863Z"
+}

@@ -19,7 +19,8 @@
     "structure": "per card row: image cell | body cell (optional eyebrow, model name heading, optional price text or spec list, optional description, CTA links)",
     "buttonCount": 2,
     "imageCount": 1,
-    "hasDescription": true
+    "hasDescription": true,
+    "notes": "floorplan cards: body = floorplan name heading, optional 'New!' paragraph (badge), spec list whose items lead with a bold value (<strong>6</strong> Sleeps), one CTA; the name moves above the image; red option paints the New! badge red; sentence-length bullet lists render as feature bullets (cards-product-features)"
   },
   "options": [
     {
@@ -29,13 +30,20 @@
     {
       "class": "light",
       "label": "Light"
+    },
+    {
+      "class": "red",
+      "label": "Red"
     }
   ],
   "memberVariantIds": [
     "v_69ee710f7055",
     "v_f2ffaedceb98",
     "v_bd59c0b18bc6-1",
-    "v_bd59c0b18bc6"
+    "v_bd59c0b18bc6",
+    "v_7c3bcf1c0937",
+    "v_7c3bcf1c0937-1",
+    "v_bd59c0b18bc6-2"
   ],
   "usage": {
     "pagesUsing": [
@@ -65,5 +73,6 @@
       "dated article teasers",
       "icon-only callout strips"
     ]
-  }
+  },
+  "updated": "2026-12-04T01:57:01.373Z"
 }

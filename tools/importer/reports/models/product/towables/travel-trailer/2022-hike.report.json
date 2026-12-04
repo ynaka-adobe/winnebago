@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/towables/travel-trailer/2022-hike",
+  "path": "models/product/towables/travel-trailer/2022-hike",
+  "timestamp": "2026-12-03T18:19:22.825Z",
+  "title": "Winnebago Hike | Travel Trailer",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

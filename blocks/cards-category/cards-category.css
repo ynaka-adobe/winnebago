@@ -3,6 +3,7 @@
  * default: photo + pill heading; text and CTA reveal on hover/focus (source .blueHoverWrapper)
  * alt: darkened photo with centred copy and a white pill CTA (source .winn-conn promo spots)
  * single card: feature panel (photo backdrop + content box)
+ * tall: two tall darkened photo tiles, centred heading + white pill CTA (owners service promos)
  */
 
 /* tiles run edge to edge like the source row */
@@ -29,39 +30,39 @@ main > .section > .cards-category-wrapper {
 }
 
 @media (width >= 600px) {
-  .cards-category:not(.alt, .cards-category-single) ul {
+  .cards-category:not(.alt, .tall, .cards-category-single) ul {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (width >= 900px) {
-  .cards-category:not(.alt, .cards-category-single) ul {
+  .cards-category:not(.alt, .tall, .cards-category-single) ul {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
 /* ---------- default: photo tile with pill heading ---------- */
-.cards-category:not(.alt, .cards-category-single) {
+.cards-category:not(.alt, .tall, .cards-category-single) {
   color: rgb(255 255 255);
   text-align: center;
 }
 
-.cards-category:not(.alt, .cards-category-single) li {
+.cards-category:not(.alt, .tall, .cards-category-single) li {
   position: relative;
   overflow: hidden;
   min-height: 400px;
   color: rgb(255 255 255);
 }
 
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-image,
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-image,
 .cards-category.alt .cards-category-card-image {
   position: absolute;
   inset: 0;
   line-height: 0;
 }
 
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-image picture,
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-image img,
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-image picture,
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-image img,
 .cards-category.alt .cards-category-card-image picture,
 .cards-category.alt .cards-category-card-image img {
   display: block;
@@ -70,7 +71,7 @@ main > .section > .cards-category-wrapper {
   object-fit: cover;
 }
 
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-body {
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body {
   position: absolute;
   inset: 0;
   display: flex;
@@ -80,8 +81,8 @@ main > .section > .cards-category-wrapper {
   transition: background-color 0.3s ease;
 }
 
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-body h2,
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-body h3 {
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body h2,
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body h3 {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -102,7 +103,7 @@ main > .section > .cards-category-wrapper {
   transform: translate(-50%, -50%);
 }
 
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-body p {
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body p {
   margin: 0 0 4px;
   color: rgb(255 255 255);
   font-family: var(--body-font-family);
@@ -113,13 +114,13 @@ main > .section > .cards-category-wrapper {
   transition: opacity 0.3s ease;
 }
 
-.cards-category:not(.alt, .cards-category-single) .cards-category-card-body .button-container {
+.cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body .button-container {
   display: block;
   margin: 16px 0 0;
   letter-spacing: normal;
 }
 
-main .cards-category:not(.alt, .cards-category-single) a.button:any-link {
+main .cards-category:not(.alt, .tall, .cards-category-single) a.button:any-link {
   display: inline-block;
   border: 2px solid rgb(0 0 0 / 0%);
   border-radius: var(--button-radius);
@@ -137,22 +138,22 @@ main .cards-category:not(.alt, .cards-category-single) a.button:any-link {
   transition: opacity 0.3s ease, background-color 0.2s ease;
 }
 
-main .cards-category:not(.alt, .cards-category-single) a.button:hover,
-main .cards-category:not(.alt, .cards-category-single) a.button:focus {
+main .cards-category:not(.alt, .tall, .cards-category-single) a.button:hover,
+main .cards-category:not(.alt, .tall, .cards-category-single) a.button:focus {
   background-color: var(--brand-red-hover);
 }
 
 @media (width >= 900px) {
-  .cards-category:not(.alt, .cards-category-single) li {
+  .cards-category:not(.alt, .tall, .cards-category-single) li {
     min-height: 468px;
   }
 
-  .cards-category:not(.alt, .cards-category-single) .cards-category-card-body {
+  .cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body {
     padding: 226px 58px 0;
   }
 
-  .cards-category:not(.alt, .cards-category-single) .cards-category-card-body h2,
-  .cards-category:not(.alt, .cards-category-single) .cards-category-card-body h3 {
+  .cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body h2,
+  .cards-category:not(.alt, .tall, .cards-category-single) .cards-category-card-body h3 {
     width: 85%;
   }
 }
@@ -269,26 +270,110 @@ main .cards-category.alt a.button:focus {
   }
 }
 
+/* ---------- tall: tall darkened photo tiles, heading + white pill CTA centred over the photo ---------- */
+.cards-category.tall:not(.cards-category-single) li {
+  position: relative;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.cards-category.tall:not(.cards-category-single) .cards-category-card-image {
+  position: absolute;
+  inset: 0;
+  line-height: 0;
+}
+
+.cards-category.tall:not(.cards-category-single) .cards-category-card-image picture,
+.cards-category.tall:not(.cards-category-single) .cards-category-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cards-category.tall .cards-category-card-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0 0 0 / 40%);
+}
+
+.cards-category.tall:not(.cards-category-single) .cards-category-card-body {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  color: rgb(255 255 255);
+  text-align: center;
+}
+
+.cards-category.tall .cards-category-card-body h2,
+.cards-category.tall .cards-category-card-body h3 {
+  margin: 0 0 10px;
+  color: rgb(255 255 255);
+}
+
+.cards-category.tall .cards-category-card-body p {
+  margin: 0 0 5px;
+  color: rgb(255 255 255);
+}
+
+.cards-category.tall .cards-category-card-body .button-container {
+  display: block;
+  margin: 15px 0 0;
+}
+
+main .cards-category.tall a.button:any-link {
+  display: inline-block;
+  border: 3px solid rgb(255 255 255);
+  border-radius: 42px;
+  padding: 14px 23.8px;
+  background-color: rgb(255 255 255);
+  color: rgb(0 0 0);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+main .cards-category.tall a.button:hover,
+main .cards-category.tall a.button:focus {
+  background-color: transparent;
+  color: rgb(255 255 255);
+}
+
+@media (width >= 900px) {
+  .cards-category.tall:not(.cards-category-single) ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards-category.tall:not(.cards-category-single) li {
+    min-height: 580px;
+  }
+}
+
 /* hover / keyboard focus: blue wash, heading moves into the flow, copy + CTA appear */
-.cards-category:not(.alt, .cards-category-single) li:hover .cards-category-card-body,
-.cards-category:not(.alt, .cards-category-single) li:focus-within .cards-category-card-body {
+.cards-category:not(.alt, .tall, .cards-category-single) li:hover .cards-category-card-body,
+.cards-category:not(.alt, .tall, .cards-category-single) li:focus-within .cards-category-card-body {
   justify-content: center;
   padding-top: 0;
   background-color: rgb(7 38 63 / 80%);
 }
 
-.cards-category:not(.alt, .cards-category-single) li:hover .cards-category-card-body h2,
-.cards-category:not(.alt, .cards-category-single) li:focus-within .cards-category-card-body h2,
-.cards-category:not(.alt, .cards-category-single) li:hover .cards-category-card-body h3,
-.cards-category:not(.alt, .cards-category-single) li:focus-within .cards-category-card-body h3 {
+.cards-category:not(.alt, .tall, .cards-category-single) li:hover .cards-category-card-body h2,
+.cards-category:not(.alt, .tall, .cards-category-single) li:focus-within .cards-category-card-body h2,
+.cards-category:not(.alt, .tall, .cards-category-single) li:hover .cards-category-card-body h3,
+.cards-category:not(.alt, .tall, .cards-category-single) li:focus-within .cards-category-card-body h3 {
   position: static;
   width: auto;
   transform: none;
 }
 
-.cards-category:not(.alt, .cards-category-single) li:hover .cards-category-card-body p,
-.cards-category:not(.alt, .cards-category-single) li:focus-within .cards-category-card-body p,
-main .cards-category:not(.alt, .cards-category-single) li:hover a.button:any-link,
-main .cards-category:not(.alt, .cards-category-single) li:focus-within a.button:any-link {
+.cards-category:not(.alt, .tall, .cards-category-single) li:hover .cards-category-card-body p,
+.cards-category:not(.alt, .tall, .cards-category-single) li:focus-within .cards-category-card-body p,
+main .cards-category:not(.alt, .tall, .cards-category-single) li:hover a.button:any-link,
+main .cards-category:not(.alt, .tall, .cards-category-single) li:focus-within a.button:any-link {
   opacity: 1;
 }

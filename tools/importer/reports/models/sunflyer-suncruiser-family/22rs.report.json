@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/sunflyer-suncruiser-family/22rs",
+  "path": "models/sunflyer-suncruiser-family/22rs",
+  "timestamp": "2026-12-04T04:04:51.576Z",
+  "title": "Winnebago Sunflyer and Suncruiser 22RS | 2026 Class C Motorhome",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "decor-selector",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/sunflyer-suncruiser-family/22rs/exterior",
+    "fragments/gallery/models/sunflyer-suncruiser-family/22rs/interior",
+    "fragments/gallery/models/sunflyer-suncruiser-family/22rs/360"
+  ],
+  "importScript": "20c229f02a2c"
+}

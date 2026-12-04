@@ -33,7 +33,78 @@ function cleanText(el) {
   return (el && el.textContent ? el.textContent : '').replace(/\s+/g, ' ').trim();
 }
 
+/**
+ * Variant `image-dark` (owners video library): div.video-library__list >
+ * .video-library__video cards: .video__image-container img (YouTube
+ * thumbnail), a.video__play-button[href] (video detail page; icon-only, so
+ * the link is rebuilt on the title), h3.video__title, p.video__date,
+ * p.video__views, p.video__subtitle (newline-separated description).
+ * Row: [thumbnail | linked title heading, date <p>, views <p>, description
+ * <p>s] - cards-article.js decorateMetaHeader pairs the date / view-count
+ * paragraphs with the title. The duration badge (p.video-image__duration)
+ * sits on the thumbnail and has no slot in the block, so it is dropped.
+ */
+function videoCards(element, document) {
+  const cells = [];
+  element.querySelectorAll('.video-library__video').forEach((video) => {
+    const titleEl = video.querySelector('.video__title, h1, h2, h3, h4');
+    const title = cleanText(titleEl);
+    const linkEl = video.querySelector('a.video__play-button[href], a[href]');
+    const href = linkEl ? absUrl(linkEl.getAttribute('href')) : '';
+    if (!title && !href) return;
+
+    const body = [];
+    const h = document.createElement((titleEl && /^H[1-6]$/.test(titleEl.tagName)) ? titleEl.tagName.toLowerCase() : 'h3');
+    if (href) {
+      const a = document.createElement('a');
+      a.href = href;
+      a.textContent = title || href;
+      h.append(a);
+    } else {
+      h.textContent = title;
+    }
+    body.push(h);
+    ['.video__date', '.video__views'].forEach((sel) => {
+      const t = cleanText(video.querySelector(sel));
+      if (!t) return;
+      const p = document.createElement('p');
+      p.textContent = t;
+      body.push(p);
+    });
+    const sub = video.querySelector('.video__subtitle');
+    if (sub) {
+      sub.textContent.split(/\n+/).map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean)
+        .forEach((line) => {
+          const p = document.createElement('p');
+          p.textContent = line;
+          body.push(p);
+        });
+    }
+
+    const srcImg = video.querySelector('.video__image-container img[src], img[src]');
+    let imageCell = '';
+    if (srcImg) {
+      const img = document.createElement('img');
+      img.src = absUrl(srcImg.getAttribute('src'));
+      img.alt = (srcImg.getAttribute('alt') || title).trim();
+      imageCell = img;
+    }
+    cells.push([imageCell, body]);
+  });
+  return cells;
+}
+
 export default function parse(element, { document }) {
+  if (element.matches('.video-library__list, .video-library__list-container')
+    || element.querySelector('.video-library__video')) {
+    const videoCells = videoCards(element, document);
+    if (videoCells.length) {
+      const block = WebImporter.Blocks.createBlock(document, { name: 'cards-article (image-dark)', cells: videoCells });
+      element.replaceWith(block);
+      return;
+    }
+  }
+
   let items = Array.from(element.querySelectorAll('[id^="Block__ArticleListItem"]'))
     .filter((el) => /^Block__ArticleListItem\d+$/.test(el.id));
   if (!items.length) {

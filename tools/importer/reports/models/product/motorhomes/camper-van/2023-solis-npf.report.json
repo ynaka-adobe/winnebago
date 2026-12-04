@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van/2023-solis-npf",
+  "path": "models/product/motorhomes/camper-van/2023-solis-npf",
+  "timestamp": "2026-12-03T18:06:53.240Z",
+  "title": "Winnebago Solis NPF | Class B RV",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

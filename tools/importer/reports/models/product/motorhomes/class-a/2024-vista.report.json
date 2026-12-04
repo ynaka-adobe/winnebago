@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-a/2024-vista",
+  "path": "models/product/motorhomes/class-a/2024-vista",
+  "timestamp": "2026-12-03T17:55:43.505Z",
+  "title": "Winnebago Vista | New Class A Gas Motorhome, Class A RV",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-wondrous-national-parks",
+  "path": "lifestyle/winnebagolife/travel/great-8-wondrous-national-parks",
+  "timestamp": "2026-12-04T04:44:01.542Z",
+  "title": "Great 8: Wondrous National Parks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

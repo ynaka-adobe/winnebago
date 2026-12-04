@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-sculpture-strolls",
+  "path": "lifestyle/winnebagolife/travel/great-8-sculpture-strolls",
+  "timestamp": "2026-12-04T04:43:37.178Z",
+  "title": "Great 8: Sculpture Strolls - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

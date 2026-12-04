@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/apps-websites-top-road-trip-resources-for-rvers",
+  "path": "lifestyle/winnebagolife/education/apps-websites-top-road-trip-resources-for-rvers",
+  "timestamp": "2026-12-04T04:46:04.967Z",
+  "title": "Apps, Websites & Top Road Trip Resources for RVers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

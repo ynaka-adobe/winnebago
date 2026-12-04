@@ -10,7 +10,9 @@ Single block table. Content: row 1: background image; optional row 2: heading, t
 
 ## Supported variations
 
-No variations.
+| Variation | Option class |
+| --- | --- |
+| Image Blue | `image-blue` |
 
 ## Universal Editor fields
 

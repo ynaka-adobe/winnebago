@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/2020-minnie",
+  "path": "models/product/2020-minnie",
+  "timestamp": "2026-12-03T17:57:15.964Z",
+  "title": "Winnebago Minnie Camper | Towable",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

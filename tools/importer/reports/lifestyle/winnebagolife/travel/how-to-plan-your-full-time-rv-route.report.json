@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/how-to-plan-your-full-time-rv-route",
+  "path": "lifestyle/winnebagolife/travel/how-to-plan-your-full-time-rv-route",
+  "timestamp": "2026-12-04T04:44:42.520Z",
+  "title": "How to Plan Your Full-Time RV Route - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

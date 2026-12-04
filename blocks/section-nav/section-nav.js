@@ -16,6 +16,36 @@ function isCurrent(a) {
   }
 }
 
+const slugify = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+// Model-page sticky menu: an authored #anchor ("#gallery") that has no matching id on the page
+// points at the section holding that content, found by heading text or by the block it uses.
+const ANCHOR_BLOCKS = {
+  overview: '.columns-intro, .hero-banner',
+  gallery: '.media-tabs, .photo-mosaic',
+  'key-features': '.carousel-feature',
+  floorplans: '.cards-product',
+};
+
+function resolveAnchors(links) {
+  const main = document.querySelector('main');
+  if (!main) return;
+  links.forEach((a) => {
+    const hash = a.getAttribute('href') || '';
+    if (!hash.startsWith('#') || hash.length < 2) return;
+    const id = decodeURIComponent(hash.slice(1));
+    if (document.getElementById(id)) return;
+    const heading = [...main.querySelectorAll('h1, h2, h3, h4, h5, h6')]
+      .find((h) => !h.closest('.section-nav') && slugify(h.textContent).includes(id));
+    const target = heading || (ANCHOR_BLOCKS[id] && main.querySelector(ANCHOR_BLOCKS[id]));
+    if (!target) return;
+    // the target itself, not its section: one section can hold the whole model page
+    const holder = target.parentElement?.classList.contains(`${target.classList[0]}-wrapper`) ? target.parentElement : target;
+    if (holder.id) a.setAttribute('href', `#${holder.id}`);
+    else holder.id = id;
+  });
+}
+
 export default function decorate(block) {
   const nav = document.createElement('nav');
   nav.className = 'section-nav-list';
@@ -51,6 +81,7 @@ export default function decorate(block) {
 
   nav.append(ul);
   block.replaceChildren(nav);
+  resolveAnchors(links);
 
   // a row of links with no active tab (category switcher) uses the underlined link look
   if (links.length && !ul.querySelector('.active')) block.classList.add('links');

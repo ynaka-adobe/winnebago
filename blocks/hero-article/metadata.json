@@ -20,12 +20,25 @@
     "structure": "row 1: background image; optional row 2: heading, text and CTA link overlaid on the image",
     "buttonCount": 0,
     "imageCount": 1,
-    "hasDescription": false
+    "hasDescription": false,
+    "notes": "image-blue: article header - background image, short byline/date/category paragraph(s) (navy sticker) above the uppercase title heading"
   },
-  "options": [],
-  "memberVariantIds": ["v_fea53edf87ff"],
+  "options": [
+    {
+      "class": "image-blue",
+      "label": "Image Blue"
+    }
+  ],
+  "memberVariantIds": [
+    "v_fea53edf87ff",
+    "v_eae0770105e5",
+    "v_eae0770105e5-1"
+  ],
   "usage": {
-    "templates": ["product-detail", "article-listing"],
+    "templates": [
+      "product-detail",
+      "article-listing"
+    ],
     "pagesUsing": []
   },
   "reuseGuidance": {
@@ -37,5 +50,6 @@
       "banners with background video (use hero-banner dark-grey-2)",
       "split image + text layouts (use columns-media)"
     ]
-  }
+  },
+  "updated": "2026-12-04T01:59:38.688Z"
 }

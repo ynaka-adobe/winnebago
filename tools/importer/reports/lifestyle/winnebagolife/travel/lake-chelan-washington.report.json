@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/lake-chelan-washington",
+  "path": "lifestyle/winnebagolife/travel/lake-chelan-washington",
+  "timestamp": "2026-12-04T04:45:21.066Z",
+  "title": "Lake Chelan, Washington - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/were-taking-camp-winnebago-on-the-road-check-the-schedule-learn-more",
+  "path": "lifestyle/winnebagolife/community/were-taking-camp-winnebago-on-the-road-check-the-schedule-learn-more",
+  "timestamp": "2026-12-04T04:44:39.053Z",
+  "title": "Camp Winnebago On the Road Schedule & More!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

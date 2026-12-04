@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/outdoor-adventures",
+  "path": "lifestyle/outdoor-adventures",
+  "timestamp": "2026-12-04T04:43:21.757Z",
+  "title": "Adventure with Winnebago | Caravans",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/everything-you-need-to-know-to-visit-niagara-falls-by-rv",
+  "path": "lifestyle/winnebagolife/travel/everything-you-need-to-know-to-visit-niagara-falls-by-rv",
+  "timestamp": "2026-12-04T04:41:13.905Z",
+  "title": "Everything You Need to Know to Visit Niagara Falls By RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/kid-friendly-trip-to-sonoma-county-california",
+  "path": "lifestyle/winnebagolife/travel/kid-friendly-trip-to-sonoma-county-california",
+  "timestamp": "2026-12-04T04:45:18.232Z",
+  "title": "Kid-Friendly Trip to Sonoma County, California - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/free-adventure-pack",
+  "path": "free-adventure-pack",
+  "timestamp": "2026-12-04T04:42:25.120Z",
+  "title": "FREE Adventure Pack - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

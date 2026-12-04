@@ -16,6 +16,14 @@
  *    no .paragraph-card__content)                                -> 'cards-product (light)'
  *    The light decorator renders the second CTA (Shop Local Inventory) as a text
  *    link and the eyebrow-less row as the centred promo tile.
+ *  - model / series floorplan tabs (content pages):
+ *    div.tabbed-content.floorplan-tabs > div.tabbed-content-tab, one
+ *    div.paragraph-container per floorplan ([id^=ParagraphText_]: h2 name, linked
+ *    floorplan image, .floorplan-data Sleeps / Length / Weight cells, "See Floorplan"
+ *    button) -> one card each: image | name heading, "New!" badge, stats list
+ *    (<strong>value</strong> label), CTA. A red .floorplan-tab-callout ("New!") on any
+ *    card                                                        -> 'cards-product (red)'
+ *                                                    (otherwise -> 'cards-product')
  * Section intro headings (e.g. "Explore More") are kept as default content
  * before the block.
  */
@@ -203,17 +211,80 @@ function relatedCard(card, document) {
   return [makeImg(card.querySelector('.product-list__grid-item__image img, img'), document), body];
 }
 
+// floorplan tab card: name, optional "New!" callout, floorplan image, stats, CTA
+function floorplanCard(card, document) {
+  const body = [];
+  const heading = card.querySelector('h1, h2, h3, h4, h5, h6');
+  if (heading && cleanText(heading)) {
+    const h = document.createElement('h3');
+    h.textContent = cleanText(heading);
+    body.push(h);
+  }
+  const callout = cleanText(card.querySelector('.floorplan-tab-callout'));
+  if (callout) body.push(makeP(callout, document));
+  const stats = Array.from(card.querySelectorAll('.floorplan-data--cell')).map((cell) => {
+    const label = cleanText(cell.querySelector('strong, b'));
+    const value = cleanText(cell).replace(label, '').trim();
+    return { value, label };
+  }).filter((s) => s.value || s.label);
+  if (stats.length) {
+    const ul = document.createElement('ul');
+    stats.forEach(({ value, label }) => {
+      const li = document.createElement('li');
+      const strong = document.createElement('strong');
+      strong.textContent = value || label;
+      li.append(strong);
+      if (value && label) li.append(document.createTextNode(` ${label}`));
+      ul.append(li);
+    });
+    body.push(ul);
+  }
+  body.push(...richParagraphs(card, document, (p) => !!p.closest('.paragraph-container__button, .floorplan-data')));
+  Array.from(card.querySelectorAll('.paragraph-container__button a[href]')).forEach((a) => {
+    const p = makeLinkP(a, document);
+    if (p) body.push(p);
+  });
+  const imgEl = card.querySelector('img[src]');
+  let image = makeImg(imgEl, document);
+  // the image links to the floorplan page on the source; keep that link
+  const imgLink = imgEl && imgEl.closest('a[href]');
+  if (image && imgLink && !/^(#|javascript:)/i.test(imgLink.getAttribute('href'))) {
+    const a = document.createElement('a');
+    a.href = absUrl(imgLink.getAttribute('href'));
+    a.append(image);
+    image = a;
+  }
+  return [image, body];
+}
+
+function floorplanCards(element) {
+  if (!element.querySelector('.floorplan-data, [id^="ParagraphText_"]')) return [];
+  if (!element.matches('.tabbed-content-tab, .floorplan-tabs') && !element.closest('.floorplan-tabs')
+    && !element.querySelector('.floorplan-data')) return [];
+  return Array.from(element.querySelectorAll('div.paragraph-container'))
+    .filter((c) => c.querySelector('[id^="ParagraphText_"]') && (c.querySelector('.floorplan-data') || c.querySelector('img[src]')))
+    // innermost containers only: the section's center-container is a paragraph-container too
+    .filter((c, i, arr) => !arr.some((o) => o !== c && c.contains(o)));
+}
+
 export default function parse(element, { document }) {
   const cells = [];
   const intro = [];
   let isAlt = false;
   let isLight = false;
+  let isRed = false;
+  const floorplans = element.querySelector('.paragraph-card, .class-page__model-lineup-card, .product-list__grid-item')
+    ? []
+    : floorplanCards(element);
 
   const lineup = element.matches('.class-page__model-lineup-cards')
     ? Array.from(element.querySelectorAll(':scope > .class-page__model-lineup-card'))
     : Array.from(element.querySelectorAll('.class-page__model-lineup-card'));
 
-  if (lineup.length) {
+  if (floorplans.length) {
+    isRed = floorplans.some((c) => cleanText(c.querySelector('.floorplan-tab-callout')));
+    floorplans.forEach((card) => cells.push(floorplanCard(card, document)));
+  } else if (lineup.length) {
     isAlt = true;
     lineup.forEach((card) => cells.push(lineupCard(card, document)));
   } else if (element.querySelector('.product-list__grid-item')) {
@@ -258,6 +329,7 @@ export default function parse(element, { document }) {
   let name = 'cards-product';
   if (isAlt) name = 'cards-product (alt)';
   else if (isLight) name = 'cards-product (light)';
+  else if (isRed) name = 'cards-product (red)';
   const block = WebImporter.Blocks.createBlock(document, { name, cells: rows });
   if (intro.length) element.before(...intro);
   element.replaceWith(block);

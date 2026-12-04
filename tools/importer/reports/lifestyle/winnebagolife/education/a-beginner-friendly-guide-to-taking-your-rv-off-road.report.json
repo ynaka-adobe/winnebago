@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/a-beginner-friendly-guide-to-taking-your-rv-off-road",
+  "path": "lifestyle/winnebagolife/education/a-beginner-friendly-guide-to-taking-your-rv-off-road",
+  "timestamp": "2026-12-04T04:45:54.971Z",
+  "title": "A Beginner-Friendly Guide to Taking Your RV Off-Road - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

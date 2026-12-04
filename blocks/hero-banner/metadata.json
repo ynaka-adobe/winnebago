@@ -17,7 +17,8 @@
   "contentPattern": {
     "structure": "background image (or a video link for a background video) + title + subheading + CTA",
     "buttonCount": 1,
-    "imageCount": 1
+    "imageCount": 1,
+    "notes": "grey: photo without scrim on a grey backdrop, left title + subtitle; dark-grey: darkened photo with a large centred uppercase statement; slim: short (270px) darkened banner with a left page title; centered: darkened photo with inline logo image(s), tagline and one or more CTA links centred; no option and no inline artwork = plain photo hero (hero-banner-photo, image-only allowed); dark-2 with a video link keeps its title visible"
   },
   "reuseGuidance": {
     "suitableFor": [
@@ -51,6 +52,22 @@
     {
       "class": "dark-grey-2",
       "label": "Dark Grey 2"
+    },
+    {
+      "class": "grey",
+      "label": "Grey"
+    },
+    {
+      "class": "dark-grey",
+      "label": "Dark Grey"
+    },
+    {
+      "class": "slim",
+      "label": "Slim"
+    },
+    {
+      "class": "centered",
+      "label": "Centered"
     }
   ],
   "canonicalModel": "standalone",
@@ -59,11 +76,20 @@
     "v_aae3a61e188f-1",
     "v_fea53edf87ff-7",
     "v_fea53edf87ff-8",
-    "v_fea53edf87ff-4"
+    "v_fea53edf87ff-4",
+    "v_fea53edf87ff-1",
+    "v_aae3a61e188f-2",
+    "v_aae3a61e188f-3",
+    "v_fea53edf87ff-5",
+    "v_9ffd37b6f712",
+    "v_fea53edf87ff-3",
+    "v_fea53edf87ff-2",
+    "v_fea53edf87ff-6"
   ],
   "variants": {
     "dark": "uniform dark overlay with centered knockout heading/text (e.g. \"Visit Winnebago\")",
     "dark-2": "tall image-led banner with a large left-aligned heading over the photo",
     "dark-grey-2": "dark backdrop with a muted, looping background video (mp4/YouTube/Vimeo link in the content), heading, text and CTA, plus pause toggle"
-  }
+  },
+  "updated": "2026-12-04T02:01:12.939Z"
 }

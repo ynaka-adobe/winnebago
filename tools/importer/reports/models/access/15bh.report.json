@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/15bh",
+  "path": "models/access/15bh",
+  "timestamp": "2026-12-04T04:42:02.171Z",
+  "title": "Access 15BH Travel Trailer | Bunkhouse Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs",
+    "media-tabs"
+  ],
+  "importScript": "94644fe54025"
+}

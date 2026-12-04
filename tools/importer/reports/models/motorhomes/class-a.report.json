@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/motorhomes/class-a",
+  "path": "models/motorhomes/class-a",
+  "timestamp": "2026-12-03T10:08:21.913Z",
+  "title": "Class A - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product"
+  ],
+  "importScript": "59ff21628ab1"
+}

@@ -20,7 +20,8 @@
     "structure": "one row, two cells: media cell (image, optionally with a YouTube/Vimeo/.mp4 link that plays inline) and content cell (heading, text, CTA links)",
     "buttonCount": 1,
     "imageCount": 1,
-    "hasDescription": true
+    "hasDescription": true,
+    "notes": "narrow-image: small logo image cell (about 30% wide) beside left-aligned heading + text with inline links; wide-image whose content cell holds a CTA link renders as a left-aligned feature (heading, copy, Learn More text link) and is marked columns-media-feature"
   },
   "options": [
     {
@@ -30,6 +31,10 @@
     {
       "class": "wide-image",
       "label": "Wide Image"
+    },
+    {
+      "class": "narrow-image",
+      "label": "Narrow Image"
     }
   ],
   "variants": {
@@ -38,7 +43,9 @@
   "memberVariantIds": [
     "v_aae3a61e188f",
     "v_f11bb161e067",
-    "v_82e5447d953b"
+    "v_82e5447d953b",
+    "v_20d3ef700036",
+    "v_4531ec347e0c"
   ],
   "usage": {
     "templates": [
@@ -61,5 +68,6 @@
       "three or more equal columns of cards (use a cards variant)",
       "full-bleed background-image banners (use hero-banner)"
     ]
-  }
+  },
+  "updated": "2026-12-04T01:57:51.332Z"
 }

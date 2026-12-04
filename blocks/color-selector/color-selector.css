@@ -1,0 +1,121 @@
+/* color-selector: exterior colour picker (model image, swatch row, colour name).
+   Values from source .colorways-selection-wrapper (winnebago.com product pages). */
+
+/* full-bleed grey panel */
+main .section > .color-selector-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.color-selector {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: rgb(245 245 245);
+  text-align: center;
+}
+
+.color-selector .color-selector-stage {
+  box-sizing: border-box;
+  order: 0;
+  width: 100%;
+  max-width: 1280px;
+  padding: 20px;
+  line-height: 0;
+}
+
+.color-selector .color-selector-view[hidden] {
+  display: none;
+}
+
+.color-selector .color-selector-view picture {
+  display: block;
+}
+
+.color-selector .color-selector-view img {
+  display: block;
+  width: 75%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+/* swatches sit between the image and the name */
+.color-selector .color-selector-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 8px 6px;
+  order: 1;
+  max-width: 100%;
+  padding-bottom: 8px;
+}
+
+.color-selector .color-selector-name {
+  order: 2;
+  margin: 10px 0;
+  color: rgb(51 51 51);
+  font-family: var(--heading-font-family);
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 24px;
+}
+
+.color-selector .color-selector-swatch {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin: 0 5px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.color-selector .color-selector-swatch:hover,
+.color-selector .color-selector-swatch:focus {
+  background: none;
+  box-shadow: none;
+  color: var(--text-color);
+  transform: scale(1.1);
+}
+
+.color-selector .color-selector-swatch:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 2px;
+}
+
+.color-selector .color-selector-swatch[aria-pressed='true'] {
+  border: 2px solid #000;
+}
+
+.color-selector .color-selector-swatch picture,
+.color-selector .color-selector-swatch img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.color-selector .color-selector-swatch-label {
+  font-size: 10px;
+  line-height: 1.1;
+}
+
+@media (width >= 769px) {
+  .color-selector .color-selector-view img {
+    width: 50%;
+  }
+}

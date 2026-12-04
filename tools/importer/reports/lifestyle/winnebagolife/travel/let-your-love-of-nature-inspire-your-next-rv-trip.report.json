@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/let-your-love-of-nature-inspire-your-next-rv-trip",
+  "path": "lifestyle/winnebagolife/travel/let-your-love-of-nature-inspire-your-next-rv-trip",
+  "timestamp": "2026-12-04T04:45:30.471Z",
+  "title": "Let Your Love of Nature Inspire Your Next RV Trip! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

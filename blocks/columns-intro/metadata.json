@@ -1,0 +1,64 @@
+{
+  "variantName": "columns-intro",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T02:07:25.297Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text + link"
+  },
+  "contentPattern": {
+    "structure": "one row, two cells: tagline (short heading or bold paragraph) | body (description, \"Starting at\" price paragraph, italic-only disclaimer paragraph, CTA links)",
+    "buttonCount": 1,
+    "imageCount": 0,
+    "hasDescription": true,
+    "notes": "link-only paragraphs grouped into a centred CTA row; italic-only paragraph styled as disclaimer"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_035d74993a4c"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/access",
+      "/accessibility",
+      "/models/access",
+      "/models/adventurer",
+      "/models/arka",
+      "/models/elora-resa-family",
+      "/models/micro-minnie",
+      "/models/product/motorhomes/camper-van/revel",
+      "/models/product/motorhomes/camper-van/solis",
+      "/models/product/motorhomes/camper-van/solis-npf",
+      "/models/product/motorhomes/camper-van/solis-pocket",
+      "/models/product/motorhomes/class-c/navion",
+      "/models/product/motorhomes/class-c/navion-24t",
+      "/models/product/motorhomes/class-c/sunflyer",
+      "/models/product/motorhomes/class-c/view",
+      "/models/product/motorhomes/class-c/view-24t",
+      "/models/product/towables/travel-trailer/access",
+      "/models/product/towables/travel-trailer/micro-minnie",
+      "/models/product/towables/travel-trailer/micro-minnie-1",
+      "/models/product/towables/travel-trailer/micro-minnie-flx"
+    ],
+    "reuseCount": 30,
+    "lastUsed": "2026-12-04T02:07:25.297Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "model landing intro: tagline beside description, price and Get a Quote CTA"
+    ],
+    "notSuitableFor": [
+      "image + text splits (use columns-media)"
+    ]
+  },
+  "updated": "2026-12-04T02:07:25.739Z"
+}

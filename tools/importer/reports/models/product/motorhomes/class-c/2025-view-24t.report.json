@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/2025-view-24t",
+  "path": "models/product/motorhomes/class-c/2025-view-24t",
+  "timestamp": "2026-12-03T18:13:45.298Z",
+  "title": "Winnebago View 24T | Class C RV | Diesel Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

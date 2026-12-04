@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/our-winnebago-revel-just-completed-35-880-miles-from-alaska-to-argentina",
+  "path": "lifestyle/winnebagolife/travel/our-winnebago-revel-just-completed-35-880-miles-from-alaska-to-argentina",
+  "timestamp": "2026-12-04T04:46:19.538Z",
+  "title": "Winnebago Revel Drove 35,880 Miles on the PanAmerican!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

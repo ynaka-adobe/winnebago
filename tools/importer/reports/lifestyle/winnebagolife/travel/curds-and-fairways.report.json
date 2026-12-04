@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/curds-and-fairways",
+  "path": "lifestyle/winnebagolife/travel/curds-and-fairways",
+  "timestamp": "2026-12-04T04:40:11.219Z",
+  "title": "Curds and Fairways - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

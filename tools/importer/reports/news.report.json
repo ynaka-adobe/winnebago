@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/news",
+  "path": "news",
+  "timestamp": "2026-12-03T09:20:19.191Z",
+  "title": "News - Winnebago",
+  "template": "article-listing",
+  "blocks": [
+    "cards-article",
+    "pagination",
+    "article-filter"
+  ],
+  "importScript": "60a135a2dc68"
+}

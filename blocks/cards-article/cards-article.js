@@ -13,8 +13,34 @@ function findDate(body) {
   return first.textContent.trim().length <= 40 ? first : null;
 }
 
+const META_PATTERN = /^((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2},?\s+\d{4}|[\d.,]+\s*[km]?\s+views?)$/i;
+
+/**
+ * image-dark (video listing): the date and view-count paragraphs sit beside the title
+ * instead of being pinned to the image as a sticker.
+ * @param {Element} body card body cell
+ */
+function decorateMetaHeader(body) {
+  const heading = body.querySelector(':scope > h1, :scope > h2, :scope > h3, :scope > h4, :scope > h5, :scope > h6');
+  const metas = [...body.querySelectorAll(':scope > p')]
+    .filter((p) => !p.querySelector('a, picture') && META_PATTERN.test(p.textContent.trim()));
+  if (!heading && !metas.length) return;
+  const header = document.createElement('div');
+  header.className = 'cards-article-card-header';
+  (heading || metas[0]).before(header);
+  if (heading) header.append(heading);
+  if (metas.length) {
+    const meta = document.createElement('div');
+    meta.className = 'cards-article-meta';
+    metas.forEach((p) => p.classList.add('cards-article-meta-item'));
+    meta.append(...metas);
+    header.append(meta);
+  }
+}
+
 export default function decorate(block) {
   const noImage = block.classList.contains('no-image');
+  const imageDark = block.classList.contains('image-dark');
   const ul = document.createElement('ul');
 
   [...block.children].forEach((row) => {
@@ -42,7 +68,9 @@ export default function decorate(block) {
       image = null;
     }
 
-    if (body) {
+    if (body && imageDark) {
+      decorateMetaHeader(body);
+    } else if (body) {
       const date = findDate(body);
       if (date) {
         date.classList.add('cards-article-date');

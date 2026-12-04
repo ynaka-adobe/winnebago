@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/see-what-it-is-like-to-attend-a-winnebago-owner-rally",
+  "path": "lifestyle/winnebagolife/community/see-what-it-is-like-to-attend-a-winnebago-owner-rally",
+  "timestamp": "2026-12-04T04:44:24.658Z",
+  "title": "See What It Is Like to Attend a Winnebago Owner Rally!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-fun-factory-tours",
+  "path": "lifestyle/winnebagolife/travel/great-8-fun-factory-tours",
+  "timestamp": "2026-12-04T04:43:11.068Z",
+  "title": "Great 8: Fun Factory Tours - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/dazzled-in-bentonville",
+  "path": "lifestyle/winnebagolife/travel/dazzled-in-bentonville",
+  "timestamp": "2026-12-04T04:40:19.922Z",
+  "title": "Dazzled in Bentonville - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

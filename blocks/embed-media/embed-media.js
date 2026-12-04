@@ -3,7 +3,10 @@
  * Default: an authored poster image (plus optional caption text such as a
  * duration) with a play button; the player loads on click.
  * Option `player`: no poster; the player loads when scrolled into view.
- * Other links fall back to a generic iframe.
+ * Option `light`: inline map / page embed (e.g. Google Maps) that loads when scrolled
+ * into view; any authored image is ignored.
+ * Option `red`: poster with a labelled "Play Video" pill instead of the round play icon.
+ * Google Maps links become a maps embed; other links fall back to a generic iframe.
  */
 
 function getEmbedSrc(url, autoplay) {
@@ -25,6 +28,14 @@ function getEmbedSrc(url, autoplay) {
     return { type: 'vimeo', src: `https://player.vimeo.com/video/${id}${autoplay ? '?autoplay=1&muted=1' : ''}` };
   }
   if (/\.mp4$/i.test(url.pathname)) return { type: 'video', src: url.href };
+  if (/(^|\.)google\.[a-z.]+$/.test(host) && url.pathname.startsWith('/maps')) {
+    if (url.pathname.startsWith('/maps/embed') || url.searchParams.get('output') === 'embed') {
+      return { type: 'map', src: url.href };
+    }
+    const place = url.searchParams.get('q')
+      || decodeURIComponent((url.pathname.match(/\/maps\/(?:place|search)\/([^/]+)/) || [])[1] || '').replace(/\+/g, ' ');
+    if (place) return { type: 'map', src: `https://www.google.com/maps?q=${encodeURIComponent(place)}&output=embed` };
+  }
   return { type: 'iframe', src: url.href };
 }
 
@@ -86,7 +97,12 @@ export default function decorate(block) {
   block.append(stage);
   if (caption.childElementCount) block.append(caption);
 
-  const usePoster = placeholder && !block.classList.contains('player');
+  const isRed = block.classList.contains('red');
+  // a link labelled with words (not its URL) is the play button label (red pill)
+  const linkLabel = link.textContent.trim();
+  const playLabel = linkLabel && !/^https?:/i.test(linkLabel) ? linkLabel : 'Play Video';
+  const usePoster = placeholder && !block.classList.contains('player')
+    && !block.classList.contains('light');
   if (usePoster) {
     const button = document.createElement('button');
     button.type = 'button';
@@ -95,6 +111,10 @@ export default function decorate(block) {
     button.append(placeholder);
     const play = document.createElement('span');
     play.className = 'embed-media-play';
+    if (isRed) {
+      play.textContent = playLabel;
+      button.setAttribute('aria-label', playLabel);
+    }
     button.append(play);
     button.addEventListener('click', () => loadPlayer(block, href, true));
     stage.append(button);

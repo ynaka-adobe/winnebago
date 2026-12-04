@@ -11,6 +11,13 @@
  *  - dark-2: image-led screen-height banner whose heading is visually hidden
  *    (e.g. /gowhereyoufeel hero)
  *  - dark: darkened image with visible overlaid text
+ * Content-page model / landing heroes (section.paragraphContainerDesignLayout1):
+ *  - grey: photo without a scrim (image-filter--none) over the grey #7E7E7E section
+ *    backdrop, left-aligned title + subtitle (e.g. /access, /models/elora-resa-family)
+ *  - dark-grey: darkened photo (image-filter--darken) over the grey #7E7E7E backdrop
+ *    (e.g. /about-us/why-winnebago/product-features statement, /models/adventurer)
+ *  - dark-2 with a background video: a video hero (all-electric-header-hero) without the
+ *    grey backdrop (/all-electric); a video over the grey backdrop stays dark-grey-2
  */
 const ORIGIN = 'https://www.winnebago.com';
 const VIDEO_RE = /\.mp4(\?|$)|youtube\.com|youtu\.be|vimeo\.com/i;
@@ -133,8 +140,15 @@ export default function parse(element, { document }) {
   if (content.length) cells.push([content]);
   if (!cells.length) cells.push(['']);
 
+  const section = element.matches('section') ? element : (element.querySelector('section') || element);
+  const sectionStyle = (section.getAttribute('style') || '').toLowerCase();
+  const greyBackdrop = /background-color\s*:\s*#7e7e7e\b/.test(sectionStyle);
+  const hasBackdrop = /background-color\s*:/.test(sectionStyle);
+  const darkened = !!element.querySelector('.image-filter--darken');
   let variant = '';
-  if (video) variant = 'dark-grey-2';
+  if (video && !hasBackdrop && section.classList.contains('all-electric-header-hero')) variant = 'dark-2';
+  else if (video) variant = 'dark-grey-2';
+  else if (greyBackdrop && section.classList.contains('paragraphContainerDesignLayout1')) variant = darkened ? 'dark-grey' : 'grey';
   else if (hiddenHeading || element.querySelector('.screen-height, .paragraph-container--height-screen')) variant = 'dark-2';
   else if (element.querySelector('.image-filter--darken')) variant = 'dark';
   const name = variant ? `hero-banner (${variant})` : 'hero-banner';

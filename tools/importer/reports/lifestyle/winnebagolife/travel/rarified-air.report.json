@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/rarified-air",
+  "path": "lifestyle/winnebagolife/travel/rarified-air",
+  "timestamp": "2026-12-04T04:47:06.380Z",
+  "title": "Rarified Air - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

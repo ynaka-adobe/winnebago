@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/get-on-the-road-faster-for-family-rv-trip",
+  "path": "lifestyle/winnebagolife/education/get-on-the-road-faster-for-family-rv-trip",
+  "timestamp": "2026-12-04T04:47:08.957Z",
+  "title": "Get on the Road Faster for Your Next Family RV Trip - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

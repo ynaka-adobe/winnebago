@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-small-towns-with-big-names",
+  "path": "lifestyle/winnebagolife/travel/great-8-small-towns-with-big-names",
+  "timestamp": "2026-12-04T04:43:40.256Z",
+  "title": "Great 8: Small towns with BIG Names - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

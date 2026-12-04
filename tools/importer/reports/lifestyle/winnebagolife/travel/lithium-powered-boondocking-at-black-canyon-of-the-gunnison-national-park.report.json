@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/lithium-powered-boondocking-at-black-canyon-of-the-gunnison-national-park",
+  "path": "lifestyle/winnebagolife/travel/lithium-powered-boondocking-at-black-canyon-of-the-gunnison-national-park",
+  "timestamp": "2026-12-04T04:45:39.263Z",
+  "title": "Lithium-Powered Boondocking at Black Canyon of the Gunnison National Park - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

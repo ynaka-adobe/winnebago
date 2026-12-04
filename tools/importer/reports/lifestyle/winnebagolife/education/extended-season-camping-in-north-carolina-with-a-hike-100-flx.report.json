@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/extended-season-camping-in-north-carolina-with-a-hike-100-flx",
+  "path": "lifestyle/winnebagolife/education/extended-season-camping-in-north-carolina-with-a-hike-100-flx",
+  "timestamp": "2026-12-04T04:46:52.868Z",
+  "title": "Extended-Season Camping in a Travel Trailer - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

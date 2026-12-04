@@ -164,6 +164,47 @@ main .cards-article .cards-article-card-actions a.button:focus {
   display: none;
 }
 
+/* image-dark: video listing card - full-bleed image on a dark backdrop,
+ * title beside a date / view-count column, description below */
+.cards-article.image-dark .cards-article-card-image {
+  padding: 0;
+  background-color: #000;
+}
+
+.cards-article.image-dark .cards-article-card-image img {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.cards-article.image-dark .cards-article-card-body {
+  padding: 16px 12px;
+}
+
+.cards-article.image-dark .cards-article-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.cards-article.image-dark .cards-article-card-header h2,
+.cards-article.image-dark .cards-article-card-header h3 {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+}
+
+.cards-article.image-dark .cards-article-meta {
+  flex: 0 0 auto;
+  text-align: left;
+}
+
+.cards-article.image-dark .cards-article-card-body p.cards-article-meta-item {
+  font-size: 12px;
+  line-height: 18px;
+}
+
 @media (width >= 600px) {
   .cards-article ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -182,5 +223,12 @@ main .cards-article .cards-article-card-actions a.button:focus {
   main .cards-article .cards-article-card-actions a.button:any-link {
     width: auto;
     line-height: 12px;
+  }
+}
+
+@media (width >= 900px) {
+  /* source video library lays out two cards per row */
+  .cards-article.image-dark ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

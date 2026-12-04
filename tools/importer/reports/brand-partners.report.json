@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/brand-partners",
+  "path": "brand-partners",
+  "timestamp": "2026-12-04T04:39:00.319Z",
+  "title": "Brand Partners - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media"
+  ],
+  "importScript": "94644fe54025"
+}

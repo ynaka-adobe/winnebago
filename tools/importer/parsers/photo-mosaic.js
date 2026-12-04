@@ -86,7 +86,10 @@ export default function parse(element, { document }) {
     });
   }
 
-  if (!cells.length) cells.push(['', '']);
+  // Every instance shape above (gallery grid, grid__col tiles, gallery-item previews) yields
+  // picture rows. One with no picture at all (the all-electric "Test Miles 21,103" stat tiles)
+  // is not a photo grid: leave its text in place as default content, not an empty block.
+  if (!cells.length) return;
 
   const block = WebImporter.Blocks.createBlock(document, { name: 'photo-mosaic', cells });
   element.replaceWith(block);

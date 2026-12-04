@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "url": "https://www.winnebago.com/models/product/features?ProductID=PROD291",
+  "path": "models/product/features",
+  "timestamp": "2026-12-03T09:46:24.882Z",
+  "error": "page.evaluate: Target page, context or browser has been closed",
+  "errorStack": "page.evaluate: Target page, context or browser has been closed\n    at processUrl (/home/node/.excat-marketplaces/excat-marketplace/excat/skills/excat-content-import/scripts/run-bulk-import.js:1119:16)\n    at async main (/home/node/.excat-marketplaces/excat-marketplace/excat/skills/excat-content-import/scripts/run-bulk-import.js:1514:22)",
+  "template": "product-detail",
+  "importScript": "2bc2e4604629"
+}

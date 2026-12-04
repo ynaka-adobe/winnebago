@@ -20,17 +20,37 @@
     "structure": "one cell: optional poster image, video link (YouTube, Vimeo or .mp4), optional caption text such as a duration",
     "buttonCount": 0,
     "imageCount": 1,
-    "hasDescription": false
+    "hasDescription": false,
+    "notes": "light: one cell holding a map / page embed link (e.g. Google Maps); renders an inline iframe on scroll; red: poster image + video link whose text (e.g. 'Play Video') becomes the red pill play button label"
   },
   "options": [
-    { "class": "player", "label": "Player" }
+    {
+      "class": "player",
+      "label": "Player"
+    },
+    {
+      "class": "light",
+      "label": "Light"
+    },
+    {
+      "class": "red",
+      "label": "Red"
+    }
   ],
   "variants": {
     "player": "loads the video player directly when scrolled into view, ignoring any poster image"
   },
-  "memberVariantIds": ["v_45c6ca87aaa5", "v_ded3c00fb5ff"],
+  "memberVariantIds": [
+    "v_45c6ca87aaa5",
+    "v_ded3c00fb5ff",
+    "v_ad329d5679f1-2",
+    "v_cd6bcef4a186"
+  ],
   "usage": {
-    "templates": ["product-detail", "article-listing"],
+    "templates": [
+      "product-detail",
+      "article-listing"
+    ],
     "pagesUsing": []
   },
   "reuseGuidance": {
@@ -42,5 +62,6 @@
       "autoplaying background videos behind text (use hero-banner dark-grey-2)",
       "social posts or non-video embeds"
     ]
-  }
+  },
+  "updated": "2026-12-04T01:58:43.948Z"
 }

@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/solis",
+  "path": "models/product/motorhomes/solis",
+  "timestamp": "2026-12-03T18:18:31.049Z",
+  "title": "Winnebago Solis | Class B RV",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

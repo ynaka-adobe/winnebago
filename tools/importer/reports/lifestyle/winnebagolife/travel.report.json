@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel",
+  "path": "lifestyle/winnebagolife/travel",
+  "timestamp": "2026-12-03T09:24:36.331Z",
+  "title": "GoLife Blog: RVing Insights from Winnebago Owners",
+  "template": "article-listing",
+  "blocks": [
+    "article-filter",
+    "cards-article",
+    "pagination"
+  ],
+  "importScript": "60a135a2dc68"
+}

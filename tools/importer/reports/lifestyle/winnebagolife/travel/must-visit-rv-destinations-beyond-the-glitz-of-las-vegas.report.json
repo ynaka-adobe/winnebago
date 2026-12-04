@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/must-visit-rv-destinations-beyond-the-glitz-of-las-vegas",
+  "path": "lifestyle/winnebagolife/travel/must-visit-rv-destinations-beyond-the-glitz-of-las-vegas",
+  "timestamp": "2026-12-04T04:46:00.806Z",
+  "title": "Must-Visit RV Destinations Beyond the Glitz of Las Vegas - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

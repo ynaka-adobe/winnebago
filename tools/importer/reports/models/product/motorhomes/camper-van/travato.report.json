@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van/travato",
+  "path": "models/product/motorhomes/camper-van/travato",
+  "timestamp": "2026-12-03T17:51:06.849Z",
+  "title": "Winnebago Travato | Class B RV | Camper Van",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

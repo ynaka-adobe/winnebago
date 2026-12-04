@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/great-ideas-for-winnebago-owner-events-from-the-mods-maintenance-and-merriment-meetup",
+  "path": "lifestyle/winnebagolife/community/great-ideas-for-winnebago-owner-events-from-the-mods-maintenance-and-merriment-meetup",
+  "timestamp": "2026-12-04T04:43:44.041Z",
+  "title": "Great Ideas for Winnebago Owner Event Leaders!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

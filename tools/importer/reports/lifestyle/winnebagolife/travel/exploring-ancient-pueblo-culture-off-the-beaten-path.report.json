@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/exploring-ancient-pueblo-culture-off-the-beaten-path",
+  "path": "lifestyle/winnebagolife/travel/exploring-ancient-pueblo-culture-off-the-beaten-path",
+  "timestamp": "2026-12-04T04:41:28.695Z",
+  "title": "Exploring Ancient Pueblo Culture, Off the Beaten Path - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

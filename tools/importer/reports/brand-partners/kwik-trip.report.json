@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/brand-partners/kwik-trip",
+  "path": "brand-partners/kwik-trip",
+  "timestamp": "2026-12-03T09:22:22.536Z",
+  "title": "Kwik Trip - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "hero-article",
+    "section-nav"
+  ],
+  "importScript": "2bc2e4604629"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/beginner-tips-for-van-life-travel-a-guide-to-the-essentials",
+  "path": "lifestyle/winnebagolife/education/beginner-tips-for-van-life-travel-a-guide-to-the-essentials",
+  "timestamp": "2026-12-04T04:46:08.681Z",
+  "title": "Beginner Tips for Van Life Travel - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

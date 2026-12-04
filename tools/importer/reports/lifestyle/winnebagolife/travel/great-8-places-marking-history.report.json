@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-places-marking-history",
+  "path": "lifestyle/winnebagolife/travel/great-8-places-marking-history",
+  "timestamp": "2026-12-04T04:43:30.028Z",
+  "title": "Great 8: Places Marking History - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

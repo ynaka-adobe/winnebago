@@ -7,7 +7,10 @@
  * [image | body (heading, text, CTA link)]. Wrappers holding several cards
  * yield one row per card; a matched single card yields a one-row block.
  * Variants: 'alt' (dark photo tiles with white buttons, e.g. Winnebago Connect
- * promo spots); plain for product-detail paragraphDesignLayout2 tiles.
+ * promo spots); 'tall' (owners service promos: .homepage__fifty-fifty row of
+ * two .paragraph-enhanced tiles); plain for product-detail
+ * paragraphDesignLayout2 tiles (never inside .homepage__fifty-fifty, so
+ * product-detail / content-page output is unchanged).
  */
 const ORIGIN = 'https://www.winnebago.com';
 
@@ -51,7 +54,15 @@ function buildCard(card, document) {
   if (heading && cleanText(heading)) {
     const level = /^H[1-6]$/.test(heading.tagName) ? heading.tagName.toLowerCase() : 'h3';
     const h = document.createElement(level);
-    h.textContent = cleanText(heading);
+    // a title split over sibling headings of the same level
+    // ("Have questions about" / "the Factory Service Center?") is one heading
+    const parts = [cleanText(heading)];
+    let next = heading.nextElementSibling;
+    while (next && next.tagName === heading.tagName) {
+      if (cleanText(next)) parts.push(cleanText(next));
+      next = next.nextElementSibling;
+    }
+    h.textContent = parts.join(' ');
     body.push(h);
   }
   Array.from(textRoot.querySelectorAll('p, ul, ol'))
@@ -113,9 +124,18 @@ export default function parse(element, { document }) {
     .map((card) => buildCard(card, document)).filter(Boolean);
   if (!cells.length) cells.push(['', '']);
 
-  const isAlt = !!element.querySelector('.btn--white, .image-filter--darken')
-    || /\bwinn-conn-/.test(element.innerHTML.slice(0, 600));
-  const name = isAlt ? 'cards-category (alt)' : 'cards-category';
+  // tall: owners service promos - section.homepage__fifty-fifty holding
+  // half-width .paragraph-enhanced tiles (colorized + darkened photo, white
+  // CTA). Checked before alt, which shares .btn--white/.image-filter--darken.
+  const isTall = !!(element.closest('.homepage__fifty-fifty')
+    || element.querySelector('.homepage__fifty-fifty')
+    || (element.matches('.paragraph-enhanced') && element.querySelector('.image-filter--colorize'))
+    || element.querySelector('.paragraph-enhanced .image-filter--colorize'));
+  const isAlt = !isTall && (!!element.querySelector('.btn--white, .image-filter--darken')
+    || /\bwinn-conn-/.test(element.innerHTML.slice(0, 600)));
+  let name = 'cards-category';
+  if (isTall) name = 'cards-category (tall)';
+  else if (isAlt) name = 'cards-category (alt)';
 
   const block = WebImporter.Blocks.createBlock(document, { name, cells });
   element.replaceWith(block);

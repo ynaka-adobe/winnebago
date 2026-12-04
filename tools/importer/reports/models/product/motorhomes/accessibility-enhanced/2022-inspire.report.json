@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/accessibility-enhanced/2022-inspire",
+  "path": "models/product/motorhomes/accessibility-enhanced/2022-inspire",
+  "timestamp": "2026-12-03T18:08:10.439Z",
+  "title": "Inspire AE | Winnebago Accessibility Enhanced Vehicles",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/2024-vita",
+  "path": "models/product/motorhomes/class-c/2024-vita",
+  "timestamp": "2026-12-03T17:55:13.141Z",
+  "title": "Winnebago Vita | Class C | Diesel Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

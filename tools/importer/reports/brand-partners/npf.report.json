@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/brand-partners/npf",
+  "path": "brand-partners/npf",
+  "timestamp": "2026-12-03T09:18:29.869Z",
+  "title": "NPF - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "hero-article",
+    "section-nav",
+    "cards-product"
+  ],
+  "importScript": "2bc2e4604629"
+}

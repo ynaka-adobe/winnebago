@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/praise-for-our-pet-friendly-national-forests",
+  "path": "lifestyle/winnebagolife/travel/praise-for-our-pet-friendly-national-forests",
+  "timestamp": "2026-12-04T04:46:54.534Z",
+  "title": "Praise for Our Pet-Friendly National Forests - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

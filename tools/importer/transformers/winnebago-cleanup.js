@@ -116,7 +116,23 @@ export default function transform(hookName, element, payload) {
       'body > div.events-order-context',
       'div.endpoints[data-models]',
       'div.events-order-context[data-context]',
+      // Body-level utility holders on content pages: the Salesforce (Aura / Lightning Out)
+      // error holder, the Rollick widget host and the Bing UET beacon wrapper (zero-size,
+      // hidden; its tracking <img> is removed below, the wrapper div would stay behind).
+      '#auraErrorMessage',
+      '#rollick-flux-host',
+      '[id^="batBeacon"]',
     ]);
+
+    // Breadcrumb (#content > ul.breadcrumb, e.g. /owners/owner-resources/video-library) and
+    // the rendered Google Map widget (.dynamicweb-map: tiles, controls and a "Keyboard
+    // shortcuts" table, e.g. /about-us/copy-of-factory-tours). The map's address text and
+    // "Get Directions" link live outside .dynamicweb-map and are kept. Skipped when a parser
+    // turned it into a block table.
+    safeQueryAll(root, 'ul.breadcrumb, .dynamicweb-map').forEach((el) => {
+      if (!el.isConnected || el.closest('table') || el.querySelector('table th')) return;
+      el.remove();
+    });
 
     // Hidden handlebars templates and empty template holders
     removeAll(root, ['script[type="text/x-template"]']);
@@ -218,7 +234,8 @@ export default function transform(hookName, element, payload) {
     safeQueryAll(root, 'table').forEach((table) => {
       if (!table.isConnected) return;
       const name = blockName(table);
-      if (!/^(cards category|table comparison)\b/.test(name)) return;
+      // accordion-faq: the catalog also cuts each FAQ item (#FaqAccordeonWrapper > div) apart.
+      if (!/^(cards category|table comparison|accordion faq)\b/.test(name)) return;
       let next = table.nextElementSibling;
       let joined = false;
       while (next && next.tagName === 'TABLE' && sameBlock(name, blockName(next))) {

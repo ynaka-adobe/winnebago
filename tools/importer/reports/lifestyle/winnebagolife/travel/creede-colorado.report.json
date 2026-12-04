@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/creede-colorado",
+  "path": "lifestyle/winnebagolife/travel/creede-colorado",
+  "timestamp": "2026-12-04T04:40:05.822Z",
+  "title": "Creede, Colorado - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

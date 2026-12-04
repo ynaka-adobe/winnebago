@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/micro-minnie",
+  "path": "models/micro-minnie",
+  "timestamp": "2026-12-04T04:01:20.005Z",
+  "title": "Winnebago Micro Minnie Travel Trailer | Compact Camper",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/micro-minnie/exterior",
+    "fragments/gallery/models/micro-minnie/interior"
+  ],
+  "importScript": "20c229f02a2c"
+}

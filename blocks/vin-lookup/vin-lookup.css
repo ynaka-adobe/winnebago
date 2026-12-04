@@ -1,0 +1,132 @@
+/* vin-lookup: VIN / serial number recall look-up
+   source: winnebago.com Salesforce Lightning Out card (SLDS article.slds-card with a
+   label, a 4/12-width input and a destructive "Search" button). The native fallback form
+   reproduces that card; once the Lightning component mounts it brings its own card, so
+   the block drops its frame and heading. */
+.vin-lookup {
+  --vin-lookup-font-family: -apple-system, blinkmacsystemfont, 'Segoe UI', roboto, helvetica, arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+
+  box-sizing: border-box;
+  padding: 20px;
+  border: 1px solid rgb(201 201 201);
+  border-radius: 2.5px;
+  background-color: rgb(255 255 255);
+  color: rgb(24 24 24);
+  font-family: var(--vin-lookup-font-family);
+}
+
+.vin-lookup.vin-lookup-is-loaded {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+/* card header spacing (slds-card__header 7.5px + margin 7.5px) */
+.vin-lookup .vin-lookup-header {
+  padding-top: 15px;
+}
+
+.vin-lookup .vin-lookup-header :is(h2, h3, h4, h5, h6, p) {
+  margin: 0 0 2.5px;
+  padding: 5px;
+  color: rgb(24 24 24);
+  font-family: var(--vin-lookup-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 24px;
+}
+
+.vin-lookup.vin-lookup-is-loaded .vin-lookup-header {
+  display: none;
+}
+
+.vin-lookup .vin-lookup-app {
+  min-height: 40px;
+}
+
+.vin-lookup.vin-lookup-loading .vin-lookup-app {
+  min-height: 80px;
+}
+
+.vin-lookup .vin-lookup-form {
+  display: flex;
+  align-items: flex-end;
+  margin: 0 0 36.5px;
+  padding: 12px 2.5px 0;
+}
+
+/* visually hidden, still announced */
+.vin-lookup .vin-lookup-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.vin-lookup .vin-lookup-input {
+  flex: 0 0 calc(100% / 3);
+  box-sizing: border-box;
+  min-width: 0;
+  height: 39px;
+  margin: 0;
+  padding: 0 25px;
+  border: 1px solid rgb(116 116 116);
+  border-radius: 2.5px;
+  background-color: rgb(255 255 255);
+  color: rgb(24 24 24);
+  font-family: var(--vin-lookup-font-family);
+  font-size: 12px;
+  line-height: 18.75px;
+}
+
+.vin-lookup .vin-lookup-input::placeholder {
+  color: rgb(116 116 116);
+  opacity: 1;
+}
+
+.vin-lookup .vin-lookup-input:focus {
+  border-color: rgb(27 150 255);
+  outline: 0;
+  box-shadow: 0 0 3px rgb(1 118 211);
+}
+
+/* resets the global pill button styles (slds-button_destructive) */
+.vin-lookup .vin-lookup-submit {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0 0 0 2.5px;
+  padding: 10px;
+  border: 1px solid rgb(186 5 23);
+  border-radius: 4px;
+  background-color: rgb(186 5 23);
+  box-shadow: none;
+  color: rgb(255 255 255);
+  font-family: var(--vin-lookup-font-family);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 18.75px;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.vin-lookup .vin-lookup-submit:hover,
+.vin-lookup .vin-lookup-submit:focus {
+  border-color: rgb(142 3 15);
+  background-color: rgb(142 3 15);
+  box-shadow: none;
+  color: rgb(255 255 255);
+}
+
+.vin-lookup .vin-lookup-submit:focus-visible {
+  outline: 0;
+  box-shadow: 0 0 3px rgb(1 118 211);
+}

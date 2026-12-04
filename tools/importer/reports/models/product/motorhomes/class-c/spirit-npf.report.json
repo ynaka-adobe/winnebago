@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/spirit-npf",
+  "path": "models/product/motorhomes/class-c/spirit-npf",
+  "timestamp": "2026-12-03T18:10:57.211Z",
+  "title": "Winnebago Spirit NPF | Class C RV | Gas Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

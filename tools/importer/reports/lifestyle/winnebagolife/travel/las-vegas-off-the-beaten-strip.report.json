@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/las-vegas-off-the-beaten-strip",
+  "path": "lifestyle/winnebagolife/travel/las-vegas-off-the-beaten-strip",
+  "timestamp": "2026-12-04T04:45:24.011Z",
+  "title": "Las Vegas 'Off the Beaten Strip' - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

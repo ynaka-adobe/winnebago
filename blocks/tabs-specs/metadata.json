@@ -18,7 +18,8 @@
     "structure": "rows: [tab label] [panel: spec list of \"Label: Value\" items, rich text, or a /fragments/ link]",
     "rows": "one per tab",
     "buttonCount": 0,
-    "imageCount": 0
+    "imageCount": 0,
+    "notes": "panels may also hold rich text with sub-headings and inline links (e.g. Warranty, Notes and Exclusions tabs)"
   },
   "options": [
     {
@@ -28,7 +29,8 @@
   ],
   "memberVariantIds": [
     "v_4498f9de55fe",
-    "v_fd3ef5d1a2f8"
+    "v_fd3ef5d1a2f8",
+    "v_4498f9de55fe-1"
   ],
   "usage": {
     "pagesUsing": [
@@ -64,5 +66,6 @@
       "photo galleries (use media-tabs)",
       "FAQ lists (use accordion-faq)"
     ]
-  }
+  },
+  "updated": "2026-12-04T02:03:12.294Z"
 }

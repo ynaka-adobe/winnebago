@@ -13,6 +13,8 @@ Single block table. Content: one cell: optional poster image, video link (YouTub
 | Variation | Option class |
 | --- | --- |
 | Player | `player` |
+| Light | `light` |
+| Red | `red` |
 
 ## Universal Editor fields
 

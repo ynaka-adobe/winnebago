@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/central-florida-rv-travel-and-adventures-hit-list",
+  "path": "lifestyle/winnebagolife/travel/central-florida-rv-travel-and-adventures-hit-list",
+  "timestamp": "2026-12-04T04:39:44.031Z",
+  "title": "Central Florida RV Travel and Adventures Hit List - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

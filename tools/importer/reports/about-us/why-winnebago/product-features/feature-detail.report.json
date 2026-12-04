@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/about-us/why-winnebago/product-features/feature-detail",
+  "path": "about-us/why-winnebago/product-features/feature-detail",
+  "timestamp": "2026-12-04T04:38:57.360Z",
+  "title": "Feature detail - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "pagination",
+    "section-nav",
+    "cards-logos"
+  ],
+  "importScript": "94644fe54025"
+}

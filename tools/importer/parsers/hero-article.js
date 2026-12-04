@@ -35,7 +35,63 @@ function pickBackground(element) {
     || imgs[0];
 }
 
+/**
+ * Variant `image-blue`: the block scope is a whole article head
+ * (#Block__ArticleHead / .article-head) holding the byline/date
+ * (.article__post-info), optional category (.article__category) and the
+ * h1.article__header title. Row 1: background image (empty cell when the
+ * source only has the DynamicWeb "Image=" placeholder); row 2: short tag
+ * paragraphs (byline/date, category) above the heading - hero-article.js
+ * styles them as navy stickers. When the selector scopes only the
+ * background-image div, the block stays plain.
+ */
+function parseArticleHead(element, document) {
+  const cells = [];
+  const bg = element.querySelector('img.background-image__cover[src], .background-image img[src]');
+  if (bg && !/[?&]Image=(&|$)/i.test(bg.getAttribute('src'))) {
+    const img = document.createElement('img');
+    img.src = imageUrl(bg.getAttribute('src'));
+    img.alt = (bg.getAttribute('alt') || '').trim();
+    cells.push([img]);
+  } else {
+    cells.push(['']);
+  }
+  const content = [];
+  element.querySelectorAll('.article__post-info, .article__category').forEach((el) => {
+    const t = cleanText(el);
+    if (!t) return;
+    const p = document.createElement('p');
+    const a = el.querySelector('a[href]');
+    if (a) {
+      const link = document.createElement('a');
+      link.href = absUrl(a.getAttribute('href'));
+      link.textContent = t;
+      p.append(link);
+    } else {
+      p.textContent = t;
+    }
+    content.push(p);
+  });
+  const title = element.querySelector('.article__header, h1, h2');
+  if (title && cleanText(title)) {
+    const h = document.createElement(/^H[1-6]$/.test(title.tagName) ? title.tagName.toLowerCase() : 'h1');
+    h.textContent = cleanText(title);
+    content.push(h);
+  }
+  cells.push([content.length ? content : '']);
+  return cells;
+}
+
 export default function parse(element, { document }) {
+  if (element.querySelector('.article--date--and--category, .article__header')) {
+    const block = WebImporter.Blocks.createBlock(document, {
+      name: 'hero-article (image-blue)',
+      cells: parseArticleHead(element, document),
+    });
+    element.replaceWith(block);
+    return;
+  }
+
   const cells = [];
 
   const bg = pickBackground(element);

@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/accessibility",
+  "path": "accessibility",
+  "timestamp": "2026-12-04T04:40:11.409Z",
+  "title": "Winnebago Access Travel Trailers | Comfort Made Easy",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/accessibility/interior",
+    "fragments/gallery/accessibility/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

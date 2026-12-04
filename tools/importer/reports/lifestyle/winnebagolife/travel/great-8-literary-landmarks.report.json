@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/great-8-literary-landmarks",
+  "path": "lifestyle/winnebagolife/travel/great-8-literary-landmarks",
+  "timestamp": "2026-12-04T04:43:16.609Z",
+  "title": "Great 8: Literary Landmarks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

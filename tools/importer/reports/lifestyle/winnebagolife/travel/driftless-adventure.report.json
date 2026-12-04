@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/driftless-adventure",
+  "path": "lifestyle/winnebagolife/travel/driftless-adventure",
+  "timestamp": "2026-12-04T04:40:48.751Z",
+  "title": "Driftless Adventure - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

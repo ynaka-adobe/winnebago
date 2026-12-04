@@ -1,0 +1,46 @@
+{
+  "variantName": "vin-lookup",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T02:07:25.297Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": ""
+  },
+  "contentPattern": {
+    "structure": "optional heading row; key/value rows: endpoint | https://winnebago.my.site.com, app | c:VehicleRecallLightningOutWrapper, component | c:vinLookupLightningOutComponent, fallback | URL (optional, default NHTSA recalls), placeholder | text (optional)",
+    "buttonCount": 1,
+    "imageCount": 0,
+    "hasDescription": false,
+    "notes": "loads the Salesforce Lightning Out recall component on scroll (Salesforce hosts only); shows a native VIN form if not configured or it fails to load"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_03106d2dca69"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/owners/recall-vin-lookup"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-04T02:07:25.297Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "recall / VIN serial number look-up on owner pages"
+    ],
+    "notSuitableFor": [
+      "dealer or location search (use dealer-search / location-search)",
+      "general forms (use web-form)"
+    ]
+  },
+  "updated": "2026-12-04T02:07:25.989Z"
+}

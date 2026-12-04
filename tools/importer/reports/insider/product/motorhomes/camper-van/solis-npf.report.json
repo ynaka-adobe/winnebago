@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/insider/product/motorhomes/camper-van/solis-npf",
+  "path": "insider/product/motorhomes/camper-van/solis-npf",
+  "timestamp": "2026-12-04T04:43:01.037Z",
+  "title": "Home - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "hero-banner",
+    "cards-promo",
+    "cards-promo",
+    "cards-product",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "dealer-search"
+  ],
+  "importScript": "94644fe54025"
+}

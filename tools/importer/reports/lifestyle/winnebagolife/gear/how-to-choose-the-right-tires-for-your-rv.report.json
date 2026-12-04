@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/gear/how-to-choose-the-right-tires-for-your-rv",
+  "path": "lifestyle/winnebagolife/gear/how-to-choose-the-right-tires-for-your-rv",
+  "timestamp": "2026-12-04T03:57:47.523Z",
+  "title": "How to Choose the Right Tires for Your RV - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article",
+    "table-comparison"
+  ],
+  "importScript": "20c229f02a2c"
+}

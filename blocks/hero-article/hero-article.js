@@ -1,6 +1,8 @@
 /**
  * hero-article: full-bleed article/landing banner image with an optional
  * text overlay (heading, text, CTA). Image-only banners are supported.
+ * Option `image-blue`: article header - a short byline / date / category paragraph
+ * is shown as a navy sticker above the title.
  * @param {Element} block the block element
  */
 export default function decorate(block) {
@@ -26,6 +28,19 @@ export default function decorate(block) {
     block.append(media);
   } else {
     block.classList.add('no-image');
+  }
+
+  if (block.classList.contains('image-blue')) {
+    const children = [...content.children];
+    const headingIndex = children.findIndex((el) => /^H[1-6]$/.test(el.tagName));
+    children.forEach((el, index) => {
+      if (el.tagName !== 'P' || el.querySelector('picture') || !el.textContent.trim()) return;
+      if (el.textContent.trim().length > 80) return;
+      // sticker: short paragraph above the title (date, author, category link)
+      if (headingIndex === -1 || index < headingIndex) {
+        el.classList.add('hero-article-tag');
+      }
+    });
   }
 
   if (content.textContent.trim() || content.querySelector('img, a')) {

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/join-fantasy-rv-tours-for-amazing-winnebago-outdoor-adventures",
+  "path": "lifestyle/winnebagolife/travel/join-fantasy-rv-tours-for-amazing-winnebago-outdoor-adventures",
+  "timestamp": "2026-12-04T04:45:00.625Z",
+  "title": "Join Fantasy RV Tours for Amazing Winnebago Outdoor Adventures!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

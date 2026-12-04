@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/map-out-your-owner-meetups-with-this-new-interactive-resource",
+  "path": "lifestyle/winnebagolife/community/map-out-your-owner-meetups-with-this-new-interactive-resource",
+  "timestamp": "2026-12-04T04:44:15.312Z",
+  "title": "Interactive Map of Winnebago Owner Meetups",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

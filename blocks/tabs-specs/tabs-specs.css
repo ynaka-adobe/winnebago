@@ -327,3 +327,14 @@ main .tabs-specs .tabs-specs-ctas .tabs-specs-cta-primary a.button:focus {
 .tabs-specs .tabs-specs-list:has(> .tabs-specs-tab:only-child) {
   display: none;
 }
+
+/* rich-text panels (Warranty, Notes and Exclusions): sub-headings and inline links */
+.tabs-specs .tabs-specs-panel :is(h3, h4, h5, h6) {
+  margin: 0 0 8px;
+}
+
+.tabs-specs .tabs-specs-panel p a:any-link,
+.tabs-specs .tabs-specs-panel li a:any-link {
+  color: inherit;
+  text-decoration: underline;
+}

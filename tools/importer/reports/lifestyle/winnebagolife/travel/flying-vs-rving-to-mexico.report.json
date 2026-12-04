@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/flying-vs-rving-to-mexico",
+  "path": "lifestyle/winnebagolife/travel/flying-vs-rving-to-mexico",
+  "timestamp": "2026-12-04T04:42:28.408Z",
+  "title": "Flying vs. RVing to Mexico - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van/2022-solis",
+  "path": "models/product/motorhomes/camper-van/2022-solis",
+  "timestamp": "2026-12-03T18:15:14.546Z",
+  "title": "Winnebago Solis | Class B RV",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

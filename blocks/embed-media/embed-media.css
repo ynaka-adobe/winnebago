@@ -112,6 +112,39 @@ main .section .embed-media-wrapper:has(.embed-media.player) {
   position: static;
 }
 
+/* option: light - inline map / page embed on a light band, loads on scroll */
+.embed-media.light {
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.embed-media.light .embed-media-stage {
+  aspect-ratio: 2 / 1;
+}
+
+/* option: red - full-width poster with a labelled pill play button */
+.embed-media.red {
+  max-width: 1240px;
+}
+
+.embed-media.red .embed-media-play {
+  width: auto;
+  height: auto;
+  padding: 8px 30px;
+  border-radius: 42px;
+  background-color: var(--brand-red);
+  color: rgb(255 255 255);
+  font-family: var(--button-font-family);
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.embed-media.red .embed-media-play::after {
+  content: none;
+}
+
 @media (width >= 900px) {
   .embed-media.player .embed-media-stage {
     width: 100%;

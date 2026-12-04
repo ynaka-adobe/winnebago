@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/discovering-the-unknown-hidden-gems-in-the-u-s",
+  "path": "lifestyle/winnebagolife/travel/discovering-the-unknown-hidden-gems-in-the-u-s",
+  "timestamp": "2026-12-04T04:40:32.924Z",
+  "title": "Discovering the Unknown: Hidden Gems in the U.S. - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners",
+  "path": "owners",
+  "timestamp": "2026-12-04T04:07:30.883Z",
+  "title": "GoLife Perks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "web-form"
+  ],
+  "importScript": "20c229f02a2c"
+}

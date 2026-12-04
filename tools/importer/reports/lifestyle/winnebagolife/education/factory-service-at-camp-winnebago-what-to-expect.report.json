@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/factory-service-at-camp-winnebago-what-to-expect",
+  "path": "lifestyle/winnebagolife/education/factory-service-at-camp-winnebago-what-to-expect",
+  "timestamp": "2026-12-04T04:46:55.989Z",
+  "title": "Factory Service at Camp Winnebago: What to Expect",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

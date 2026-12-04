@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/24rb",
+  "path": "models/access/24rb",
+  "timestamp": "2026-12-04T04:47:31.306Z",
+  "title": "Access 24RB Travel Trailer | Rear Bath Comfort Camper - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/access/24rb/interior",
+    "fragments/gallery/models/access/24rb/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/2020-navion",
+  "path": "models/product/motorhomes/class-c/2020-navion",
+  "timestamp": "2026-12-03T18:09:04.285Z",
+  "title": "Winnebago Navion | Class C | Diesel Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

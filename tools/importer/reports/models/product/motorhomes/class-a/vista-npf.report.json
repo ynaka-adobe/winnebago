@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-a/vista-npf",
+  "path": "models/product/motorhomes/class-a/vista-npf",
+  "timestamp": "2026-12-03T18:01:17.268Z",
+  "title": "Winnebago Vista NPF | New Class A Gas Motorhome, Class A RV",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

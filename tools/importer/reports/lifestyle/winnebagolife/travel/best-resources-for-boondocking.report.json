@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/best-resources-for-boondocking",
+  "path": "lifestyle/winnebagolife/travel/best-resources-for-boondocking",
+  "timestamp": "2026-12-04T04:39:07.949Z",
+  "title": "Best Resources for Boondocking - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

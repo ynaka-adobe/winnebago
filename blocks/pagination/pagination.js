@@ -6,7 +6,10 @@
  * or as plain (unlinked) text. It gets aria-current="page".
  * Previous/Next entries that point at the current page (same href, same URL
  * or same ?Page=N as the current item) are rendered disabled.
+ * Option `alt`: compact pager - a "Page N of M" status text between the
+ * Previous/Next chevrons; the status supplies the current page number.
  */
+const STATUS = /^page\s+(\d+)\s+of\s+(\d+)$/i;
 const PREV = /^(prev|previous|‹|«|<)/i;
 const NEXT = /^(next|›|»|>)/i;
 
@@ -61,13 +64,18 @@ export default function decorate(block) {
   const ul = document.createElement('ul');
   ul.className = 'pagination-list';
 
+  const isAlt = block.classList.contains('alt');
+  const isStatus = (e) => isAlt && STATUS.test(e.label);
   const isStep = (e) => PREV.test(e.label) || NEXT.test(e.label);
-  let currentIndex = entries.findIndex((e) => !isStep(e) && e.href && samePage(e.href));
-  if (currentIndex < 0) currentIndex = entries.findIndex((e) => !isStep(e) && e.bold);
+  const isPage = (e) => !isStep(e) && !isStatus(e);
+  let currentIndex = entries.findIndex((e) => isPage(e) && e.href && samePage(e.href));
+  if (currentIndex < 0) currentIndex = entries.findIndex((e) => isPage(e) && e.bold);
   const current = entries[currentIndex];
   let currentPage = null;
   if (current && /^\d+$/.test(current.label)) currentPage = parseInt(current.label, 10);
   else if (current) currentPage = pageOf(current.href);
+  const status = entries.find(isStatus);
+  if (currentPage === null && status) currentPage = parseInt(status.label.match(STATUS)[1], 10);
   if (currentPage === null) currentPage = pageOf(window.location.href);
 
   const pointsToCurrent = (href) => !href
@@ -98,6 +106,10 @@ export default function decorate(block) {
     el.className = 'pagination-link';
     el.textContent = entry.label;
     if (step) li.classList.add(`pagination-${step}`);
+    if (isStatus(entry)) {
+      li.classList.add('pagination-status');
+      el.setAttribute('aria-live', 'polite');
+    }
     if (i === currentIndex) {
       el.setAttribute('aria-current', 'page');
       li.classList.add('is-current');

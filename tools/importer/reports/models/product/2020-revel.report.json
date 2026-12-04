@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/2020-revel",
+  "path": "models/product/2020-revel",
+  "timestamp": "2026-12-03T17:53:37.337Z",
+  "title": "Winnebago Revel | Class B | Diesel Camper Van",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/discover/factory-tours-towables",
+  "path": "discover/factory-tours-towables",
+  "timestamp": "2026-12-04T04:40:51.440Z",
+  "title": "Factory Tours - Towables - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "embed-media"
+  ],
+  "importScript": "94644fe54025"
+}
