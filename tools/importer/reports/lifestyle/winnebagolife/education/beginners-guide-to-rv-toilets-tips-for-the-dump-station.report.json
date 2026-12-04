@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/beginners-guide-to-rv-toilets-tips-for-the-dump-station",
+  "path": "lifestyle/winnebagolife/education/beginners-guide-to-rv-toilets-tips-for-the-dump-station",
+  "timestamp": "2026-12-04T04:46:24.500Z",
+  "title": "Beginner Guide to RV Toilets & Dump Station Tips - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

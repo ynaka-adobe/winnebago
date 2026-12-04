@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/specifications?ProductID=PROD770",
+  "path": "models/product/specifications-prod770",
+  "timestamp": "2026-12-03T09:45:38.238Z",
+  "title": "",
+  "template": "product-detail",
+  "blocks": [
+    "table-comparison"
+  ],
+  "importScript": "2bc2e4604629"
+}

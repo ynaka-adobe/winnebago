@@ -49,7 +49,15 @@ export default function parse(element, ctx) {
     .filter((a) => !a.closest('[aria-hidden="true"]') || linkLabel(a));
 
   anchors.forEach((a) => {
-    const rawHref = a.getAttribute('href') || '';
+    let rawHref = a.getAttribute('href') || '';
+    // Model-page sticky menu (a.sticky-button): script-only buttons that scroll to a section
+    // (data-target-selector=".gallery-elastic") become same-page #anchors named after the label;
+    // the block resolves them to the matching section. The brochure pop-up button has no target.
+    // Other instances (tab blocks, link rows) keep their real hrefs.
+    if (/^javascript:/i.test(rawHref) && a.getAttribute('data-target-selector')) {
+      const slug = linkLabel(a).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      if (slug) rawHref = `#${slug}`;
+    }
     if (!rawHref || /^(javascript:|mailto:|tel:)/i.test(rawHref)) return;
     const label = linkLabel(a);
     if (!label) return;

@@ -10,7 +10,9 @@ Single block table. Content: links in cells, rows or a list; current page = matc
 
 ## Supported variations
 
-No variations.
+| Variation | Option class |
+| --- | --- |
+| Alt | `alt` |
 
 ## Universal Editor fields
 

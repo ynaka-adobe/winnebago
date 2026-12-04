@@ -14,6 +14,7 @@ Single block table. Content: one row, two cells: media cell (image, optionally w
 | --- | --- |
 | Image | `image` |
 | Wide Image | `wide-image` |
+| Narrow Image | `narrow-image` |
 
 ## Universal Editor fields
 

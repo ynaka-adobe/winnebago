@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/close-to-home-adventure",
+  "path": "lifestyle/winnebagolife/travel/close-to-home-adventure",
+  "timestamp": "2026-12-04T04:39:57.767Z",
+  "title": "Close to Home Adventure - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

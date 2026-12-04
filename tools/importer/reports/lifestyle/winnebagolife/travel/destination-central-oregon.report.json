@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/destination-central-oregon",
+  "path": "lifestyle/winnebagolife/travel/destination-central-oregon",
+  "timestamp": "2026-12-04T04:40:26.170Z",
+  "title": "Destination: Central Oregon - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

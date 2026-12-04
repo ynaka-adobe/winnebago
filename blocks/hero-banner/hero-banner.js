@@ -13,6 +13,11 @@
  * picture after the background row) and the homepage headline hero (title +
  * subtitle + CTA, no inline artwork). The latter gets `hero-banner-headline`
  * so its left-aligned layout is styled without touching the centred one.
+ *
+ * Options grey, dark-grey, slim and centered are CSS-only branches. A banner with
+ * no option and no inline artwork (logo) is a plain photo hero and gets
+ * `hero-banner-photo` (plus `hero-banner-image-only` when it carries no text), so
+ * the plain logo-statement layout is left untouched.
  */
 
 const VIDEO_RE = /\.mp4(\?|$)|youtube\.com|youtu\.be|vimeo\.com/i;
@@ -118,8 +123,19 @@ function markHeadlineLayout(block) {
   if (!hasInlineArtwork && hasCta && hasHeading) block.classList.add('hero-banner-headline');
 }
 
+const LAYOUT_OPTIONS = ['dark', 'dark-2', 'dark-grey-2', 'grey', 'dark-grey', 'slim', 'centered'];
+
+function markPhotoLayout(block) {
+  if (LAYOUT_OPTIONS.some((option) => block.classList.contains(option))) return;
+  const rows = [...block.children];
+  if (rows.slice(1).some((row) => row.querySelector('picture'))) return;
+  block.classList.add('hero-banner-photo');
+  if (!block.textContent.trim()) block.classList.add('hero-banner-image-only');
+}
+
 export default function decorate(block) {
   markHeadlineLayout(block);
+  markPhotoLayout(block);
   const videoLink = [...block.querySelectorAll('a[href]')].find((a) => VIDEO_RE.test(a.href));
   if (!videoLink) return;
 

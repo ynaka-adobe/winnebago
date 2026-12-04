@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van/travato/2026-59k",
+  "path": "models/product/motorhomes/camper-van/travato/2026-59k",
+  "timestamp": "2026-12-03T18:12:49.440Z",
+  "title": "Winnebago Travato | Class B RV | Camper Van",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search",
+    "tabs-specs",
+    "columns-media"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

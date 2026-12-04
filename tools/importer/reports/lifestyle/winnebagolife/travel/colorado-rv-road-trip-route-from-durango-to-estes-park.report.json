@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/colorado-rv-road-trip-route-from-durango-to-estes-park",
+  "path": "lifestyle/winnebagolife/travel/colorado-rv-road-trip-route-from-durango-to-estes-park",
+  "timestamp": "2026-12-04T04:40:00.616Z",
+  "title": "Colorado RV Road Trip Route from Durango to Estes Park - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

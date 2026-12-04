@@ -29,6 +29,14 @@ function cleanText(el) {
 }
 
 function findSlides(element) {
+  // One row per slide (image | heading + text). The slider track's own children are the
+  // slides: a slide can miss the .news-slide class (Elora/Resa "Truma Gold Certification").
+  const track = element.querySelector('[class*="news-slider-"]');
+  if (track) {
+    const children = Array.from(track.children)
+      .filter((el) => el.querySelector('img, h1, h2, h3, h4, h5, h6, p'));
+    if (children.length) return children;
+  }
   const selectors = [
     '.news-slide',
     '.swiper-slide:not(.swiper-slide-duplicate)',

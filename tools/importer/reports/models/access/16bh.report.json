@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/16bh",
+  "path": "models/access/16bh",
+  "timestamp": "2026-12-04T04:43:52.235Z",
+  "title": "Winnebago Access 16BH Travel Trailer | Bunk House Camper",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "importScript": "94644fe54025"
+}

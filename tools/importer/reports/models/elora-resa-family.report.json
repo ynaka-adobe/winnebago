@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/elora-resa-family",
+  "path": "models/elora-resa-family",
+  "timestamp": "2026-12-04T03:59:32.748Z",
+  "title": "Winnebago Elora and Resa | Compact C-Van Class C RV",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "columns-intro",
+    "color-selector",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "fragments": [
+    "fragments/gallery/models/elora-resa-family/exterior",
+    "fragments/gallery/models/elora-resa-family/interior",
+    "fragments/gallery/models/elora-resa-family/video"
+  ],
+  "importScript": "20c229f02a2c"
+}

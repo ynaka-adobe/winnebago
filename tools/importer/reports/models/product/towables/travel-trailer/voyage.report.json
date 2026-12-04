@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/towables/travel-trailer/voyage",
+  "path": "models/product/towables/travel-trailer/voyage",
+  "timestamp": "2026-12-03T18:13:05.641Z",
+  "title": "Winnebago Voyage | Travel Trailer",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

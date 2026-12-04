@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/winnebago-backcountry-series",
+  "path": "winnebago-backcountry-series",
+  "timestamp": "2026-12-03T09:15:21.304Z",
+  "title": "Winnebago Backcountry Series | Off-Grid, Off-Road Campers",
+  "template": "article-listing",
+  "blocks": [
+    "hero-banner",
+    "section-nav",
+    "cards-product",
+    "cards-product",
+    "web-form"
+  ],
+  "importScript": "60a135a2dc68"
+}

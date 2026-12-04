@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/finding-solitude-amidst-the-sequoias",
+  "path": "lifestyle/winnebagolife/travel/finding-solitude-amidst-the-sequoias",
+  "timestamp": "2026-12-04T04:42:08.522Z",
+  "title": "Finding Solitude Amidst the Sequoias - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

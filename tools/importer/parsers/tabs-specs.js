@@ -255,7 +255,46 @@ function fallbackTab(element, document) {
   return [[label, content.length ? content : '']];
 }
 
+/**
+ * Variant `horizontal` (owners / GoLife Perks): div.tabbed-content with an
+ * h2 and ul.tabs-list > li.tabs-list--tab buttons (repeating unit li, vs.
+ * div.fdp_specifications-button-row for spec sheets); the panels are a
+ * JS-driven cart form not present in the markup. One row per button:
+ * [label | panel], the panel being the button's aria-label description
+ * (falls back to the label so the mandatory tab content cell is never
+ * empty). The h2 is kept as default content right before the block.
+ */
+function buttonTabs(element, document) {
+  const cells = [];
+  element.querySelectorAll('.tabs-list > li, .tabs-list--tab').forEach((tab, i, all) => {
+    if (Array.prototype.indexOf.call(all, tab) !== i) return;
+    const btn = tab.querySelector('button, a') || tab;
+    const label = cleanText(btn);
+    if (!label) return;
+    const panel = document.createElement('p');
+    panel.textContent = ((btn.getAttribute && btn.getAttribute('aria-label')) || '').trim() || label;
+    cells.push([label, panel]);
+  });
+  return cells;
+}
+
 export default function parse(element, { document }) {
+  const tabbed = element.matches('.tabbed-content') ? element : element.querySelector('.tabbed-content');
+  if (tabbed && !element.querySelector('.fdp__specifications-container')) {
+    const cells = buttonTabs(tabbed, document);
+    if (cells.length) {
+      const heading = tabbed.querySelector('.tabbed-content-tabs > h1, .tabbed-content-tabs > h2, .tabbed-content-tabs > h3');
+      if (heading && cleanText(heading)) {
+        const h = document.createElement(heading.tagName.toLowerCase());
+        h.textContent = cleanText(heading);
+        element.before(h);
+      }
+      const block = WebImporter.Blocks.createBlock(document, { name: 'tabs-specs (horizontal)', cells });
+      element.replaceWith(block);
+      return;
+    }
+  }
+
   const container = element.matches('.fdp__specifications-container')
     ? element
     : element.querySelector('.fdp__specifications-container');

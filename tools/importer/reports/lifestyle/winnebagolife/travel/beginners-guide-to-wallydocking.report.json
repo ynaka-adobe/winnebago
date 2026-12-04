@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/beginners-guide-to-wallydocking",
+  "path": "lifestyle/winnebagolife/travel/beginners-guide-to-wallydocking",
+  "timestamp": "2026-12-04T04:38:52.424Z",
+  "title": "Beginner's Guide to Wallydocking - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

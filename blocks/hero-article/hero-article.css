@@ -63,3 +63,27 @@ main > .section > .hero-article-wrapper {
     padding: 64px 32px;
   }
 }
+
+/* option: image-blue - article header: navy byline / date sticker above an uppercase title */
+.hero-article.image-blue {
+  height: auto;
+  min-height: 350px;
+}
+
+.hero-article.image-blue .hero-article-content :is(h1, h2) {
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.hero-article.image-blue .hero-article-content p.hero-article-tag {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  background-color: var(--brand-navy);
+  color: rgb(255 255 255);
+}
+
+.hero-article.image-blue .hero-article-content p.hero-article-tag a:any-link {
+  color: inherit;
+  text-decoration: none;
+}

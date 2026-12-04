@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van/2023-solis-pocket",
+  "path": "models/product/motorhomes/camper-van/2023-solis-pocket",
+  "timestamp": "2026-12-03T18:17:05.008Z",
+  "title": "Winnebago Solis Pocket Camper Van | Made for the Van Life",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

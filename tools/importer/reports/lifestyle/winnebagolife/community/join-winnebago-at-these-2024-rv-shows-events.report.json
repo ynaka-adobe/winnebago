@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/join-winnebago-at-these-2024-rv-shows-events",
+  "path": "lifestyle/winnebagolife/community/join-winnebago-at-these-2024-rv-shows-events",
+  "timestamp": "2026-12-04T04:44:08.855Z",
+  "title": "Join Winnebago at these 2024 RV Shows & Events",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

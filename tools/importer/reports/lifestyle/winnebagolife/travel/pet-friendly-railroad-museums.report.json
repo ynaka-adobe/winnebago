@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/pet-friendly-railroad-museums",
+  "path": "lifestyle/winnebagolife/travel/pet-friendly-railroad-museums",
+  "timestamp": "2026-12-04T04:46:35.009Z",
+  "title": "Pet-Friendly Railroad Museums - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

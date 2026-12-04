@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/return-to-the-white-river",
+  "path": "lifestyle/winnebagolife/travel/return-to-the-white-river",
+  "timestamp": "2026-12-04T04:47:12.753Z",
+  "title": "Return to the White River - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

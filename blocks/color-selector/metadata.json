@@ -1,0 +1,66 @@
+{
+  "variantName": "color-selector",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T02:07:25.297Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": ""
+  },
+  "contentPattern": {
+    "structure": "one row per colour: [swatch image] [colour name] [model image in that colour]; a row with one image uses it as the model image",
+    "buttonCount": 0,
+    "imageCount": 2,
+    "hasDescription": false,
+    "notes": "swatch buttons (aria-pressed) switch the model image and colour name; a single colour renders without swatches"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_c4b3bb09f774",
+    "v_c4b3bb09f774-1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/access",
+      "/accessibility",
+      "/models/access",
+      "/models/adventurer",
+      "/models/arka",
+      "/models/elora-resa-family",
+      "/models/product/motorhomes/camper-van/revel",
+      "/models/product/motorhomes/camper-van/solis",
+      "/models/product/motorhomes/camper-van/solis-pocket",
+      "/models/product/motorhomes/class-c/navion",
+      "/models/product/motorhomes/class-c/navion-24t",
+      "/models/product/motorhomes/class-c/sunflyer",
+      "/models/product/motorhomes/class-c/view",
+      "/models/product/motorhomes/class-c/view-24t",
+      "/models/product/towables/travel-trailer/access",
+      "/models/revel-series/revel",
+      "/models/revel-series/revel-sport",
+      "/models/solis-series/solis",
+      "/models/solis-series/solis-pocket",
+      "/models/sunflyer-suncruiser-family"
+    ],
+    "reuseCount": 30,
+    "lastUsed": "2026-12-04T02:07:25.297Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "exterior paint / colour pickers on model pages"
+    ],
+    "notSuitableFor": [
+      "interior decor pickers with material swatches (use decor-selector)",
+      "plain image galleries"
+    ]
+  },
+  "updated": "2026-12-04T02:07:25.621Z"
+}

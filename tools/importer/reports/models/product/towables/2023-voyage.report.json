@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/towables/2023-voyage",
+  "path": "models/product/towables/2023-voyage",
+  "timestamp": "2026-12-03T18:17:37.444Z",
+  "title": "Winnebago Voyage | Travel Trailer",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

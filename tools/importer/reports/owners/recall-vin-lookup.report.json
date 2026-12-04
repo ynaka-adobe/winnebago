@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/recall-vin-lookup",
+  "path": "owners/recall-vin-lookup",
+  "timestamp": "2026-12-04T04:12:04.433Z",
+  "title": "Recall VIN Lookup - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "vin-lookup"
+  ],
+  "importScript": "20c229f02a2c"
+}

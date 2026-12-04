@@ -18,11 +18,18 @@
   "contentPattern": {
     "structure": "links in cells, rows or a list; current page = matching URL, bold or unlinked entry; prev/next detected by label",
     "buttonCount": 0,
-    "imageCount": 0
+    "imageCount": 0,
+    "notes": "alt: compact pager - optional Previous link, a 'Page N of M' plain-text status, Next link; Previous/Next pointing at the current page render disabled"
   },
-  "options": [],
+  "options": [
+    {
+      "class": "alt",
+      "label": "Alt"
+    }
+  ],
   "memberVariantIds": [
-    "v_0253fdcea85d"
+    "v_0253fdcea85d",
+    "v_b233074afc22"
   ],
   "usage": {
     "pagesUsing": [
@@ -49,5 +56,6 @@
       "in-page tab panels (use tabs)",
       "site navigation menus"
     ]
-  }
+  },
+  "updated": "2026-12-04T02:02:23.270Z"
 }

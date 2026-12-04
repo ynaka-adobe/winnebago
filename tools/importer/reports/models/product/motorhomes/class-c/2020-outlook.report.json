@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/2020-outlook",
+  "path": "models/product/motorhomes/class-c/2020-outlook",
+  "timestamp": "2026-12-03T17:54:18.044Z",
+  "title": "Winnebago Outlook | Class C | Gas Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

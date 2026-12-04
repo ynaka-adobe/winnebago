@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/brand-partners/adventure-wagon",
+  "path": "brand-partners/adventure-wagon",
+  "timestamp": "2026-12-03T09:21:26.290Z",
+  "title": "Adventure Wagon - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "hero-article"
+  ],
+  "importScript": "2bc2e4604629"
+}

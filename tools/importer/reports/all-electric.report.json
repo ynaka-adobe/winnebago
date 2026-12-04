@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/all-electric",
+  "path": "all-electric",
+  "timestamp": "2026-12-04T03:55:52.475Z",
+  "title": "Winnebago eRV2 All-Electric RV | EV Motorhome Camper Van",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "hero-banner",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "embed-media",
+    "embed-media",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature"
+  ],
+  "importScript": "20c229f02a2c"
+}

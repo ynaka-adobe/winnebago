@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/hiking-with-kayaks-in-alaska",
+  "path": "lifestyle/winnebagolife/travel/hiking-with-kayaks-in-alaska",
+  "timestamp": "2026-12-04T04:44:26.002Z",
+  "title": "Hiking with Kayaks in Alaska - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -102,3 +102,19 @@
 .pagination .pagination-next .pagination-link::before {
   transform: translate(-70%, -50%) rotate(135deg);
 }
+
+/* option: alt - compact pager: "Page N of M" status text between the chevrons */
+.pagination.alt .pagination-list {
+  gap: 4px;
+}
+
+.pagination.alt .pagination-status .pagination-link {
+  padding: 4px 0;
+  border: 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+  text-decoration: none;
+}

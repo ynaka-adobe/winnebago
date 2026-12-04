@@ -278,3 +278,68 @@ main .columns-media.image a.button:focus {
     line-height: 33.6px;
   }
 }
+
+/* option: narrow-image - small contained image (partner logo) beside left-aligned copy */
+.columns-media.narrow-image {
+  padding: 40px 0;
+}
+
+.columns-media.narrow-image .columns-media-img-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+.columns-media.narrow-image .columns-media-img-col img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.columns-media.narrow-image > div > .columns-media-content-col {
+  align-items: flex-start;
+  padding: 24px;
+  text-align: start;
+}
+
+/* wide-image feature (content cell has a CTA link): left-aligned heading, copy, text-link CTA */
+.columns-media.wide-image.columns-media-feature .columns-media-img-col img {
+  border-radius: 8px;
+}
+
+.columns-media.wide-image.columns-media-feature .columns-media-content-col :is(h2, h3, h4),
+.columns-media.wide-image.columns-media-feature .columns-media-content-col p {
+  color: var(--text-color);
+  text-align: start;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+@media (width >= 900px) {
+  .columns-media.narrow-image > div {
+    align-items: center;
+    gap: 40px;
+  }
+
+  .columns-media.narrow-image > div > .columns-media-img-col {
+    flex: 0 0 30%;
+  }
+
+  .columns-media.narrow-image > div > .columns-media-content-col {
+    flex: 1 1 70%;
+    padding: 0 24px 0 0;
+  }
+
+  .columns-media.wide-image.columns-media-feature > div {
+    align-items: center;
+    gap: 20px;
+  }
+
+  .columns-media.wide-image.columns-media-feature .columns-media-content-col p {
+    margin: 0 0 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}

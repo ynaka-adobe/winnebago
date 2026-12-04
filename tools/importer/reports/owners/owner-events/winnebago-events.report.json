@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-events/winnebago-events",
+  "path": "owners/owner-events/winnebago-events",
+  "timestamp": "2026-12-03T09:23:57.132Z",
+  "title": "Winnebago Events",
+  "template": "article-listing",
+  "blocks": [
+    "article-filter",
+    "cards-article"
+  ],
+  "importScript": "60a135a2dc68"
+}

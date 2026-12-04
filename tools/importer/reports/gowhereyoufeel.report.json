@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/gowhereyoufeel",
+  "path": "gowhereyoufeel",
+  "timestamp": "2026-12-03T09:16:18.635Z",
+  "title": "Go Where You Feel - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "hero-banner",
+    "model-filters"
+  ],
+  "importScript": "2bc2e4604629"
+}

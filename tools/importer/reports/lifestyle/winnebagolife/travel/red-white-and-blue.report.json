@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/red-white-and-blue",
+  "path": "lifestyle/winnebagolife/travel/red-white-and-blue",
+  "timestamp": "2026-12-04T04:47:08.921Z",
+  "title": "Red, White, and Blue - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -15,6 +15,7 @@ Single block table. Content: per card row: image cell | body cell (date paragrap
 | Blue Dark | `blue-dark` |
 | Dark | `dark` |
 | No Image | `no-image` |
+| Image Dark | `image-dark` |
 
 ## Universal Editor fields
 

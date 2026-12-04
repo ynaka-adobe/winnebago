@@ -28,8 +28,55 @@ function cleanText(el) {
   return (el && el.textContent ? el.textContent : '').replace(/\s+/g, ' ').trim();
 }
 
-export default function parse(element, { document }) {
+/**
+ * Variant `alt` (video library): .video-library__pagination /
+ * .video-pagination-container - JS pager with button#video-page__prev,
+ * "Page <span>N</span> of <span>M</span>" and button#video-page__next (no
+ * hrefs). Rows: Previous | "Page N of M" status | Next. Prev/next point at
+ * ?Page=N-1 / ?Page=N+1 (clamped); the block disables the one equal to the
+ * current page (from the status text).
+ */
+function compactPager(element, document) {
+  const box = element.matches('.video-pagination-container') ? element
+    : (element.querySelector('.video-pagination-container') || element);
+  const clone = box.cloneNode(true);
+  clone.querySelectorAll('button, .u-sr-only, script').forEach((n) => n.remove());
+  const m = cleanText(clone).match(/page\s+(\d+)\s+of\s+(\d+)/i);
+  if (!m) return null;
+  const cur = parseInt(m[1], 10);
+  const total = parseInt(m[2], 10);
+  const link = (label, page) => {
+    const a = document.createElement('a');
+    a.href = `?Page=${page}`;
+    a.textContent = label;
+    return a;
+  };
   const cells = [];
+  if (box.querySelector('[id$="__prev"], button[class*="prev"]')) cells.push([link('Previous', Math.max(1, cur - 1))]);
+  cells.push([`Page ${cur} of ${total}`]);
+  if (box.querySelector('[id$="__next"], button[class*="next"]')) cells.push([link('Next', Math.min(total, cur + 1))]);
+  return cells;
+}
+
+export default function parse(element, { document }) {
+  if (element.matches('.video-library__pagination, .video-pagination-container')
+    || element.querySelector('.video-pagination-container')) {
+    const altCells = compactPager(element, document);
+    if (altCells) {
+      const block = WebImporter.Blocks.createBlock(document, { name: 'pagination (alt)', cells: altCells });
+      element.replaceWith(block);
+      return;
+    }
+  }
+
+  const cells = [];
+  // labeled segments without links (div.tabs__list > label "Motorhomes | Towables"
+  // toggling in-page groups): one unlinked text entry per label
+  if (!element.querySelector('li, a[href]')) {
+    element.querySelectorAll('label.tabs__label, .tabs__list > label').forEach((l) => {
+      if (cleanText(l)) cells.push([cleanText(l)]);
+    });
+  }
   let items = Array.from(element.querySelectorAll('li'));
   if (!items.length) items = Array.from(element.querySelectorAll('a[href], .pager__num--current'));
 

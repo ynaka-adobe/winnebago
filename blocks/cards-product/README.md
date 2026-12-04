@@ -14,6 +14,7 @@ Single block table. Content: per card row: image cell | body cell (optional eyeb
 | --- | --- |
 | Alt | `alt` |
 | Light | `light` |
+| Red | `red` |
 
 ## Universal Editor fields
 

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/camper-van",
+  "path": "models/camper-van",
+  "timestamp": "2026-12-03T09:58:33.510Z",
+  "title": "Camper Van - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product"
+  ],
+  "importScript": "59ff21628ab1"
+}

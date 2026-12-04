@@ -20,7 +20,7 @@
     "buttonCount": 1,
     "imageCount": 1,
     "hasDescription": false,
-    "notes": "no-image cards carry only title, optional short summary, Read More and print links"
+    "notes": "no-image cards carry only title, optional short summary, Read More and print links; image-dark: video listing; the date and view-count paragraphs (e.g. 'August 15, 2024', '451 views') sit beside the title heading, description paragraph below, no Read More"
   },
   "options": [
     {
@@ -34,13 +34,18 @@
     {
       "class": "no-image",
       "label": "No Image"
+    },
+    {
+      "class": "image-dark",
+      "label": "Image Dark"
     }
   ],
   "memberVariantIds": [
     "v_ba1d0a86a752",
     "v_ba1d0a86a752-1",
     "v_ba1d0a86a752-2",
-    "v_ba1d0a86a752-3"
+    "v_ba1d0a86a752-3",
+    "v_c79e40a899dc"
   ],
   "usage": {
     "pagesUsing": [
@@ -65,5 +70,6 @@
       "product or model cards with specs",
       "single feature promos"
     ]
-  }
+  },
+  "updated": "2026-12-04T01:54:21.212Z"
 }

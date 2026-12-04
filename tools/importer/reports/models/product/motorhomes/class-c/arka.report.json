@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/arka",
+  "path": "models/product/motorhomes/class-c/arka",
+  "timestamp": "2026-12-03T18:03:28.541Z",
+  "title": "ARKA - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search",
+    "tabs-specs"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

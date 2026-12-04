@@ -18,7 +18,8 @@
     "structure": "per card: thumbnail image + linked label",
     "buttonCount": 0,
     "imageCount": 1,
-    "hasDescription": false
+    "hasDescription": false,
+    "notes": "tall: two tall darkened photo tiles per row on desktop, each with a centred heading and one white pill CTA link"
   },
   "reuseGuidance": {
     "suitableFor": [
@@ -43,11 +44,17 @@
     {
       "class": "alt",
       "label": "Alt"
+    },
+    {
+      "class": "tall",
+      "label": "Tall"
     }
   ],
   "canonicalModel": "standalone",
   "memberVariantIds": [
     "v_28f237240291",
-    "v_aae3a61e188f-4"
-  ]
+    "v_aae3a61e188f-4",
+    "v_af2ba3762852"
+  ],
+  "updated": "2026-12-04T01:55:06.782Z"
 }

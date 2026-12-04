@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/2020-travato",
+  "path": "models/product/2020-travato",
+  "timestamp": "2026-12-03T18:07:29.250Z",
+  "title": "Winnebago Travato | Class B | Gas Camper Van",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

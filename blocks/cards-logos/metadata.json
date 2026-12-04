@@ -1,0 +1,47 @@
+{
+  "variantName": "cards-logos",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T02:07:25.297Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image"
+  },
+  "contentPattern": {
+    "structure": "one row per tile: logo image (optionally linked), optional caption cell",
+    "buttonCount": 0,
+    "imageCount": 1,
+    "hasDescription": false,
+    "notes": "3-column grid of bordered logo tiles on desktop, 2 on mobile"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_dff1f0d959ec"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/about-us/why-winnebago/product-features"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-12-04T02:07:25.297Z"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product-feature or technology badge grids",
+      "partner / brand logo walls"
+    ],
+    "notSuitableFor": [
+      "cards with headings and descriptions",
+      "photo galleries"
+    ]
+  },
+  "updated": "2026-12-04T02:07:25.495Z"
+}

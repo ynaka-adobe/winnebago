@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/exploring-the-rio-grande",
+  "path": "lifestyle/winnebagolife/travel/exploring-the-rio-grande",
+  "timestamp": "2026-12-04T04:41:46.955Z",
+  "title": "Exploring the Rio Grande - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

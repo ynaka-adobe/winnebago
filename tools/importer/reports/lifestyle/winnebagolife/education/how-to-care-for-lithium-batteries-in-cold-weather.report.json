@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/how-to-care-for-lithium-batteries-in-cold-weather",
+  "path": "lifestyle/winnebagolife/education/how-to-care-for-lithium-batteries-in-cold-weather",
+  "timestamp": "2026-12-04T04:47:30.830Z",
+  "title": "How to Care for Lithium Batteries in Cold Weather - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/towables/travel-trailer/2025-access",
+  "path": "models/product/towables/travel-trailer/2025-access",
+  "timestamp": "2026-12-03T17:53:52.306Z",
+  "title": "Winnebago Access | Travel Trailer | Camper Trailer",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

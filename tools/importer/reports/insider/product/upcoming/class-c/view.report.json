@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/insider/product/upcoming/class-c/view",
+  "path": "insider/product/upcoming/class-c/view",
+  "timestamp": "2026-12-04T04:43:18.529Z",
+  "title": "Home - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "hero-banner",
+    "cards-promo",
+    "cards-promo",
+    "cards-product",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "dealer-search"
+  ],
+  "importScript": "94644fe54025"
+}

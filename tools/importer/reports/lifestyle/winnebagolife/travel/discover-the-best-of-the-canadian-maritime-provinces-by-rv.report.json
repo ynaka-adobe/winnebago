@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/discover-the-best-of-the-canadian-maritime-provinces-by-rv",
+  "path": "lifestyle/winnebagolife/travel/discover-the-best-of-the-canadian-maritime-provinces-by-rv",
+  "timestamp": "2026-12-04T04:40:29.721Z",
+  "title": "Discover the Best of the Canadian Maritimes by RV! - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

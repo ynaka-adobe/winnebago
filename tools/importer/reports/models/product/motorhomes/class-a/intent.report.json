@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-a/intent",
+  "path": "models/product/motorhomes/class-a/intent",
+  "timestamp": "2026-12-03T18:04:06.209Z",
+  "title": "Winnebago Intent | Class A Gas Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

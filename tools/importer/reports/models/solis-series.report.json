@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/solis-series",
+  "path": "models/solis-series",
+  "timestamp": "2026-12-04T04:03:58.313Z",
+  "title": "Winnebago Solis Series | Versatile Class B Camper Vans",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "dealer-search",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "carousel-feature",
+    "hero-article"
+  ],
+  "fragments": [
+    "fragments/gallery/models/solis-series/exterior",
+    "fragments/gallery/models/solis-series/interior"
+  ],
+  "importScript": "20c229f02a2c"
+}

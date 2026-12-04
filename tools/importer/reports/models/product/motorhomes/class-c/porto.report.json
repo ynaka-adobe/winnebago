@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/porto",
+  "path": "models/product/motorhomes/class-c/porto",
+  "timestamp": "2026-12-03T18:17:25.177Z",
+  "title": "Winnebago Porto | Class C | Gas Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

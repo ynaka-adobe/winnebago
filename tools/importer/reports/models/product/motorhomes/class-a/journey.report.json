@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-a/journey",
+  "path": "models/product/motorhomes/class-a/journey",
+  "timestamp": "2026-12-03T17:54:47.259Z",
+  "title": "Winnebago Journey | Class A Diesel Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/ekko-sprinter",
+  "path": "models/product/motorhomes/class-c/ekko-sprinter",
+  "timestamp": "2026-12-03T18:11:52.147Z",
+  "title": "Winnebago EKKO Sprinter | Off-Grid Class C RV Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

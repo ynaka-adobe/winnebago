@@ -11,7 +11,15 @@
  *  - Download Brochure -> /brochure-request (the site's brochure form page)
  *  - Get Quote (opens a JS modal on the source) -> /shopping-tools/locate-a-dealer
  * Variant 'wide-image' (wide photo + red heading + short statement) is used for the
- * homepage Innovation / Service / Quality / Belonging paragraphs.
+ * homepage Innovation / Service / Quality / Belonging paragraphs (div.paragraph-enhanced),
+ * and for the brand-partners image-left features (div.wit-feature: col-7 photo, col-5
+ * heading + text + "Learn More" link, rendered as the wide-image feature panel).
+ * Variant 'narrow-image' (small contained partner logo beside left-aligned copy) is used for
+ * the owners / GoLife perks partner paragraphs: a plain div.paragraph-container (no
+ * paragraph-enhanced) with a logo above a #ParagraphText_* heading + text.
+ * Plain 'columns-media' (photo beside text, no option) is used for the video-library
+ * promo (section.paragraphContainerDesignLayout3: two 6-col halves, photo | heading,
+ * text, CTA).
  */
 const ORIGIN = 'https://www.winnebago.com';
 const BUTTON_TARGETS = [
@@ -58,7 +66,12 @@ export default function parse(element, { document }) {
     .filter((i) => !textRoot.contains(i) || mediaRoot === element);
   // adventure CTA: page-specific product shot preferred over the shared stock backdrop
   const primary = mediaRoot.querySelector('.fdp__adventure-cta-product img[src]') || imgs[0];
-  if (primary) media.push(makeImg(primary, document));
+  if (primary) {
+    const img = makeImg(primary, document);
+    // CMS alts like " - Learn More About NPF" lead with a dash
+    img.alt = img.alt.replace(/^-\s*/, '');
+    media.push(img);
+  }
   const video = Array.from(element.querySelectorAll('a[href], iframe[src], video source[src], video[src]'))
     .map((n) => n.getAttribute('href') || n.getAttribute('src'))
     .find((u) => u && VIDEO_RE.test(u));
@@ -73,7 +86,12 @@ export default function parse(element, { document }) {
 
   // content cell
   const content = [];
-  const contentEls = Array.from(textRoot.querySelectorAll('h1, h2, h3, h4, h5, h6, p, ul, ol'))
+  // text-only divs (brand-partners write the copy as <div>text</div>) count as paragraphs
+  const isTextDiv = (el) => el.tagName === 'DIV'
+    && Array.from(el.childNodes).some((n) => n.nodeType === 3 && n.textContent.trim())
+    && !el.querySelector('div, p, ul, ol, h1, h2, h3, h4, h5, h6, img, a.btn');
+  const contentEls = Array.from(textRoot.querySelectorAll('h1, h2, h3, h4, h5, h6, p, ul, ol, div'))
+    .filter((el) => el.tagName !== 'DIV' || isTextDiv(el))
     .filter((el) => !(mediaRoot !== element && mediaRoot.contains(el)))
     .filter((el) => !(el.parentElement && el.parentElement.closest('p, ul, ol')));
   contentEls.forEach((el) => {
@@ -84,7 +102,12 @@ export default function parse(element, { document }) {
       content.push(h);
       return;
     }
-    const n = el.cloneNode(true);
+    let n = el.cloneNode(true);
+    if (n.tagName === 'DIV') {
+      const p = document.createElement('p');
+      p.innerHTML = n.innerHTML;
+      n = p;
+    }
     n.removeAttribute('class');
     n.removeAttribute('style');
     n.querySelectorAll('a[href]').forEach((a) => { a.href = absUrl(a.getAttribute('href')); });
@@ -118,10 +141,20 @@ export default function parse(element, { document }) {
   const cells = [[media.length ? media : '', content.length ? content : '']];
   // homepage brand statements (Innovation / Service / Quality / Belonging): a wide photo above a
   // CMS text paragraph (#ParagraphText_*) with a red heading -> 'wide-image'
-  const isWideImage = !isAdventureCta && !video
-    && !!element.querySelector('[id^="ParagraphText_"] :is(h1, h2, h3, h4, h5, h6)');
+  const hasCmsHeading = !!element.querySelector('[id^="ParagraphText_"] :is(h1, h2, h3, h4, h5, h6)');
+  const isFeature = !!element.querySelector('.paragraph-container__image-container')
+    && !!element.querySelector('[class*="paragraph-container__text--image"]');
+  const isHalves = element.matches('.paragraphContainerDesignLayout3')
+    || !!element.querySelector('section.paragraphContainerDesignLayout3');
+  // a plain paragraph-container (not .paragraph-enhanced) with a logo above the CMS text
+  const isNarrow = !isAdventureCta && !video && hasCmsHeading && !isHalves && !isFeature
+    && element.matches('div.paragraph-container') && !element.matches('.paragraph-enhanced')
+    && !element.querySelector('.paragraph-enhanced');
+  const isWideImage = !isAdventureCta && !video && !isHalves && !isNarrow && (hasCmsHeading || isFeature);
   let name = isAdventureCta || !video ? 'columns-media (image)' : 'columns-media';
   if (isWideImage) name = 'columns-media (wide-image)';
+  else if (isNarrow) name = 'columns-media (narrow-image)';
+  else if (isHalves && !isAdventureCta) name = 'columns-media';
   const block = WebImporter.Blocks.createBlock(document, { name, cells });
   element.replaceWith(block);
 }

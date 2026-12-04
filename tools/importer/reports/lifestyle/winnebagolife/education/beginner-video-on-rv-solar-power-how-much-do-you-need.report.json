@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/education/beginner-video-on-rv-solar-power-how-much-do-you-need",
+  "path": "lifestyle/winnebagolife/education/beginner-video-on-rv-solar-power-how-much-do-you-need",
+  "timestamp": "2026-12-04T04:46:17.688Z",
+  "title": "Beginner Video on RV Solar Power - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

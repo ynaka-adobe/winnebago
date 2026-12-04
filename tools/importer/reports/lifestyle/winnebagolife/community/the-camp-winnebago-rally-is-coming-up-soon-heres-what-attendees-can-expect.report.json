@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/the-camp-winnebago-rally-is-coming-up-soon-heres-what-attendees-can-expect",
+  "path": "lifestyle/winnebagolife/community/the-camp-winnebago-rally-is-coming-up-soon-heres-what-attendees-can-expect",
+  "timestamp": "2026-12-04T04:44:32.602Z",
+  "title": "What to Expect at the Camp Winnebago Rally",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

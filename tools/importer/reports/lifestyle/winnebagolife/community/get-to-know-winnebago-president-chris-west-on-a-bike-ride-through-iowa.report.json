@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/get-to-know-winnebago-president-chris-west-on-a-bike-ride-through-iowa",
+  "path": "lifestyle/winnebagolife/community/get-to-know-winnebago-president-chris-west-on-a-bike-ride-through-iowa",
+  "timestamp": "2026-12-04T04:43:41.059Z",
+  "title": "Get to Know Winnebago President Chris West",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

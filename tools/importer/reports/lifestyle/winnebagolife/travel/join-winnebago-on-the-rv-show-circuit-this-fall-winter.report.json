@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/join-winnebago-on-the-rv-show-circuit-this-fall-winter",
+  "path": "lifestyle/winnebagolife/travel/join-winnebago-on-the-rv-show-circuit-this-fall-winter",
+  "timestamp": "2026-12-04T04:45:12.120Z",
+  "title": "Join Winnebago on the RV Show Circuit",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

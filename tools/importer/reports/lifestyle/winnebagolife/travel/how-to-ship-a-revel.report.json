@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/how-to-ship-a-revel",
+  "path": "lifestyle/winnebagolife/travel/how-to-ship-a-revel",
+  "timestamp": "2026-12-04T04:44:47.661Z",
+  "title": "How to Ship a Revel - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

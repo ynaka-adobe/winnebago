@@ -14,7 +14,8 @@
  */
 
 // Page chrome sections removed by the cleanup transformer: no break needed.
-const CHROME_SECTION_IDS = new Set(['page-utilities', 'order-context']);
+// form-error-holder (body > #auraErrorMessage, content-page) is an empty Salesforce holder.
+const CHROME_SECTION_IDS = new Set(['page-utilities', 'order-context', 'form-error-holder']);
 const MARKER = 'data-excat-section-id';
 const FIRST_MARKER = 'data-excat-first-section';
 

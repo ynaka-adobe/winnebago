@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/16rb",
+  "path": "models/access/16rb",
+  "timestamp": "2026-12-04T04:44:47.177Z",
+  "title": "Winnebago Access 16RB Travel Trailer | Rear Bath Camper",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "importScript": "94644fe54025"
+}

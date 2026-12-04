@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/towables/travel-trailer",
+  "path": "models/towables/travel-trailer",
+  "timestamp": "2026-12-03T09:53:11.000Z",
+  "title": "Travel Trailer - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product"
+  ],
+  "importScript": "2bc2e4604629"
+}

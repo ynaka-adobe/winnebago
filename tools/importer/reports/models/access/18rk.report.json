@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/18rk",
+  "path": "models/access/18rk",
+  "timestamp": "2026-12-04T04:46:36.422Z",
+  "title": "Access 18RK Travel Trailer | Camping Trailers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "media-tabs",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs"
+  ],
+  "fragments": [
+    "fragments/gallery/models/access/18rk/interior",
+    "fragments/gallery/models/access/18rk/exterior"
+  ],
+  "importScript": "94644fe54025"
+}

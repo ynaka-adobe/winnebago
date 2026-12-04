@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/rv-more-for-less-with-winnebagos-golife-perks-program",
+  "path": "lifestyle/winnebagolife/community/rv-more-for-less-with-winnebagos-golife-perks-program",
+  "timestamp": "2026-12-04T04:44:21.565Z",
+  "title": "RV More for Less with Winnebago’s GoLife Perks Program",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

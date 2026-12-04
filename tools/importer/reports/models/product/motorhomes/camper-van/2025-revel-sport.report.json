@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van/2025-revel-sport",
+  "path": "models/product/motorhomes/camper-van/2025-revel-sport",
+  "timestamp": "2026-12-03T17:52:56.467Z",
+  "title": "Winnebago Revel Sport RV | Class B Camper Van",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

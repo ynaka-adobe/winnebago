@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/class-a",
+  "path": "models/class-a",
+  "timestamp": "2026-12-03T09:57:41.183Z",
+  "title": "Class A - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product"
+  ],
+  "importScript": "59ff21628ab1"
+}

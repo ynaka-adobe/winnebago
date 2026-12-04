@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/discover/factory-tours-motorhome",
+  "path": "discover/factory-tours-motorhome",
+  "timestamp": "2026-12-04T04:39:10.607Z",
+  "title": "Factory Tours - Motorhome - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "embed-media"
+  ],
+  "importScript": "94644fe54025"
+}

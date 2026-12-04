@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/accessibility-enhanced/2023-roam",
+  "path": "models/product/motorhomes/accessibility-enhanced/2023-roam",
+  "timestamp": "2026-12-03T18:10:00.539Z",
+  "title": "Winnebago Roam | Wheelchair Accessible RV Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

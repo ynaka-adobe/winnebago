@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/old-2026-suncruiser",
+  "path": "models/product/motorhomes/class-c/old-2026-suncruiser",
+  "timestamp": "2026-12-03T17:58:01.238Z",
+  "title": "OLD 2026 Suncruiser - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

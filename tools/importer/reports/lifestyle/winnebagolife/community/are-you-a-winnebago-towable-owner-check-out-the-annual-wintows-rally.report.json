@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/are-you-a-winnebago-towable-owner-check-out-the-annual-wintows-rally",
+  "path": "lifestyle/winnebagolife/community/are-you-a-winnebago-towable-owner-check-out-the-annual-wintows-rally",
+  "timestamp": "2026-12-04T04:43:27.489Z",
+  "title": "Winnebago Towable Owner? Join the Annual WinTows Rally!",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

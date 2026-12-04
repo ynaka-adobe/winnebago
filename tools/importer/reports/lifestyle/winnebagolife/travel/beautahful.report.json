@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/beautahful",
+  "path": "lifestyle/winnebagolife/travel/beautahful",
+  "timestamp": "2026-12-04T04:38:45.196Z",
+  "title": "BeaUTAHful - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

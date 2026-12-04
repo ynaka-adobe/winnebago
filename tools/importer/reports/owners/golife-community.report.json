@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/golife-community",
+  "path": "owners/golife-community",
+  "timestamp": "2026-12-03T09:19:25.240Z",
+  "title": "GoLife Community - Winnebago",
+  "template": "article-listing",
+  "blocks": [
+    "hero-banner",
+    "section-nav",
+    "section-nav",
+    "section-nav"
+  ],
+  "importScript": "60a135a2dc68"
+}

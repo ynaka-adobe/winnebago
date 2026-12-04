@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/camp-ekko-is-back-this-summer-see-what-fun-is-in-store-for-attendees",
+  "path": "lifestyle/winnebagolife/community/camp-ekko-is-back-this-summer-see-what-fun-is-in-store-for-attendees",
+  "timestamp": "2026-12-04T04:43:32.921Z",
+  "title": "Camp EKKO is Back this Summer! See What to Expect - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

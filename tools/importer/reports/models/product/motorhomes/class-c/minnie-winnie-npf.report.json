@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-c/minnie-winnie-npf",
+  "path": "models/product/motorhomes/class-c/minnie-winnie-npf",
+  "timestamp": "2026-12-03T17:52:26.886Z",
+  "title": "Winnebago Minnie Winnie NPF | Class C RV | Gas Motorhome",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

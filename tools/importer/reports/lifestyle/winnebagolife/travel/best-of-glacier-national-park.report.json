@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/best-of-glacier-national-park",
+  "path": "lifestyle/winnebagolife/travel/best-of-glacier-national-park",
+  "timestamp": "2026-12-04T04:38:59.427Z",
+  "title": "Best of Glacier National Park - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

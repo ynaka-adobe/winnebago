@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/beginner-guide-to-rv-camping-in-national-parks",
+  "path": "lifestyle/winnebagolife/travel/beginner-guide-to-rv-camping-in-national-parks",
+  "timestamp": "2026-12-04T04:38:49.667Z",
+  "title": "Beginner Guide to RV Camping in National Parks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

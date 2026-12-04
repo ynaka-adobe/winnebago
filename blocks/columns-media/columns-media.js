@@ -5,6 +5,9 @@ import { createOptimizedPicture } from '../../scripts/aem.js';
  * Default: full-bleed 50/50 split; the media cell may hold a poster image
  * plus a video link (YouTube, Vimeo or .mp4) that plays inline on click.
  * Option `image`: contained image column + heading and link list.
+ * Option `narrow-image`: small contained image (logo) beside left-aligned copy.
+ * Option `wide-image` with a CTA link: left-aligned heading, copy and text-link CTA
+ * (marked `columns-media-feature`); without links it stays the centred statement.
  */
 
 const VIDEO_RE = /youtube\.com|youtu\.be|vimeo\.com|\.mp4(\?|$)/i;
@@ -75,6 +78,12 @@ export default function decorate(block) {
     const scope = block.closest('.section') || block.parentElement;
     const index = scope ? [...scope.querySelectorAll('.columns-media.wide-image')].indexOf(block) : 0;
     if (index % 2 === 1) block.classList.add('columns-media-reverse');
+  }
+
+  // wide-image feature: a content cell carrying a CTA link is a left-aligned feature panel
+  if (block.classList.contains('wide-image') && [...block.querySelectorAll(':scope > div > div')]
+    .some((col) => !col.querySelector('picture') && col.querySelector('a[href]'))) {
+    block.classList.add('columns-media-feature');
   }
 
   [...block.children].forEach((row) => {

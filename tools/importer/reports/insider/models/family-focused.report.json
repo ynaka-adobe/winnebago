@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/insider/models/family-focused",
+  "path": "insider/models/family-focused",
+  "timestamp": "2026-12-04T04:42:39.572Z",
+  "title": "Home - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "hero-banner",
+    "cards-promo",
+    "cards-promo",
+    "cards-product",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "dealer-search"
+  ],
+  "importScript": "94644fe54025"
+}

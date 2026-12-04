@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/access/15rb",
+  "path": "models/access/15rb",
+  "timestamp": "2026-12-04T04:42:56.409Z",
+  "title": "Access 15RB Travel Trailer | Towable Campers - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "dealer-search",
+    "section-nav",
+    "section-nav",
+    "photo-mosaic",
+    "decor-selector",
+    "tabs-specs",
+    "media-tabs"
+  ],
+  "importScript": "94644fe54025"
+}

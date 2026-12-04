@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/class-a/sunstar-npf",
+  "path": "models/product/motorhomes/class-a/sunstar-npf",
+  "timestamp": "2026-12-03T17:51:59.806Z",
+  "title": "Winnebago Sunstar NPF | New Class A Gas Motorhome, Class A RV",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

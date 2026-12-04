@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/midwest-via-travato",
+  "path": "lifestyle/winnebagolife/travel/midwest-via-travato",
+  "timestamp": "2026-12-04T04:45:51.254Z",
+  "title": "Midwest via Travato - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

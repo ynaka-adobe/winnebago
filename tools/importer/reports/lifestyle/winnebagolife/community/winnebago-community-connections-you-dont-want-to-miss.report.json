@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/community/winnebago-community-connections-you-dont-want-to-miss",
+  "path": "lifestyle/winnebagolife/community/winnebago-community-connections-you-dont-want-to-miss",
+  "timestamp": "2026-12-04T04:44:44.819Z",
+  "title": "Winnebago Community Connections",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

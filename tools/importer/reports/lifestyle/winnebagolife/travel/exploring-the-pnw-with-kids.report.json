@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/exploring-the-pnw-with-kids",
+  "path": "lifestyle/winnebagolife/travel/exploring-the-pnw-with-kids",
+  "timestamp": "2026-12-04T04:41:44.147Z",
+  "title": "Exploring the PNW with Kids - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

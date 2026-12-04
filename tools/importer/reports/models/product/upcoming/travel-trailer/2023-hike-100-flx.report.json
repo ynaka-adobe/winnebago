@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/upcoming/travel-trailer/2023-hike-100-flx",
+  "path": "models/product/upcoming/travel-trailer/2023-hike-100-flx",
+  "timestamp": "2026-12-03T18:22:53.049Z",
+  "title": "Winnebago HIKE 100 FLX | Travel Trailer",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-callouts",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "d6614ef1a5e2"
+}

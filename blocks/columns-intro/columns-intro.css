@@ -1,0 +1,127 @@
+/* columns-intro: two-column model intro (tagline | description, price, disclaimer, CTA).
+   Values from source .elastic-product-description-container (winnebago.com product pages). */
+.columns-intro {
+  padding: 40px 16px;
+}
+
+.columns-intro .columns-intro-row {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 40px;
+  text-align: center;
+}
+
+.columns-intro .columns-intro-tagline,
+.columns-intro .columns-intro-body {
+  min-width: 0;
+}
+
+/* tagline: bold 24px statement */
+.columns-intro .columns-intro-tagline :is(h1, h2, h3, h4, p) {
+  margin: 0 0 5px;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+/* body copy */
+.columns-intro .columns-intro-body p {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 30px;
+}
+
+.columns-intro .columns-intro-body sup {
+  color: rgb(61 61 61);
+  font-size: 14.7px;
+  line-height: 14.7px;
+}
+
+.columns-intro .columns-intro-body p.columns-intro-price {
+  margin: 0 0 5px;
+}
+
+.columns-intro .columns-intro-body p.columns-intro-price strong {
+  font-weight: 700;
+}
+
+.columns-intro .columns-intro-body p.columns-intro-disclaimer {
+  font-size: 12px;
+  line-height: 2.5;
+}
+
+/* CTA row: black pill, centred under the copy */
+.columns-intro .columns-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.columns-intro .columns-intro-body .columns-intro-actions p {
+  margin: 0;
+}
+
+main .columns-intro .columns-intro-actions a.button:any-link,
+main .columns-intro .columns-intro-actions a:any-link {
+  box-sizing: border-box;
+  display: inline-block;
+  max-width: 200px;
+  margin: 0;
+  border: 0;
+  border-radius: 48px;
+  padding: 15px 31px;
+  background-color: #000;
+  color: var(--background-color);
+  font-family: var(--display-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 16px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+main .columns-intro .columns-intro-actions a:any-link:hover,
+main .columns-intro .columns-intro-actions a:any-link:focus {
+  color: var(--background-color);
+}
+
+@media (width >= 481px) {
+  main .columns-intro .columns-intro-actions a.button:any-link,
+  main .columns-intro .columns-intro-actions a:any-link {
+    max-width: 280px;
+  }
+}
+
+@media (width >= 769px) {
+  main .columns-intro .columns-intro-actions a.button:any-link,
+  main .columns-intro .columns-intro-actions a:any-link {
+    max-width: 100%;
+    line-height: 20px;
+  }
+}
+
+@media (width >= 900px) {
+  .columns-intro {
+    padding: 40px;
+  }
+
+  .columns-intro .columns-intro-row {
+    flex-direction: row;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: start;
+  }
+
+  .columns-intro .columns-intro-tagline,
+  .columns-intro .columns-intro-body {
+    flex: 1 1 0;
+    margin-right: 40px;
+  }
+}

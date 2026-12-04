@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/insider/product/hike-200",
+  "path": "insider/product/hike-200",
+  "timestamp": "2026-12-04T04:42:50.120Z",
+  "title": "Home - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "hero-banner",
+    "cards-promo",
+    "cards-promo",
+    "cards-product",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "dealer-search"
+  ],
+  "importScript": "94644fe54025"
+}

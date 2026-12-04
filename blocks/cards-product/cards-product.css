@@ -269,6 +269,103 @@ main .cards-product.light .cards-product-card-promo a.button:any-link {
   font-weight: 400;
 }
 
+/* feature bullets (sentence-length list items) keep their discs */
+.cards-product .cards-product-features {
+  margin: 0 0 24px;
+  padding-left: 24px;
+  list-style: disc;
+}
+
+.cards-product .cards-product-list .cards-product-features li {
+  margin: 0 0 12px;
+  color: var(--list-item-color);
+}
+
+/* "New!" badge */
+.cards-product .cards-product-card-body p.cards-product-badge,
+.cards-product .cards-product-card-header p.cards-product-badge {
+  display: inline-block;
+  margin: 0;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* floorplan card: name (+ badge) on top, floorplan image, value-over-label stats, centred CTA */
+.cards-product .cards-product-list > li.cards-product-card-floorplan {
+  padding: 30px 24px;
+  background-color: rgb(255 255 255);
+  text-align: center;
+}
+
+.cards-product .cards-product-card-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin-bottom: 20px;
+}
+
+.cards-product .cards-product-card-header :is(h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: var(--heading-color);
+  font-family: var(--heading-font-family);
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.cards-product .cards-product-card-header p.cards-product-badge {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+.cards-product .cards-product-list > li.cards-product-card-floorplan .cards-product-card-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  border-radius: 0;
+}
+
+.cards-product .cards-product-list > li.cards-product-card-floorplan .cards-product-card-image img {
+  width: auto;
+  max-width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.cards-product .cards-product-specs.cards-product-stats {
+  display: flex;
+  justify-content: space-around;
+  gap: 12px;
+}
+
+.cards-product .cards-product-specs.cards-product-stats li {
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.cards-product .cards-product-stats strong,
+.cards-product .cards-product-stats b {
+  display: block;
+  font-weight: 400;
+}
+
+.cards-product .cards-product-list > li.cards-product-card-floorplan .cards-product-card-actions {
+  align-items: center;
+}
+
+/* red: the "New!" badge is a red sticker */
+.cards-product.red p.cards-product-badge {
+  background-color: var(--brand-red);
+  color: rgb(255 255 255);
+}
+
 @media (width >= 600px) {
   .cards-product .cards-product-list {
     grid-template-columns: repeat(2, 1fr);

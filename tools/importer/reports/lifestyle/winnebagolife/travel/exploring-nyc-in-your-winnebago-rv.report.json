@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/winnebagolife/travel/exploring-nyc-in-your-winnebago-rv",
+  "path": "lifestyle/winnebagolife/travel/exploring-nyc-in-your-winnebago-rv",
+  "timestamp": "2026-12-04T04:41:37.969Z",
+  "title": "Exploring NYC in Your Winnebago RV",
+  "template": "content-page",
+  "blocks": [
+    "web-form",
+    "hero-article"
+  ],
+  "importScript": "94644fe54025"
+}

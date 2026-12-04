@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/support-your-parks",
+  "path": "owners/support-your-parks",
+  "timestamp": "2026-12-04T04:12:58.290Z",
+  "title": "Support Your Parks - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "embed-media"
+  ],
+  "importScript": "20c229f02a2c"
+}

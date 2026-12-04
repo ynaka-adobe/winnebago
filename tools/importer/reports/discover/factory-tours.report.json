@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/discover/factory-tours",
+  "path": "discover/factory-tours",
+  "timestamp": "2026-12-04T04:39:05.341Z",
+  "title": "Factory Tours - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner"
+  ],
+  "importScript": "94644fe54025"
+}

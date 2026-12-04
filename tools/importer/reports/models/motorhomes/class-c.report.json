@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/motorhomes/class-c",
+  "path": "models/motorhomes/class-c",
+  "timestamp": "2026-12-03T09:27:07.561Z",
+  "title": "Class C - Winnebago",
+  "template": "product-detail",
+  "blocks": [
+    "section-nav",
+    "cards-product"
+  ],
+  "importScript": "2bc2e4604629"
+}

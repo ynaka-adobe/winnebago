@@ -13,6 +13,7 @@ Single block table. Content: per card: thumbnail image + linked label.
 | Variation | Option class |
 | --- | --- |
 | Alt | `alt` |
+| Tall | `tall` |
 
 ## Universal Editor fields
 

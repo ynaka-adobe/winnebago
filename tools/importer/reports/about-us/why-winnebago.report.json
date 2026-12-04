@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/about-us/why-winnebago",
+  "path": "about-us/why-winnebago",
+  "timestamp": "2026-12-04T04:38:54.350Z",
+  "title": "Winnebago Motorhomes | Quality and Craftsmanship",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category"
+  ],
+  "importScript": "94644fe54025"
+}

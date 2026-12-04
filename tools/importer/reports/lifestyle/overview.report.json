@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/lifestyle/overview",
+  "path": "lifestyle/overview",
+  "timestamp": "2026-12-04T04:43:24.766Z",
+  "title": "Overview - Winnebago",
+  "template": "content-page",
+  "blocks": [
+    "hero-banner",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category"
+  ],
+  "importScript": "94644fe54025"
+}
