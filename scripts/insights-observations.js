@@ -1,6 +1,12 @@
 const ROOTS = ['models', 'shopping-tools', 'inventory', 'owners', 'lifestyle', 'discover', 'news',
   'privacy-policy', 'sitemap', 'accessibility', 'contact-us', 'terms-of-use', 'signature-sales-event'];
 
+export const JOURNEY_LABELS = ['Shop Local Inventory', 'View Details', 'Contact Dealer',
+  'Request Dealer Quote', 'Learn More', 'Discover', 'Owners', 'Privacy Policy',
+  'GoLife Community', 'Check Availability', 'Winnebago logo', 'Site link'];
+export const OMITTED_DESTINATIONS = ['Destination omitted', 'External website',
+  'Email link (address omitted)', 'Phone link (number omitted)'];
+
 export function safePath(pathname) {
   const parts = pathname.split('/').filter(Boolean);
   if (!parts.length) return '/';
@@ -22,7 +28,7 @@ export function describeLink(link) {
   return { label: `${name} link`, destination };
 }
 
-export default function createObservations(onChange) {
+export default function createObservations(onChange, onLink) {
   let active = false;
   let intersection;
   let mutation;
@@ -73,11 +79,23 @@ export default function createObservations(onChange) {
     document.querySelectorAll('main .block[data-block-name]').forEach(register);
   }
   function click(event) {
+    if (!active) return;
     const target = event.target instanceof Element ? event.target : null;
     if (!target || target.closest('[data-insights-ui], .site-preferences, aem-sidekick, form')) return;
     const link = target.closest('a[href]');
     if (!link || !link.closest('main, header, footer')) return;
     const description = describeLink(link);
+    if (event.isTrusted && link.getAttribute('role') !== 'button') {
+      const text = (link.textContent.trim() || link.getAttribute('aria-label')
+        || link.querySelector('img')?.alt || '').replace(/\s+/g, ' ').toLowerCase();
+      const label = JOURNEY_LABELS.find((value) => value.toLowerCase() === text) || 'Site link';
+      onLink?.({
+        source: safePath(window.location.pathname),
+        label,
+        destination: description.destination,
+        time: Date.now(),
+      });
+    }
     const key = JSON.stringify(description);
     const count = (links.get(key)?.count || 0) + 1;
     links.delete(key);
@@ -117,7 +135,7 @@ export default function createObservations(onChange) {
         });
       }
       discover();
-      document.addEventListener('click', click);
+      document.addEventListener('click', click, true);
       window.addEventListener('scroll', scheduleScroll, { passive: true });
       window.addEventListener('resize', scheduleScroll);
       scheduleScroll();
@@ -127,7 +145,7 @@ export default function createObservations(onChange) {
       active = false;
       intersection?.disconnect();
       mutation?.disconnect();
-      document.removeEventListener('click', click);
+      document.removeEventListener('click', click, true);
       window.removeEventListener('scroll', scheduleScroll);
       window.removeEventListener('resize', scheduleScroll);
       if (frame) cancelAnimationFrame(frame);

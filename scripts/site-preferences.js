@@ -234,6 +234,13 @@ export default async function initSitePreferences() {
       // eslint-disable-next-line no-console
       console.warn('Cannot clear stored demo preferences.', error);
     }
+    try {
+      ['winnebago-insights', 'winnebago-insights-observing', 'winnebago-insights-journey']
+        .forEach((key) => sessionStorage.removeItem(key));
+    } catch (error) {
+      // eslint-disable-next-line no-console
+      console.warn('Cannot clear stored Insights session.', error);
+    }
   }
 
   function syncPersona() {
@@ -407,12 +414,17 @@ export default async function initSitePreferences() {
     event.preventDefault();
     open();
   });
-  window.addEventListener('storage', (event) => {
-    if (event.key !== STORAGE_KEY && event.key !== null) return;
+  function refreshPreferences() {
     preferences = readPreferences();
     applyFunctional();
     notifyPrivacy();
     startAnalytics();
+  }
+  window.addEventListener('storage', (event) => {
+    if (event.key === STORAGE_KEY || event.key === null) refreshPreferences();
+  });
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) refreshPreferences();
   });
   window.addEventListener('winnebago:persona-change', syncPersona);
   window.addEventListener('popstate', syncPersona);

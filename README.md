@@ -38,7 +38,8 @@ content does not deploy analytics automatically.
 Open **Insights** in AEM Sidekick or add `?insights=1` to a site page. This is a
 SureSmile-style live-session booklet, not a Google Analytics reporting API
 dashboard. Opening it does not grant consent. Allow Functional in Privacy
-Settings, then choose **Start local session** to observe this document.
+Settings, then choose **Start local session** to observe this document and
+continue a local click journey across navigation in the same tab.
 
 The booklet shows browser-reported information, demo audience context,
 components at least 10% visible, safe link categories, scroll milestones, and
@@ -55,11 +56,19 @@ not displayed or retained. Location is cleared when the booklet closes.
 
 Local buffers are in memory: at most 200 watched blocks, 60 component summaries,
 30 link summaries, 40 local activity entries, and 30 GA observations. Counters
-are per document, not aggregate GA metrics. With Functional consent, only
-activation/start state persists in this tab across navigation. Closing hides
-the booklet without stopping an explicitly started local session; **Stop and
-clear session**, consent withdrawal, or `?insights=0` clears it. Storage failures
-are reported and limit activation to the current document.
+are per document, not aggregate GA metrics. **Session journey** retains up to
+40 trusted link activations in tab-session storage, only with Functional
+consent and explicit Start. It shows safe source/destination page categories,
+time, and approved public labels; other labels become **Site link**. Deep paths,
+query strings, fragments, form links/values, arbitrary link text, and menu-only
+controls are omitted.
+Activation and the journey continue without `insights=1` on every destination,
+including when the booklet is closed. **Clear** erases just the journey;
+**Stop and clear session**, consent withdrawal, or `?insights=0` clears the session
+and stored journey. Restoring a cached page checks the latest consent/start state
+and tab journey instead of reviving stale records. Storage failures are reported;
+local observations can continue in this document, but continuation/cleanup cannot
+be guaranteed while storage is inaccessible. No extra Google click events are sent.
 
 Insights JavaScript/CSS and observation listeners load only after explicit
 activation or a consented tab-session continuation. The production GA4 setup,

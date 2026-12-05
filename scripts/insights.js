@@ -110,7 +110,16 @@ async function buildInsights(force) {
   const activity = element('ol');
   section('Local activity').append(activity);
   const journey = element('dl');
-  section('Journey', true).append(journey);
+  const journeyEntries = element('ol', undefined, 'insights-journey');
+  const clearJourney = element('button', 'Clear');
+  clearJourney.type = 'button';
+  clearJourney.setAttribute('aria-label', 'Clear session journey');
+  section('Session journey', true).append(
+    element('p', 'Local session activity, not GA reporting. Safe page categories and approved link labels only; other labels become Site link. Up to 40 clicks in this tab.'),
+    journey,
+    journeyEntries,
+    clearJourney,
+  );
   const transport = element('dl');
   const stream = element('ol');
   section('Live hit stream', true).append(
@@ -123,7 +132,7 @@ async function buildInsights(force) {
   reporting.href = 'https://analytics.google.com/analytics/web/#/a418099022p566728539/realtime/overview';
   reporting.target = '_blank';
   reporting.rel = 'noopener noreferrer';
-  footer.append(element('p', 'Observed here, not Google reporting. Counts are local to this document. Close hides the booklet; Stop clears the session.'), reporting);
+  footer.append(element('p', 'Observed here, not Google reporting. Counters are per document; Session journey continues in this tab. Close hides the booklet; Stop clears the session.'), reporting);
   panel.append(header, content, footer);
   const reopen = element('button', 'Insights', 'insights-reopen');
   reopen.type = 'button';
@@ -143,7 +152,10 @@ async function buildInsights(force) {
   function scheduleRender() {
     if (!frame) frame = requestAnimationFrame(() => { frame = undefined; render(); });
   }
-  const observations = createObservations(scheduleRender);
+  const observations = createObservations(scheduleRender, (entry) => {
+    session.recordJourney(entry);
+    scheduleRender();
+  });
 
   function clearProfile() {
     epoch += 1;
@@ -153,11 +165,11 @@ async function buildInsights(force) {
     locationFields.replaceChildren();
     locationStatus.textContent = 'Coarse CDN location has not been requested.';
   }
-  function setOpen(open) {
+  function setOpen(open, persist = true) {
     if (open) priorFocus = document.activeElement;
     panel.hidden = !open;
     reopen.hidden = open;
-    session.setOpen(open);
+    if (persist) session.setOpen(open);
     if (open) {
       close.focus({ preventScroll: true });
       render(true);
@@ -209,7 +221,19 @@ async function buildInsights(force) {
     const variants = started ? [...document.querySelectorAll('main [data-audience]')]
       .map((node) => (known.includes(node.dataset.audience) ? node.dataset.audience : 'Unrecognized (omitted)')) : [];
     rows(personalization, [['Demo audience', audience || 'Not observed'], ['Rendered section audiences', variants.length ? variants.join(', ') : 'None observed']]);
-    rows(journey, [['Page', started ? safePath(window.location.pathname) : 'Not observed'], ['Scope', 'This document; tab activation may continue across navigation'], ['Identity', 'No user IDs collected']]);
+    const entries = session.journey();
+    rows(journey, [['Current page', started ? safePath(window.location.pathname) : 'Not observed'], ['Scope', session.unavailable ? 'This document only' : 'This tab session'], ['Identity', 'No user IDs collected']]);
+    journeyEntries.replaceChildren(...entries.map((entry) => {
+      const item = element('li');
+      const time = element('time', new Date(entry.time).toLocaleTimeString());
+      time.dateTime = new Date(entry.time).toISOString();
+      const fields = element('dl');
+      rows(fields, [['Source page', entry.source], ['Clicked link', entry.label], ['Destination', entry.destination]]);
+      item.append(time, fields);
+      return item;
+    }));
+    if (!entries.length) journeyEntries.append(element('li', 'No session clicks observed.'));
+    clearJourney.disabled = !started || !entries.length;
     components.replaceChildren(...local.components.map((item) => element('li', `${item.name}: ${item.sightings} sightings`)));
     links.replaceChildren(...local.links.map((item) => element('li', `${item.label}: ${item.count} | ${item.destination}`)));
     if (!components.children.length) components.append(element('li', local.visibilityAvailable ? 'None observed yet' : 'IntersectionObserver unavailable'));
@@ -240,6 +264,7 @@ async function buildInsights(force) {
     rows(locationFields, profile ? [['City (approximate)', profile.city], ['Country', profile.country], ['Source', 'CDN; not GPS']] : []);
   };
   start.addEventListener('click', () => { if (started) stop(); else begin(); });
+  clearJourney.addEventListener('click', () => { session.clearJourney(); render(true); });
   close.addEventListener('click', () => setOpen(false));
   reopen.addEventListener('click', () => setOpen(true));
   document.addEventListener('keydown', (event) => {
@@ -267,6 +292,18 @@ async function buildInsights(force) {
     scheduleRender();
   });
   window.addEventListener('resize', scheduleRender);
+  window.addEventListener('pageshow', (event) => {
+    if (!event.persisted) return;
+    clearProfile();
+    if (session.refresh()) {
+      if (!started) begin();
+      setOpen(session.storedOpen);
+    } else {
+      stop();
+      setOpen(session.storedOpen, false);
+    }
+    render(true);
+  });
   location.addEventListener('click', async () => {
     if (profile) { clearProfile(); render(); return; }
     if (!started || !getSitePreferences().functional || profileAbort) return;
@@ -282,7 +319,10 @@ async function buildInsights(force) {
     locationStatus.textContent = value ? 'Approximate city/country shown locally only.' : 'CDN location unavailable; no location was inferred.';
     render();
   });
-  controller = { toggle: () => setOpen(panel.hidden), snapshot: () => observations.snapshot() };
+  controller = {
+    toggle: () => setOpen(panel.hidden),
+    snapshot: () => ({ ...observations.snapshot(), journey: session.journey() }),
+  };
   setOpen(session.open);
   if (session.started && consent.functional) begin();
   render();

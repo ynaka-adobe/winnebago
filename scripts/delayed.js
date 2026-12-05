@@ -8,6 +8,7 @@ try {
   if (flags.length === 1 && flags[0] === '0') {
     sessionStorage.removeItem('winnebago-insights');
     sessionStorage.removeItem('winnebago-insights-observing');
+    sessionStorage.removeItem('winnebago-insights-journey');
   } else if (!flags.length && getSitePreferences().functional) {
     resume = ['open', 'closed'].includes(sessionStorage.getItem('winnebago-insights'));
   }
