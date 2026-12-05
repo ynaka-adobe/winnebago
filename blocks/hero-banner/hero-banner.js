@@ -135,6 +135,12 @@ function markPhotoLayout(block) {
 
 export default function decorate(block) {
   markHeadlineLayout(block);
+  const section = block.closest('.section');
+  if (block.classList.contains('hero-banner-headline')
+    && section === document.querySelector('main > .section')
+    && section?.nextElementSibling?.querySelector('.cards-promo')) {
+    block.classList.add('hero-banner-homepage');
+  }
   markPhotoLayout(block);
   const videoLink = [...block.querySelectorAll('a[href]')].find((a) => VIDEO_RE.test(a.href));
   if (!videoLink) return;

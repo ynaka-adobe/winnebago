@@ -464,6 +464,18 @@ main .hero-banner.dark.hero-banner-headline a.button:focus {
   }
 }
 
+main > .section:has(.hero-banner-homepage) {
+  margin-bottom: 0;
+}
+
+@media (width >= 1200px) {
+  .hero-banner.dark.hero-banner-homepage > div {
+    max-width: none;
+    padding-right: 120px;
+    padding-left: 120px;
+  }
+}
+
 /* ---- plain (no option, with inline logo artwork): logo + navy statement centred over a light line-pattern
    artwork inset 10px top and bottom (source: image-filter--none, u-padding-top/bottom-80) ---- */
 .hero-banner:not(.dark, .dark-2, .dark-grey-2, .grey, .dark-grey, .slim, .centered, .hero-banner-photo) {

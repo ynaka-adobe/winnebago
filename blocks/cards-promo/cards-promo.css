@@ -9,6 +9,18 @@ main .section > .cards-promo-wrapper {
   text-align: start;
 }
 
+main > .section:has(.cards-promo-homepage) {
+  margin-top: 0;
+}
+
+.cards-promo-homepage .cards-promo-card-body {
+  text-shadow: 0 2px 6px rgb(0 0 0 / 50%);
+}
+
+.cards-promo-homepage a.button {
+  text-shadow: none;
+}
+
 .cards-promo .cards-promo-list {
   list-style: none;
   margin: 0;
@@ -74,6 +86,10 @@ main .section > .cards-promo-wrapper {
 .cards-promo .cards-promo-card-body p.button-container {
   display: block;
   margin: 15.5px 0 0;
+}
+
+.cards-promo-homepage .cards-promo-card-body p.button-container {
+  margin-top: 20px;
 }
 
 main .cards-promo a.button:any-link {

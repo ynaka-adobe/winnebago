@@ -1,5 +1,9 @@
 # hero-banner
 
+The opening homepage headline hero followed by a cards-promo block uses the
+source's 120px desktop text inset (1200px and wider), without changing other
+headline heroes or the existing photo crop.
+
 Custom **hero** block. Purpose: hero.
 
 ## Authoring (Document Authoring)
