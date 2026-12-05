@@ -83,6 +83,33 @@ DA Apps are separately managed at `https://author.aem.live/config#/your-org/your
 No DA config sync, credential copying, or customer content is needed for this
 preview Sidekick plugin.
 
+### Audiences and Persona
+
+Sidekick **Audiences** previews the audiences declared in a page's Section
+Metadata; **Experimentation** opens the existing DA A/B panel. The **Persona**
+palette uses the GrandDesignRV lifecycle model: Shopper (`shopper`, persona 1),
+Owner (`owner`, persona 2), and Upgrader (`lifecycle`, persona 3), plus manual city
+simulations. These are demo choices, not authenticated identities or observed
+customer profiles. Apply navigates once; Reset clears the override and restores
+automatic selection. Preferences survive navigation only with Functional consent.
+
+Declare `Audience: shopper | /fragments/shopper-hero` (and other audience rows)
+in a section's Section Metadata. The first matching audience replaces that section
+with the first section of the published variant page. Unmatched audiences or failed
+variant requests retain the original content. No variants or homepage copy are
+created by this integration. Use `?audience=default` for the original experience.
+
+`mobile` and `desktop` use the 600px viewport breakpoint. Automatic
+`san-francisco`, `chicago`, and `los-angeles` audiences use the existing same-origin
+`/api/visitor-profile` on `winnebago.xsc.demo.adobe.com`, requiring a US CDN profile
+and `Cache-Control: private, no-store`. Preview hosts support manual simulations
+but do not call that endpoint. No Okta, `/auth/geo`, or new CDN configuration is
+required. Ordinary pages without audience/experiment metadata do not load the
+experimentation plugin or request visitor location.
+
+Deploy the Git changes through AEM Code Sync for hosted Sidekick menus. Focused
+checks: `npm --prefix plugins/experimentation test -- --reporter=line audiences.test.js city-audiences.test.js winnebago-persona.test.js`.
+
 ### DA authoring host
 
 Repository navigation, editor links, and config/sheet links use

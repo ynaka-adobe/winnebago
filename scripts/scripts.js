@@ -23,6 +23,7 @@ import {
 } from './target.js';
 import { describeGenericTextLinks } from './link-context.js';
 import { normalizeInventoryLinks } from './inventory-links.js';
+import { runExperimentation, showExperimentationOverlay } from './experimentation.js';
 
 export { moveInstrumentation } from '../ue/scripts/ue-utils.js';
 
@@ -153,6 +154,7 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
+  await runExperimentation(doc);
   doc.documentElement.lang = 'en';
   decorateTemplateAndTheme();
   if (getMetadata('breadcrumbs').toLowerCase() === 'true') {
@@ -199,6 +201,7 @@ async function loadLazy(doc) {
   loadFonts();
 
   import('../tools/sidekick/aem-genai-variations.js');
+  showExperimentationOverlay(doc);
 }
 
 /**
