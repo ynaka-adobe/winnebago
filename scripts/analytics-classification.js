@@ -124,7 +124,7 @@ export default function createClassification(allowed) {
         evaluated = true;
         const section = successfulSection() || 'other';
         if (state?.skipNextEntry) state.skipNextEntry = false;
-        else if (section !== 'other' && (!state || state.section !== section)) {
+        else if (section !== 'other') {
           state = {
             persona: section === 'owners' ? 'owner' : 'shopper',
             source: section,

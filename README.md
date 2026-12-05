@@ -119,8 +119,9 @@ Only a current **Owner** (explicit demo choice or Owners-section interest) becom
 **Upgrader** on a real pointer/keyboard click to the site's `/inventory` shopping
 links or a link in **Shopping Tools > Find Your Next RV**. Other users and other
 navigation groups do not qualify. The Upgrader result survives the resulting
-navigation, including a Discover destination; later reentry into a qualifying
-section may replace it. Reset clears the tab state; remaining on an actual
+navigation, including a Discover destination; the next successful qualifying
+page entry replaces it, including a sibling page within that same section.
+Reset clears the tab state; remaining on an actual
 Owners/Discover page still qualifies for that section's interest.
 
 Ordinary same-tab site navigation carries the classification into the existing

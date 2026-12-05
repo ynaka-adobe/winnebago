@@ -655,9 +655,9 @@ test('Upgrader is carried through a Discover target and a later section entry ca
   expect(await classification(page)).toBe('upgrader');
   expect(await queuedEvents(page)).toEqual(['page_view']);
   await navigateFixture(page, '/discover/another-page');
-  expect(await classification(page)).toBe('upgrader');
+  expect(await classification(page)).toBe('shopper');
   await navigateFixture(page, '/models');
-  expect(await classification(page)).toBe('upgrader');
+  expect(await classification(page)).toBe('shopper');
   await navigateFixture(page, '/discover');
   expect(await classification(page)).toBe('shopper');
   await navigateFixture(page, '/owners');
