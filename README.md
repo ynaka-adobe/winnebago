@@ -33,6 +33,52 @@ alone cannot reliably disable server-enabled automatic tracking.
 Changes to these files require a separate code deployment; restoring homepage
 content does not deploy analytics automatically.
 
+## Google Analytics Insights
+
+Open **Insights** in AEM Sidekick or add `?insights=1` to a site page. This is a
+SureSmile-style live-session booklet, not a Google Analytics reporting API
+dashboard. Opening it does not grant consent. Allow Functional in Privacy
+Settings, then choose **Start local session** to observe this document.
+
+The booklet shows browser-reported information, demo audience context,
+components at least 10% visible, safe link categories, scroll milestones, and
+the site's own GA loader/page-view queue notifications. Local interactions
+never become extra GA events. Queued, loader loaded, and Google report
+processing are distinct; collection and reporting receipt are unknown to the
+tool. **Open Google Realtime** links to the actual account report, which may
+require Google sign-in.
+
+CDN city/country require a separate **Show coarse CDN location** click. The
+existing private/no-store endpoint is used with credentials omitted; IPs,
+coordinates, user IDs, cookie values, form text, URL queries, and fragments are
+not displayed or retained. Location is cleared when the booklet closes.
+
+Local buffers are in memory: at most 200 watched blocks, 60 component summaries,
+30 link summaries, 40 local activity entries, and 30 GA observations. Counters
+are per document, not aggregate GA metrics. With Functional consent, only
+activation/start state persists in this tab across navigation. Closing hides
+the booklet without stopping an explicitly started local session; **Stop and
+clear session**, consent withdrawal, or `?insights=0` clears it. Storage failures
+are reported and limit activation to the current document.
+
+Insights JavaScript/CSS and observation listeners load only after explicit
+activation or a consented tab-session continuation. The production GA4 setup,
+single consented page view, ads settings, and preview-host exclusion are unchanged.
+
+### GA demo persona audiences
+
+With Analytics consent, an explicitly selected demo persona adds the user
+property `demo_persona` to the existing page view: `shopper`, `owner`, or
+`upgrader` (the site's `lifecycle` audience). Stored choices also require
+Functional consent. City simulations, default/reset, and invalid choices clear
+the property; no location, identity, or additional interaction event is sent.
+
+The GA property has a user-scoped **Demo persona** custom dimension and matching
+**Shopper**, **Owner**, and **Upgrader** audiences. A same-document change applies
+to the next recorded GA interaction; the Persona tool normally navigates and
+produces the next consented page view. Local reset or consent withdrawal does not
+instantly remove server-side audience membership.
+
 ## Getting started
 
 ### 1. Github

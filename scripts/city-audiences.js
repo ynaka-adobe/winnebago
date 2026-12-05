@@ -3,7 +3,7 @@ import { CITY_AUDIENCE_NAMES, resolveAudience } from './persona-profile.js';
 const PROFILE_ORIGIN = 'https://winnebago.xsc.demo.adobe.com';
 let cityPromise;
 
-async function readVisitorCity() {
+export async function readVisitorProfile({ signal } = {}) {
   if (window.location.origin !== PROFILE_ORIGIN) {
     // eslint-disable-next-line no-console
     console.warn('AEM city audiences are unavailable outside the custom-domain site.');
@@ -11,6 +11,9 @@ async function readVisitorCity() {
   }
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 2000);
+  const abort = () => controller.abort();
+  if (signal?.aborted) abort();
+  signal?.addEventListener('abort', abort, { once: true });
   let failure = 'request failed or timed out';
   try {
     const response = await fetch('/api/visitor-profile', {
@@ -38,8 +41,9 @@ async function readVisitorCity() {
         || typeof profile.country !== 'string' || !/^[a-z]{2}$/i.test(profile.country.trim())) {
       throw new Error(failure);
     }
-    if (profile.country.trim().toUpperCase() !== 'US') return null;
-    return profile.city.trim().replace(/\s+/g, ' ').toLowerCase();
+    const city = profile.city.trim().replace(/\s+/g, ' ');
+    if (city.length > 96 || !/^[\p{L} .'-]+$/u.test(city)) throw new Error(failure);
+    return { city, country: profile.country.trim().toUpperCase(), source: 'cdn' };
   } catch {
     // Keep diagnostics categorical: never log the response, IP or location.
     // eslint-disable-next-line no-console
@@ -47,7 +51,13 @@ async function readVisitorCity() {
     return null;
   } finally {
     clearTimeout(timer);
+    signal?.removeEventListener('abort', abort);
   }
+}
+
+async function readVisitorCity() {
+  const profile = await readVisitorProfile();
+  return profile?.country === 'US' ? profile.city.toLowerCase() : null;
 }
 
 export default async function matchesVisitorCity(city) {

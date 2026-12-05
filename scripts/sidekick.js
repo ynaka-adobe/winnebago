@@ -16,8 +16,14 @@ async function toggleExp() {
   expMod.default();
 }
 
+async function toggleInsights() {
+  const { default: initialize } = await import('./insights.js');
+  await initialize({ force: true });
+}
+
 (async function sidekick() {
   const sk = document.querySelector('aem-sidekick');
   if (!sk) return;
   sk.addEventListener('custom:experimentation', toggleExp);
+  sk.addEventListener('custom:insights', toggleInsights);
 }());

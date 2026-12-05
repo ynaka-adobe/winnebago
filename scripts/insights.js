@@ -1,0 +1,300 @@
+import { loadCSS } from './aem.js';
+import { getSitePreferences, getAnalyticsStatus } from './site-preferences.js';
+import { resolveAudience, PERSONA_AUDIENCES, CITY_AUDIENCE_NAMES } from './persona-profile.js';
+import { readVisitorProfile } from './city-audiences.js';
+import createSession from './insights-session.js';
+import createObservations, { safePath } from './insights-observations.js';
+
+let controller;
+let initializing;
+const STAGES = {
+  loader_scheduled: 'Loader scheduled',
+  loader_loaded: 'Loader loaded',
+  loader_failed: 'Loader failed',
+  page_view_queued: 'Page view queued in gtag',
+  persona_property_set: 'Demo persona set for the next GA event',
+};
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function rows(list, values) {
+  list.replaceChildren(...values.map(([key, value]) => {
+    const row = element('div');
+    row.append(element('dt', key), element('dd', String(value)));
+    return row;
+  }));
+}
+
+export function browserInformation() {
+  const ua = navigator.userAgent || '';
+  const browser = [['Edge', /Edg\/(\d+)/], ['Firefox', /Firefox\/(\d+)/],
+    ['Chrome', /Chrome\/(\d+)/], ['Safari', /Version\/(\d+).*Safari/]]
+    .find(([, expression]) => expression.test(ua));
+  let os = 'Not reported';
+  if (/Android/.test(ua)) os = 'Android';
+  else if (/iPhone|iPad|iPod/.test(ua)) os = 'iOS';
+  else if (/Windows/.test(ua)) os = 'Windows';
+  else if (/Macintosh/.test(ua)) os = 'macOS';
+  else if (/Linux/.test(ua)) os = 'Linux';
+  let timezone = 'Unavailable';
+  try { timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || timezone; } catch {
+    // eslint-disable-next-line no-console
+    console.warn('Insights browser timezone is unavailable.');
+  }
+  return [
+    ['Browser (reported)', browser ? `${browser[0]} ${ua.match(browser[1])[1]}` : 'Not reported'],
+    ['Platform (reported)', os],
+    ['Device (reported)', /Mobile|iPhone|Android/.test(ua) ? 'Mobile' : 'Desktop / tablet'],
+    ['Language (reported)', /^[a-z]{2,3}(?:-[a-z0-9]{2,8}){0,3}$/i.test(navigator.language || '') ? navigator.language : 'Not reported'],
+    ['Timezone (reported)', timezone],
+    ['Global Privacy Control', navigator.globalPrivacyControl === undefined ? 'Not reported' : String(navigator.globalPrivacyControl)],
+  ];
+}
+
+async function buildInsights(force) {
+  const session = createSession(force);
+  if (!session.active) return null;
+  await loadCSS(new URL('../styles/insights.css', import.meta.url).href);
+  const panel = element('aside', undefined, 'winnebago-insights');
+  panel.id = 'winnebago-insights';
+  panel.dataset.insightsUi = '';
+  panel.setAttribute('aria-labelledby', 'winnebago-insights-title');
+  const header = element('div', undefined, 'insights-header');
+  const heading = element('div');
+  const title = element('h2', 'This session');
+  title.id = 'winnebago-insights-title';
+  heading.append(element('p', 'GOOGLE ANALYTICS INSIGHTS', 'insights-eyebrow'), title);
+  const close = element('button', 'Close', 'insights-close');
+  close.type = 'button';
+  close.setAttribute('aria-label', 'Close Insights booklet');
+  header.append(heading, close);
+  const content = element('div', undefined, 'insights-content');
+  const status = element('p', '', 'insights-status');
+  status.setAttribute('role', 'status');
+  const privacy = element('button', 'Privacy Settings');
+  privacy.type = 'button';
+  privacy.setAttribute('data-site-preferences', '');
+  const start = element('button', 'Start local session', 'insights-start');
+  start.type = 'button';
+  const actions = element('div', undefined, 'insights-actions');
+  actions.append(start, privacy);
+  const summary = element('dl', undefined, 'insights-overview');
+  content.append(status, actions, summary);
+  function section(label, open = false) {
+    const card = element('details', undefined, 'insights-section');
+    card.open = open;
+    const body = element('div', undefined, 'insights-section-body');
+    card.append(element('summary', label), body);
+    content.append(card);
+    return body;
+  }
+  const visitor = section('Visitor', true);
+  const browser = element('dl');
+  const locationStatus = element('p', 'Coarse CDN location has not been requested.');
+  locationStatus.setAttribute('role', 'status');
+  const locationFields = element('dl');
+  const location = element('button', 'Show coarse CDN location');
+  location.type = 'button';
+  visitor.append(element('p', 'Browser fields are sampled only after Start. Location requires a separate click; city/country only, never sent to GA.'), browser, locationStatus, locationFields, location);
+  const personalization = element('dl');
+  section('Personalization', true).append(element('p', 'Demo audience choices, not authenticated identity or GA audience reporting.'), personalization);
+  const components = element('ul');
+  section('Components seen', true).append(element('p', 'Loaded blocks at least 10% visible. Local observations, not GA events.'), components);
+  const links = element('ul');
+  section('Links clicked', true).append(element('p', 'Stable component labels only; no form text, addresses, or query strings.'), links);
+  const activity = element('ol');
+  section('Local activity').append(activity);
+  const journey = element('dl');
+  section('Journey', true).append(journey);
+  const transport = element('dl');
+  const stream = element('ol');
+  section('Live hit stream', true).append(
+    element('p', 'Queued means this site called gtag. Loader loaded does not confirm a collection request or Google processing. Requests and reporting receipt are unknown here.'),
+    transport,
+    stream,
+  );
+  const footer = element('div', undefined, 'insights-footer');
+  const reporting = element('a', 'Open Google Realtime (account report)');
+  reporting.href = 'https://analytics.google.com/analytics/web/#/a418099022p566728539/realtime/overview';
+  reporting.target = '_blank';
+  reporting.rel = 'noopener noreferrer';
+  footer.append(element('p', 'Observed here, not Google reporting. Counts are local to this document. Close hides the booklet; Stop clears the session.'), reporting);
+  panel.append(header, content, footer);
+  const reopen = element('button', 'Insights', 'insights-reopen');
+  reopen.type = 'button';
+  reopen.dataset.insightsUi = '';
+  reopen.setAttribute('aria-label', 'Open Insights booklet');
+  document.body.append(panel, reopen);
+  let consent = getSitePreferences();
+  let started = false;
+  let browserFields = [];
+  let gaRecords = [];
+  let profile;
+  let profileAbort;
+  let epoch = 0;
+  let priorFocus;
+  let frame;
+  let render;
+  function scheduleRender() {
+    if (!frame) frame = requestAnimationFrame(() => { frame = undefined; render(); });
+  }
+  const observations = createObservations(scheduleRender);
+
+  function clearProfile() {
+    epoch += 1;
+    profileAbort?.abort();
+    profileAbort = undefined;
+    profile = undefined;
+    locationFields.replaceChildren();
+    locationStatus.textContent = 'Coarse CDN location has not been requested.';
+  }
+  function setOpen(open) {
+    if (open) priorFocus = document.activeElement;
+    panel.hidden = !open;
+    reopen.hidden = open;
+    session.setOpen(open);
+    if (open) {
+      close.focus({ preventScroll: true });
+      render(true);
+    } else {
+      clearProfile();
+      if (priorFocus?.isConnected && priorFocus !== document.body) {
+        priorFocus.focus({ preventScroll: true });
+      }
+    }
+  }
+  function stop() {
+    started = false;
+    window.winnebagoInsightsActive = false;
+    session.setStarted(false);
+    observations.stop();
+    browserFields = [];
+    gaRecords = [];
+    clearProfile();
+    render(true);
+  }
+  function begin() {
+    if (started || !getSitePreferences().functional) return;
+    started = true;
+    window.winnebagoInsightsActive = true;
+    session.setOpen(!panel.hidden);
+    session.setStarted(true);
+    browserFields = browserInformation();
+    observations.start();
+    render();
+  }
+  render = (forceRender = false) => {
+    if (panel.hidden && !forceRender) return;
+    const local = observations.snapshot();
+    const ga = getAnalyticsStatus();
+    status.textContent = started ? 'Local observations on. No extra GA events are sent.' : 'Local observations off. Allow Functional, then choose Start local session.';
+    if (session.unavailable) status.textContent += ' Tab storage unavailable; this document only.';
+    start.textContent = started ? 'Stop and clear session' : 'Start local session';
+    start.disabled = !started && !consent.functional;
+    rows(summary, [['Components', local.components.length], ['Clicks', local.clicks], ['Scroll', `${local.maximum}%`], ['GA queued here', gaRecords.filter((record) => record.stage === 'page_view_queued').length]]);
+    rows(browser, started ? [...browserFields, ['Viewport', `${window.innerWidth} x ${window.innerHeight} CSS px`]] : [['Browser details', 'Not sampled']]);
+    const audience = started ? resolveAudience(
+      new URLSearchParams(window.location.search),
+      window.demoProfile,
+    ) : undefined;
+    const known = [
+      ...PERSONA_AUDIENCES, ...Object.keys(CITY_AUDIENCE_NAMES),
+      'mobile', 'desktop', 'default',
+    ];
+    const variants = started ? [...document.querySelectorAll('main [data-audience]')]
+      .map((node) => (known.includes(node.dataset.audience) ? node.dataset.audience : 'Unrecognized (omitted)')) : [];
+    rows(personalization, [['Demo audience', audience || 'Not observed'], ['Rendered section audiences', variants.length ? variants.join(', ') : 'None observed']]);
+    rows(journey, [['Page', started ? safePath(window.location.pathname) : 'Not observed'], ['Scope', 'This document; tab activation may continue across navigation'], ['Identity', 'No user IDs collected']]);
+    components.replaceChildren(...local.components.map((item) => element('li', `${item.name}: ${item.sightings} sightings`)));
+    links.replaceChildren(...local.links.map((item) => element('li', `${item.label}: ${item.count} | ${item.destination}`)));
+    if (!components.children.length) components.append(element('li', local.visibilityAvailable ? 'None observed yet' : 'IntersectionObserver unavailable'));
+    if (!links.children.length) links.append(element('li', 'None observed yet'));
+    activity.replaceChildren(...local.records.slice().reverse().map((record) => {
+      let detail = record.type;
+      if (record.type === 'component') detail = `${record.name} seen`;
+      if (record.type === 'link') detail = `${record.label} | ${record.destination}`;
+      if (record.type === 'scroll') detail = `${record.percent}% scroll`;
+      return element('li', `${detail} | ${new Date(record.time).toLocaleTimeString()}`);
+    }));
+    rows(transport, [['Measurement ID', ga.measurementId], ['Analytics consent', consent.analytics ? 'Allowed' : 'Off'], ['Host', ga.liveHost ? 'Published demo' : 'Excluded from GA collection'], ['Loader', ga.loader], ['Demo persona property', ga.demoPersona || 'Not set / reset'], ['Current document page view', ga.pageViewQueued ? 'Queued; may predate local observations' : 'Not queued'], ['Collection / report receipt', 'Unknown; use the Google account report']]);
+    stream.replaceChildren(...gaRecords.slice().reverse().map((record) => {
+      const item = element('li', `${STAGES[record.stage]} | ${new Date(record.time).toLocaleTimeString()}`);
+      const details = element('details');
+      const fields = { stage: record.stage, measurementId: ga.measurementId };
+      if (record.stage === 'page_view_queued') fields.event = 'page_view';
+      if (record.stage === 'persona_property_set') {
+        fields.user_properties = { demo_persona: record.demoPersona };
+      }
+      details.append(element('summary', 'Safe observation fields'), element('pre', JSON.stringify(fields, null, 2)));
+      item.append(details);
+      return item;
+    }));
+    if (!stream.children.length) stream.append(element('li', 'No GA activity observed since Start.'));
+    location.disabled = !started || !consent.functional || Boolean(profileAbort);
+    location.textContent = profile ? 'Hide coarse CDN location' : 'Show coarse CDN location';
+    rows(locationFields, profile ? [['City (approximate)', profile.city], ['Country', profile.country], ['Source', 'CDN; not GPS']] : []);
+  };
+  start.addEventListener('click', () => { if (started) stop(); else begin(); });
+  close.addEventListener('click', () => setOpen(false));
+  reopen.addEventListener('click', () => setOpen(true));
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || panel.hidden || event.defaultPrevented
+      || document.querySelector('.site-preferences[open]')) return;
+    event.preventDefault();
+    setOpen(false);
+  });
+  window.addEventListener('winnebago:privacy-change', () => {
+    const next = getSitePreferences();
+    const revoked = (consent.functional && !next.functional)
+      || (consent.analytics && !next.analytics);
+    consent = next;
+    if (revoked) { stop(); session.clear(); }
+    render();
+  });
+  window.addEventListener('winnebago:analytics-observation', (event) => {
+    if (!started || !getSitePreferences().functional
+      || !STAGES[event.detail?.stage]
+      || event.detail.measurementId !== getAnalyticsStatus().measurementId) return;
+    const persona = ['shopper', 'owner', 'upgrader'].includes(event.detail.demoPersona)
+      ? event.detail.demoPersona : null;
+    gaRecords.push({ stage: event.detail.stage, demoPersona: persona, time: Date.now() });
+    gaRecords = gaRecords.slice(-30);
+    scheduleRender();
+  });
+  window.addEventListener('resize', scheduleRender);
+  location.addEventListener('click', async () => {
+    if (profile) { clearProfile(); render(); return; }
+    if (!started || !getSitePreferences().functional || profileAbort) return;
+    epoch += 1;
+    const current = epoch;
+    profileAbort = new AbortController();
+    locationStatus.textContent = 'Loading coarse CDN location...';
+    render();
+    const value = await readVisitorProfile({ signal: profileAbort.signal });
+    if (current !== epoch || panel.hidden || !started || !getSitePreferences().functional) return;
+    profileAbort = undefined;
+    profile = value || undefined;
+    locationStatus.textContent = value ? 'Approximate city/country shown locally only.' : 'CDN location unavailable; no location was inferred.';
+    render();
+  });
+  controller = { toggle: () => setOpen(panel.hidden), snapshot: () => observations.snapshot() };
+  setOpen(session.open);
+  if (session.started && consent.functional) begin();
+  render();
+  return controller;
+}
+
+export default async function initInsights({ force = false } = {}) {
+  if (controller) {
+    if (force) controller.toggle();
+    return controller;
+  }
+  if (initializing) return initializing;
+  initializing = buildInsights(force);
+  try { return await initializing; } finally { initializing = undefined; }
+}

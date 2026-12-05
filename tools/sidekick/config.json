@@ -4,6 +4,13 @@
   "editUrlPattern": "https://author.aem.live/edit#/{{org}}/{{site}}{{pathname}}",
   "plugins": [
     {
+      "id": "insights",
+      "title": "Insights",
+      "event": "insights",
+      "environments": ["preview", "live", "prod"],
+      "includePaths": ["**"]
+    },
+    {
       "id": "aem-genai-variations",
       "titleI18n": {
         "en": "Generate with AI"

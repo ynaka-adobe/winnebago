@@ -31,3 +31,14 @@ export function resolvePersona(params, profile = {}) {
   const index = PERSONA_AUDIENCES.indexOf(resolveAudience(params, profile));
   return index < 0 ? undefined : index + 1;
 }
+
+export function resolveGAPersona(params, profile = {}) {
+  const legacy = params.get('p') ?? params.get('persona');
+  if (!params.has('audience') && legacy !== null && !/^[123]$/.test(legacy)) return null;
+  const audience = resolveAudience(params, profile);
+  return { shopper: 'shopper', owner: 'owner', lifecycle: 'upgrader' }[audience] || null;
+}
+
+export function notifyPersonaChange() {
+  window.dispatchEvent(new CustomEvent('winnebago:persona-change'));
+}
