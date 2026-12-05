@@ -1,0 +1,116 @@
+/*
+ * cards-dealer: dealer directory grid (source .dealer-results-container).
+ * Mobile: one card per row. Desktop: auto-fill 200px+ columns filled column by column,
+ * ceil(n / 5) rows (the JS sets --cards-dealer-rows).
+ */
+.cards-dealer ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-dealer .cards-dealer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0;
+  padding: 10px;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.cards-dealer .cards-dealer-card :is(p, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font-family: inherit;
+}
+
+.cards-dealer .cards-dealer-city,
+.cards-dealer .cards-dealer-name,
+.cards-dealer .cards-dealer-address {
+  font-size: 15px;
+  line-height: 22.5px;
+  text-transform: uppercase;
+}
+
+.cards-dealer .cards-dealer-city {
+  font-weight: 700;
+}
+
+.cards-dealer .cards-dealer-card .cards-dealer-name {
+  margin-bottom: 3.75px;
+  color: var(--brand-red);
+  font-weight: 700;
+}
+
+.cards-dealer .cards-dealer-name a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cards-dealer .cards-dealer-name a:hover,
+.cards-dealer .cards-dealer-name a:focus-visible {
+  text-decoration: underline;
+}
+
+.cards-dealer .cards-dealer-card .cards-dealer-address {
+  margin-bottom: 3.75px;
+  font-weight: 400;
+}
+
+.cards-dealer .cards-dealer-badge {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.cards-dealer .cards-dealer-badge a:any-link {
+  color: var(--brand-navy);
+  text-decoration: underline;
+}
+
+.cards-dealer .cards-dealer-badge a:hover,
+.cards-dealer .cards-dealer-badge a:focus-visible {
+  color: var(--brand-red);
+}
+
+.cards-dealer .cards-dealer-phone {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+}
+
+.cards-dealer .cards-dealer-phone a:any-link {
+  color: var(--brand-red);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 22.5px;
+  text-decoration: underline;
+}
+
+.cards-dealer .cards-dealer-phone a:hover,
+.cards-dealer .cards-dealer-phone a:focus-visible {
+  color: var(--brand-red-hover);
+}
+
+/* Font Awesome 5 solid "phone" (source i.fas.fa-phone, 20px, red) */
+.cards-dealer .cards-dealer-phone-icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background-color: var(--brand-red);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M493.4 24.6l-104-24c-11.3-2.6-22.9 3.3-27.5 13.9l-48 112c-4.2 9.8-1.4 21.3 6.9 28l60.6 49.6c-36 76.7-98.9 140.5-177.2 177.2l-49.6-60.6c-6.8-8.3-18.2-11.1-28-6.9l-112 48C3.9 366.5-2 378.1.6 389.4l24 104C27.1 504.2 36.7 512 48 512c256.1 0 464-207.5 464-464 0-11.2-7.7-20.9-18.6-23.4z'/%3E%3C/svg%3E") center / 18px 18px no-repeat;
+}
+
+@media (width >= 900px) {
+  .cards-dealer ul {
+    grid-template-rows: repeat(var(--cards-dealer-rows, 1), auto);
+    grid-auto-flow: column;
+  }
+}

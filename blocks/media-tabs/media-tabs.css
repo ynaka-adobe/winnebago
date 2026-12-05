@@ -42,3 +42,296 @@
   aspect-ratio: 16 / 9;
   border: 0;
 }
+
+/*
+ * Spec look (JS adds .media-tabs-specs when every panel is text with lists).
+ * Source: winnebago.com .product-specs accordion.
+ */
+.media-tabs.media-tabs-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--text-color);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+main .media-tabs-controls {
+  display: flex;
+  justify-content: center;
+}
+
+main .media-tabs-controls .media-tabs-control {
+  margin: 0;
+  padding: 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--text-color);
+  font-family: var(--display-font-family);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+main .media-tabs-controls .media-tabs-show-all {
+  text-decoration: underline;
+}
+
+main .media-tabs-controls .media-tabs-hide-all {
+  padding-right: 0;
+}
+
+main .media-tabs-controls .media-tabs-control:hover,
+main .media-tabs-controls .media-tabs-control:focus {
+  background: none;
+  box-shadow: none;
+  color: var(--brand-red);
+}
+
+.media-tabs.media-tabs-specs .media-tabs-item {
+  background-color: var(--background-color);
+}
+
+main .media-tabs.media-tabs-specs .media-tabs-toggle {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--text-color);
+  font-family: var(--display-font-family);
+  font-size: 20px;
+  letter-spacing: 4px;
+  line-height: 30px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+main .media-tabs.media-tabs-specs .media-tabs-toggle:hover,
+main .media-tabs.media-tabs-specs .media-tabs-toggle:focus {
+  background: none;
+  box-shadow: none;
+  color: var(--text-color);
+}
+
+main .media-tabs.media-tabs-specs .is-open .media-tabs-toggle {
+  border-bottom: 2px solid var(--brand-red);
+  color: var(--brand-red);
+}
+
+/* red pill with a +/- glyph (source fa-plus / fa-minus, 14px, white) */
+.media-tabs.media-tabs-specs .media-tabs-icon {
+  position: relative;
+  flex: 0 0 74px;
+  height: 48px;
+  border-radius: var(--button-radius);
+  background-color: var(--brand-red);
+  transition: var(--button-transition);
+}
+
+.media-tabs.media-tabs-specs .media-tabs-toggle:hover .media-tabs-icon,
+.media-tabs.media-tabs-specs .media-tabs-toggle:focus-visible .media-tabs-icon {
+  background-color: var(--brand-red-hover);
+  box-shadow: 0 2px 3px rgb(0 0 0 / 30%);
+}
+
+.media-tabs.media-tabs-specs .media-tabs-icon::before,
+.media-tabs.media-tabs-specs .media-tabs-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 3px;
+  background-color: var(--background-color);
+  transform: translate(-50%, -50%);
+}
+
+.media-tabs.media-tabs-specs .media-tabs-icon::after {
+  width: 3px;
+  height: 14px;
+}
+
+.media-tabs.media-tabs-specs .is-open .media-tabs-icon::after {
+  display: none;
+}
+
+.media-tabs.media-tabs-specs .media-tabs-label {
+  margin-left: 20px;
+}
+
+/* panel: lines of spec text, no bullets (source <p> lines) */
+.media-tabs.media-tabs-specs .media-tabs-panel {
+  padding: 24px 0 1px 86px;
+}
+
+.media-tabs.media-tabs-specs .media-tabs-panel ul,
+.media-tabs.media-tabs-specs .media-tabs-panel ol {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.media-tabs.media-tabs-specs .media-tabs-panel li {
+  margin: 0;
+  color: var(--text-color);
+}
+
+/* "Optional Equipment:" sub-heading */
+.media-tabs.media-tabs-specs .media-tabs-panel p {
+  margin: 0;
+  font-size: 26px;
+  line-height: 39px;
+}
+
+.media-tabs.media-tabs-specs .media-tabs-panel sup {
+  font-size: 14.7px;
+  line-height: 14.7px;
+}
+
+@media (width >= 900px) {
+  main .media-tabs-controls .media-tabs-control {
+    line-height: 21px;
+  }
+
+  main .media-tabs.media-tabs-specs .media-tabs-toggle {
+    letter-spacing: 7px;
+  }
+
+  .media-tabs.media-tabs-specs .media-tabs-icon {
+    height: 44px;
+  }
+}
+
+/* Load More / Load Less (source .product-specs__load-more): full-width white pill */
+main .media-tabs.media-tabs-specs .media-tabs-more {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 12px 28px 12px 70px;
+  border: 2px solid rgb(0 0 0 / 0%);
+  border-radius: var(--button-radius);
+  background-color: var(--background-color);
+  color: rgb(42 42 42);
+  font-family: var(--display-font-family);
+  font-size: 15px;
+  letter-spacing: 1.4px;
+  line-height: 24px;
+  text-align: left;
+  text-transform: capitalize;
+}
+
+main .media-tabs.media-tabs-specs .media-tabs-more:hover,
+main .media-tabs.media-tabs-specs .media-tabs-more:focus {
+  background-color: var(--background-color);
+  color: var(--brand-red);
+}
+
+/* spec tab page (specifications?ProductID=): grey band, centred title over the "SPECS"
+ * graphic, Weights & Measurements shown as the first, open spec item */
+main .section:has(.media-tabs-specs) {
+  padding-bottom: 20px;
+  background-color: rgb(246 246 246);
+}
+
+main .section:has(.media-tabs-specs) .media-tabs.media-tabs-specs .media-tabs-item {
+  padding: 0;
+}
+
+main .section:has(.media-tabs-specs) .default-content-wrapper {
+  text-align: center;
+}
+
+main .section:has(.media-tabs-specs) .default-content-wrapper p:has(img[src*="pdp-specs-tab-background-text"]) {
+  margin: 0;
+  line-height: 0;
+}
+
+main .section:has(.media-tabs-specs) .default-content-wrapper p img[src*="pdp-specs-tab-background-text"] {
+  display: block;
+  width: 1152px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+main .section:has(.media-tabs-specs) .default-content-wrapper h2 {
+  position: relative;
+  margin: -75px 0 80px;
+  font-size: 50px;
+  font-weight: 300;
+  line-height: 50px;
+}
+
+main .section:has(.media-tabs-specs-after-table) .default-content-wrapper:has(+ .media-tabs-controls) p:not(:has(picture)) {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 53px 0 0; /* room for the Show all / Hide all controls lifted above it */
+  border-bottom: 2px solid var(--brand-red);
+  background-color: var(--background-color);
+  color: var(--brand-red);
+  font-family: var(--display-font-family);
+  font-size: 20px;
+  letter-spacing: 7px;
+  line-height: 30px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+main .section:has(.media-tabs-specs-after-table) .default-content-wrapper:has(+ .media-tabs-controls) p:not(:has(picture))::before {
+  content: '';
+  flex: 0 0 74px;
+  height: 44px;
+  border-radius: var(--button-radius);
+  background: linear-gradient(var(--background-color), var(--background-color)) center / 14px 3px no-repeat, var(--brand-red);
+}
+
+main .section:has(.media-tabs-specs-after-table) .table-comparison-wrapper {
+  margin-bottom: 10px;
+}
+
+main .section:has(.media-tabs-specs-after-table) .table-comparison-wrapper .table-comparison {
+  padding: 20px;
+  background-color: var(--background-color);
+}
+
+/* the controls follow the title in the source: they are placed after the label/table pair's
+ * default content, so lift them into the 53px gap left above the 46px label */
+main .section:has(.media-tabs-specs-after-table) .media-tabs-controls {
+  box-sizing: border-box;
+  height: 53px;
+  margin: -99px auto 46px;
+}
+
+
+/* "MSRP Disclaimer" note under the spec list (source .legal-disclaimer-container) */
+main .section:has(.media-tabs-specs) .media-tabs-wrapper + .default-content-wrapper {
+  margin-top: 30px;
+  color: rgb(42 42 42);
+  text-align: left;
+}
+
+main .section:has(.media-tabs-specs) .media-tabs-wrapper + .default-content-wrapper h3 {
+  margin: 0 0 20px;
+  color: rgb(42 42 42);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+main .section:has(.media-tabs-specs) .media-tabs-wrapper + .default-content-wrapper p {
+  margin: 0 0 24px;
+  font-size: 14px;
+  line-height: 21px;
+}

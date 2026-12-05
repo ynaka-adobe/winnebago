@@ -8,6 +8,9 @@
  * Rows: [picture | caption (heading + text)] per tile.
  * Source: news-slider tiles (.news-slide: img, h2, p); slider buttons dropped.
  * Fallback: one row per image, with figcaption text as caption.
+ * Product gallery (.gallery-main-wrapper): one row per .gallery-photo of every category;
+ * the category name (Exterior / Interior / Video / 360) captions its first tile; video and
+ * 360 covers link to their YouTube / Matterport URL.
  */
 const ORIGIN = 'https://www.winnebago.com';
 
@@ -63,8 +66,82 @@ function caption(root, document) {
   return out;
 }
 
+// Product photo gallery (/models/product/gallery?ProductID=…, #Block__Gallery .gallery-main-wrapper):
+// one .gallery-wrapper per category (Exterior / Interior / Video / 360), each with a label
+// overlay (icon + button.load--gallery) and many .gallery-photo covers (most u-hidden; a
+// lightbox shows them). .gallery-video covers carry data-video (an iframe HTML string with the
+// YouTube / Matterport URL). Only these pages have .gallery-main-wrapper, so every other
+// instance shape keeps the generic path below unchanged.
+function cssUrl(style) {
+  const m = (style || '').match(/background(?:-image)?\s*:[^;]*url\(\s*['"]?([^'")]+)['"]?\s*\)/i);
+  return m ? m[1] : '';
+}
+
+function galleryVideoUrl(item) {
+  const raw = item.getAttribute('data-video') || item.getAttribute('data-src-video') || '';
+  const m = raw.match(/\bsrc\s*=\s*['"]([^'"]+)['"]/i)
+    || raw.match(/\bhref\s*=\s*['"]([^'"]+)['"]/i)
+    || raw.match(/^\s*((?:https?:)?\/\/\S+)\s*$/i);
+  let url = m ? m[1].replace(/&amp;/g, '&') : '';
+  if (!url) {
+    const a = item.closest('a[href]') || item.querySelector('a[href]');
+    if (a && !/^(#|javascript:)/i.test(a.getAttribute('href'))) url = a.getAttribute('href');
+  }
+  if (!url) return '';
+  return url.startsWith('//') ? `https:${url}` : absUrl(url);
+}
+
+function galleryTiles(main, document) {
+  const rows = [];
+  main.querySelectorAll('.gallery-wrapper').forEach((wrapper) => {
+    const btn = wrapper.querySelector('button.load--gallery, button');
+    const label = cleanText(btn) || (btn && (btn.getAttribute('aria-label') || '').trim()) || '';
+    let first = true;
+    wrapper.querySelectorAll('.gallery-photo').forEach((item) => {
+      const inner = item.querySelector('img[src]');
+      const raw = item.getAttribute('src') || item.getAttribute('data-src')
+        || cssUrl(item.getAttribute('style'))
+        || (inner && inner.getAttribute('src')) || '';
+      // GetImage.ashx with an empty Image= param only renders the placeholder
+      if (!raw || /[?&]Image=(&|$)/i.test(raw)) return;
+      const img = document.createElement('img');
+      img.src = imageUrl(raw);
+      img.alt = (item.getAttribute('alt') || item.getAttribute('aria-label') || '').trim();
+      let tile = img;
+      if (item.classList.contains('gallery-video') || item.hasAttribute('data-video')) {
+        const url = galleryVideoUrl(item);
+        if (url) {
+          tile = document.createElement('a');
+          tile.href = url;
+          tile.append(img);
+        }
+      }
+      let cap = '';
+      if (first && label) {
+        cap = document.createElement('p');
+        cap.textContent = label;
+      }
+      first = false;
+      rows.push([tile, cap]);
+    });
+  });
+  return rows;
+}
+
 export default function parse(element, { document }) {
   const cells = [];
+
+  const galleryMain = element.matches('.gallery-main-wrapper')
+    ? element
+    : element.querySelector('.gallery-main-wrapper');
+  if (galleryMain && galleryMain.querySelector('.gallery-wrapper .gallery-photo')) {
+    const rows = galleryTiles(galleryMain, document);
+    if (rows.length) {
+      const block = WebImporter.Blocks.createBlock(document, { name: 'photo-mosaic', cells: rows });
+      element.replaceWith(block);
+      return;
+    }
+  }
 
   let tiles = Array.from(element.querySelectorAll('.news-slide'));
   if (!tiles.length) tiles = Array.from(element.querySelectorAll('figure'));

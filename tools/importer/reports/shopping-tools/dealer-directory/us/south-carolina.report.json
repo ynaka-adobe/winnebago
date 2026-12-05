@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/dealer-directory/us/south-carolina",
+  "path": "shopping-tools/dealer-directory/us/south-carolina",
+  "timestamp": "2026-12-04T19:51:29.558Z",
+  "title": "Find an Authorized Winnebago Dealer in . Qualified staff waiting to meet all your needs.",
+  "template": "product-gallery",
+  "blocks": [
+    "section-nav",
+    "cards-dealer"
+  ],
+  "importScript": "dfa324253265"
+}

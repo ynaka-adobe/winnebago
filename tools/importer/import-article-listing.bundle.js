@@ -128,7 +128,61 @@ var CustomImportScript = (() => {
   function cleanText2(el) {
     return (el && el.textContent ? el.textContent : "").replace(/\s+/g, " ").trim();
   }
+  function videoCards(element, document) {
+    const cells = [];
+    element.querySelectorAll(".video-library__video").forEach((video) => {
+      const titleEl = video.querySelector(".video__title, h1, h2, h3, h4");
+      const title = cleanText2(titleEl);
+      const linkEl = video.querySelector("a.video__play-button[href], a[href]");
+      const href = linkEl ? absUrl(linkEl.getAttribute("href")) : "";
+      if (!title && !href) return;
+      const body = [];
+      const h = document.createElement(titleEl && /^H[1-6]$/.test(titleEl.tagName) ? titleEl.tagName.toLowerCase() : "h3");
+      if (href) {
+        const a = document.createElement("a");
+        a.href = href;
+        a.textContent = title || href;
+        h.append(a);
+      } else {
+        h.textContent = title;
+      }
+      body.push(h);
+      [".video__date", ".video__views"].forEach((sel) => {
+        const t = cleanText2(video.querySelector(sel));
+        if (!t) return;
+        const p = document.createElement("p");
+        p.textContent = t;
+        body.push(p);
+      });
+      const sub = video.querySelector(".video__subtitle");
+      if (sub) {
+        sub.textContent.split(/\n+/).map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean).forEach((line) => {
+          const p = document.createElement("p");
+          p.textContent = line;
+          body.push(p);
+        });
+      }
+      const srcImg = video.querySelector(".video__image-container img[src], img[src]");
+      let imageCell = "";
+      if (srcImg) {
+        const img = document.createElement("img");
+        img.src = absUrl(srcImg.getAttribute("src"));
+        img.alt = (srcImg.getAttribute("alt") || title).trim();
+        imageCell = img;
+      }
+      cells.push([imageCell, body]);
+    });
+    return cells;
+  }
   function parse2(element, { document }) {
+    if (element.matches(".video-library__list, .video-library__list-container") || element.querySelector(".video-library__video")) {
+      const videoCells = videoCards(element, document);
+      if (videoCells.length) {
+        const block2 = WebImporter.Blocks.createBlock(document, { name: "cards-article (image-dark)", cells: videoCells });
+        element.replaceWith(block2);
+        return;
+      }
+    }
     let items = Array.from(element.querySelectorAll('[id^="Block__ArticleListItem"]')).filter((el) => /^Block__ArticleListItem\d+$/.test(el.id));
     if (!items.length) {
       items = Array.from(element.querySelectorAll(".article-list__item-header")).map((h) => h.closest('[class*="grid__col-"]')).filter((el, i, arr) => el && arr.indexOf(el) === i);
@@ -212,8 +266,41 @@ var CustomImportScript = (() => {
   function cleanText3(el) {
     return (el && el.textContent ? el.textContent : "").replace(/\s+/g, " ").trim();
   }
-  function parse3(element, { document }) {
+  function compactPager(element, document) {
+    const box = element.matches(".video-pagination-container") ? element : element.querySelector(".video-pagination-container") || element;
+    const clone = box.cloneNode(true);
+    clone.querySelectorAll("button, .u-sr-only, script").forEach((n) => n.remove());
+    const m = cleanText3(clone).match(/page\s+(\d+)\s+of\s+(\d+)/i);
+    if (!m) return null;
+    const cur = parseInt(m[1], 10);
+    const total = parseInt(m[2], 10);
+    const link = (label, page) => {
+      const a = document.createElement("a");
+      a.href = `?Page=${page}`;
+      a.textContent = label;
+      return a;
+    };
     const cells = [];
+    if (box.querySelector('[id$="__prev"], button[class*="prev"]')) cells.push([link("Previous", Math.max(1, cur - 1))]);
+    cells.push([`Page ${cur} of ${total}`]);
+    if (box.querySelector('[id$="__next"], button[class*="next"]')) cells.push([link("Next", Math.min(total, cur + 1))]);
+    return cells;
+  }
+  function parse3(element, { document }) {
+    if (element.matches(".video-library__pagination, .video-pagination-container") || element.querySelector(".video-pagination-container")) {
+      const altCells = compactPager(element, document);
+      if (altCells) {
+        const block2 = WebImporter.Blocks.createBlock(document, { name: "pagination (alt)", cells: altCells });
+        element.replaceWith(block2);
+        return;
+      }
+    }
+    const cells = [];
+    if (!element.querySelector("li, a[href]")) {
+      element.querySelectorAll("label.tabs__label, .tabs__list > label").forEach((l) => {
+        if (cleanText3(l)) cells.push([cleanText3(l)]);
+      });
+    }
     let items = Array.from(element.querySelectorAll("li"));
     if (!items.length) items = Array.from(element.querySelectorAll("a[href], .pager__num--current"));
     items.forEach((item) => {
@@ -369,12 +456,25 @@ var CustomImportScript = (() => {
       p.append(link);
       content.push(p);
     });
+    if (!media.length && !content.length && cleanText4(element)) {
+      const h = document.createElement("h1");
+      h.textContent = cleanText4(element);
+      content.push(h);
+    }
     if (content.length) cells.push([content]);
     if (!cells.length) cells.push([""]);
+    const section = element.matches("section") ? element : element.querySelector("section") || element;
+    const sectionStyle = (section.getAttribute("style") || "").toLowerCase();
+    const greyBackdrop = /background-color\s*:\s*#7e7e7e\b/.test(sectionStyle);
+    const hasBackdrop = /background-color\s*:/.test(sectionStyle);
+    const darkened = !!element.querySelector(".image-filter--darken");
     let variant = "";
-    if (video) variant = "dark-grey-2";
+    if (video && !hasBackdrop && section.classList.contains("all-electric-header-hero")) variant = "dark-2";
+    else if (video) variant = "dark-grey-2";
+    else if (greyBackdrop && section.classList.contains("paragraphContainerDesignLayout1")) variant = darkened ? "dark-grey" : "grey";
     else if (hiddenHeading || element.querySelector(".screen-height, .paragraph-container--height-screen")) variant = "dark-2";
     else if (element.querySelector(".image-filter--darken")) variant = "dark";
+    else if (element.querySelector(".u-ta-center :is(h1, h2, h3)") && /(^|;)\s*color\s*:\s*#fff(fff)?\b/.test(sectionStyle)) variant = "center";
     const name = variant ? `hero-banner (${variant})` : "hero-banner";
     const block = WebImporter.Blocks.createBlock(document, { name, cells });
     element.replaceWith(block);
@@ -417,7 +517,11 @@ var CustomImportScript = (() => {
     const textRoot = element.querySelector(".fdp__adventure-cta-content-wrapper") || element;
     const imgs = Array.from(mediaRoot.querySelectorAll("img[src]")).filter((i) => !textRoot.contains(i) || mediaRoot === element);
     const primary = mediaRoot.querySelector(".fdp__adventure-cta-product img[src]") || imgs[0];
-    if (primary) media.push(makeImg(primary, document));
+    if (primary) {
+      const img = makeImg(primary, document);
+      img.alt = img.alt.replace(/^-\s*/, "");
+      media.push(img);
+    }
     const video = Array.from(element.querySelectorAll("a[href], iframe[src], video source[src], video[src]")).map((n) => n.getAttribute("href") || n.getAttribute("src")).find((u) => u && VIDEO_RE2.test(u));
     if (video) {
       const p = document.createElement("p");
@@ -428,7 +532,8 @@ var CustomImportScript = (() => {
       media.push(p);
     }
     const content = [];
-    const contentEls = Array.from(textRoot.querySelectorAll("h1, h2, h3, h4, h5, h6, p, ul, ol")).filter((el) => !(mediaRoot !== element && mediaRoot.contains(el))).filter((el) => !(el.parentElement && el.parentElement.closest("p, ul, ol")));
+    const isTextDiv = (el) => el.tagName === "DIV" && Array.from(el.childNodes).some((n) => n.nodeType === 3 && n.textContent.trim()) && !el.querySelector("div, p, ul, ol, h1, h2, h3, h4, h5, h6, img, a.btn");
+    const contentEls = Array.from(textRoot.querySelectorAll("h1, h2, h3, h4, h5, h6, p, ul, ol, div")).filter((el) => el.tagName !== "DIV" || isTextDiv(el)).filter((el) => !(mediaRoot !== element && mediaRoot.contains(el))).filter((el) => !(el.parentElement && el.parentElement.closest("p, ul, ol")));
     contentEls.forEach((el) => {
       if (!cleanText5(el)) return;
       if (/^H[1-6]$/.test(el.tagName)) {
@@ -437,7 +542,12 @@ var CustomImportScript = (() => {
         content.push(h);
         return;
       }
-      const n = el.cloneNode(true);
+      let n = el.cloneNode(true);
+      if (n.tagName === "DIV") {
+        const p = document.createElement("p");
+        p.innerHTML = n.innerHTML;
+        n = p;
+      }
       n.removeAttribute("class");
       n.removeAttribute("style");
       n.querySelectorAll("a[href]").forEach((a) => {
@@ -466,9 +576,19 @@ var CustomImportScript = (() => {
       content.push(p);
     });
     const cells = [[media.length ? media : "", content.length ? content : ""]];
-    const isWideImage = !isAdventureCta && !video && !!element.querySelector('[id^="ParagraphText_"] :is(h1, h2, h3, h4, h5, h6)');
+    const hasCmsHeading = !!element.querySelector('[id^="ParagraphText_"] :is(h1, h2, h3, h4, h5, h6)');
+    const isFeature = !!element.querySelector(".paragraph-container__image-container") && !!element.querySelector('[class*="paragraph-container__text--image"]');
+    const isHalves = element.matches(".paragraphContainerDesignLayout3") || !!element.querySelector("section.paragraphContainerDesignLayout3");
+    const isNarrow = !isAdventureCta && !video && hasCmsHeading && !isHalves && !isFeature && element.matches("div.paragraph-container") && !element.matches(".paragraph-enhanced") && !element.querySelector(".paragraph-enhanced");
+    const isWideImage = !isAdventureCta && !video && !isHalves && !isNarrow && (hasCmsHeading || isFeature);
     let name = isAdventureCta || !video ? "columns-media (image)" : "columns-media";
     if (isWideImage) name = "columns-media (wide-image)";
+    else if (isNarrow) name = "columns-media (narrow-image)";
+    else if (isHalves && !isAdventureCta) {
+      const halves = element.matches("section") ? element : element.querySelector("section.paragraphContainerDesignLayout3");
+      const bandStyle = (halves && halves.getAttribute("style") || "").toLowerCase();
+      name = /background-color\s*:\s*#ce0e2d\b/.test(bandStyle) ? "columns-media (red)" : "columns-media";
+    }
     const block = WebImporter.Blocks.createBlock(document, { name, cells });
     element.replaceWith(block);
   }
@@ -494,6 +614,47 @@ var CustomImportScript = (() => {
   }
   function parse6(element, ctx) {
     const { document } = ctx;
+    if (element.closest(".video__content")) {
+      const out = [];
+      element.querySelectorAll("h1, h2, h3, h4, h5, h6, p").forEach((el) => {
+        const t = (el.textContent || "").replace(/\s+/g, " ").trim();
+        if (!t) return;
+        const n = document.createElement(/^H[1-6]$/.test(el.tagName) ? el.tagName.toLowerCase() : "p");
+        n.textContent = t;
+        out.push(n);
+      });
+      if (out.length) element.replaceWith(...out);
+      return;
+    }
+    const radios = Array.from(element.querySelectorAll('input[type="radio"]'));
+    if (radios.length && !element.querySelector("a[href]")) {
+      const rows = [];
+      radios.forEach((input) => {
+        const id = input.getAttribute("id");
+        const lbl = id && element.querySelector(`label[for="${id}"]`) || input.closest("label") || (input.nextElementSibling && input.nextElementSibling.tagName === "LABEL" ? input.nextElementSibling : null);
+        const text = (lbl && lbl.textContent || input.getAttribute("value") || "").replace(/\s+/g, " ").trim();
+        if (!text) return;
+        const p = document.createElement("p");
+        if (input.hasAttribute("checked")) {
+          const strong = document.createElement("strong");
+          strong.textContent = text;
+          p.append(strong);
+        } else {
+          p.textContent = text;
+        }
+        rows.push([p]);
+      });
+      if (rows.length) {
+        const labels = Array.from(element.querySelectorAll("h1, h2, h3, h4, h5, h6, legend")).map((h) => (h.textContent || "").replace(/\s+/g, " ").trim()).filter(Boolean).map((t) => {
+          const p = document.createElement("p");
+          p.textContent = t;
+          return [p];
+        });
+        const block2 = WebImporter.Blocks.createBlock(document, { name: "section-nav", cells: [...labels, ...rows] });
+        element.replaceWith(block2);
+        return;
+      }
+    }
     const hasPhoto = element.querySelector("img, picture");
     const hasCopy = Array.from(element.querySelectorAll("p")).some((p) => (p.textContent || "").trim().length > 60);
     if (hasPhoto && hasCopy) {
@@ -504,7 +665,11 @@ var CustomImportScript = (() => {
     const seen = /* @__PURE__ */ new Set();
     const anchors = Array.from(element.querySelectorAll("a[href]")).filter((a) => !a.closest('[aria-hidden="true"]') || linkLabel(a));
     anchors.forEach((a) => {
-      const rawHref = a.getAttribute("href") || "";
+      let rawHref = a.getAttribute("href") || "";
+      if (/^javascript:/i.test(rawHref) && a.getAttribute("data-target-selector")) {
+        const slug = linkLabel(a).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        if (slug) rawHref = `#${slug}`;
+      }
       if (!rawHref || /^(javascript:|mailto:|tel:)/i.test(rawHref)) return;
       const label = linkLabel(a);
       if (!label) return;
@@ -697,13 +862,68 @@ var CustomImportScript = (() => {
     });
     return [makeImg2(card.querySelector(".product-list__grid-item__image img, img"), document), body];
   }
+  function floorplanCard(card, document) {
+    const body = [];
+    const heading = card.querySelector("h1, h2, h3, h4, h5, h6");
+    if (heading && cleanText6(heading)) {
+      const h = document.createElement("h3");
+      h.textContent = cleanText6(heading);
+      body.push(h);
+    }
+    const callout = cleanText6(card.querySelector(".floorplan-tab-callout"));
+    if (callout) body.push(makeP(callout, document));
+    const price = cleanText6(card.querySelector(".starting-price"));
+    if (price) body.push(makeP(price, document));
+    const stats = Array.from(card.querySelectorAll(".floorplan-data--cell")).map((cell) => {
+      const label = cleanText6(cell.querySelector("strong, b"));
+      const value = cleanText6(cell).replace(label, "").trim();
+      return { value, label };
+    }).filter((s) => s.value || s.label);
+    if (stats.length) {
+      const ul = document.createElement("ul");
+      stats.forEach(({ value, label }) => {
+        const li = document.createElement("li");
+        const strong = document.createElement("strong");
+        strong.textContent = value || label;
+        li.append(strong);
+        if (value && label) li.append(document.createTextNode(` ${label}`));
+        ul.append(li);
+      });
+      body.push(ul);
+    }
+    body.push(...richParagraphs(card, document, (p) => !!p.closest(".paragraph-container__button, .floorplan-data")));
+    Array.from(card.querySelectorAll(".paragraph-container__button a[href]")).forEach((a) => {
+      const p = makeLinkP(a, document);
+      if (p) body.push(p);
+    });
+    const imgEl = card.querySelector("img[src]");
+    let image = makeImg2(imgEl, document);
+    const imgLink = imgEl && imgEl.closest("a[href]");
+    if (image && imgLink && !/^(#|javascript:)/i.test(imgLink.getAttribute("href"))) {
+      const a = document.createElement("a");
+      a.href = absUrl6(imgLink.getAttribute("href"));
+      a.append(image);
+      image = a;
+    }
+    return [image, body];
+  }
+  function floorplanCards(element) {
+    if (!element.querySelector('.floorplan-data, [id^="ParagraphText_"]')) return [];
+    if (!element.matches(".tabbed-content-tab, .floorplan-tabs") && !element.closest(".floorplan-tabs") && !element.querySelector(".floorplan-data")) return [];
+    return Array.from(element.querySelectorAll("div.paragraph-container")).filter((c) => c.querySelector('[id^="ParagraphText_"]') && (c.querySelector(".floorplan-data") || c.querySelector("img[src]"))).filter((c, i, arr) => !arr.some((o) => o !== c && c.contains(o)));
+  }
   function parse7(element, { document }) {
     const cells = [];
     const intro = [];
     let isAlt = false;
     let isLight = false;
+    let isRed = false;
+    const floorplans = element.querySelector(".paragraph-card, .class-page__model-lineup-card, .product-list__grid-item") ? [] : floorplanCards(element);
     const lineup = element.matches(".class-page__model-lineup-cards") ? Array.from(element.querySelectorAll(":scope > .class-page__model-lineup-card")) : Array.from(element.querySelectorAll(".class-page__model-lineup-card"));
-    if (lineup.length) {
+    if (floorplans.length) {
+      isRed = floorplans.some((c) => cleanText6(c.querySelector(".floorplan-tab-callout")));
+      floorplans.forEach((card) => cells.push(floorplanCard(card, document)));
+    } else if (lineup.length) {
       isAlt = true;
       lineup.forEach((card) => cells.push(lineupCard(card, document)));
     } else if (element.querySelector(".product-list__grid-item")) {
@@ -735,6 +955,7 @@ var CustomImportScript = (() => {
     let name = "cards-product";
     if (isAlt) name = "cards-product (alt)";
     else if (isLight) name = "cards-product (light)";
+    else if (isRed) name = "cards-product (red)";
     const block = WebImporter.Blocks.createBlock(document, { name, cells: rows });
     if (intro.length) element.before(...intro);
     element.replaceWith(block);
@@ -916,6 +1137,25 @@ var CustomImportScript = (() => {
       });
     }
     if (hookName === "afterTransform") {
+      safeQueryAll(root, 'a[onclick*="OpenVideoModal"]').forEach((a) => {
+        const m = (a.getAttribute("onclick") || "").match(/OpenVideoModal\(\s*['"`]([\w-]{6,})['"`]/);
+        if (m) a.setAttribute("href", `https://www.youtube.com/watch?v=${m[1]}`);
+        a.removeAttribute("role");
+        if (/^play video$/i.test(a.getAttribute("title") || "")) a.removeAttribute("title");
+      });
+      safeQueryAll(root, "#Block__UserComments .comment-detail button").forEach((el) => el.remove());
+      safeQueryAll(root, "#Block__UserComments span.u-bold").forEach((span) => {
+        const strong = document.createElement("strong");
+        while (span.firstChild) strong.appendChild(span.firstChild);
+        span.replaceWith(strong);
+      });
+      safeQueryAll(root, "#Block__UserComments p.u-italic").forEach((p) => {
+        if (p.querySelector("em, i")) return;
+        const em = document.createElement("em");
+        while (p.firstChild) em.appendChild(p.firstChild);
+        p.appendChild(em);
+      });
+      safeQueryAll(root, ".video-library__pagination button").forEach((el) => el.remove());
       removeAll(root, [
         "#Top",
         "#mobileTop",
@@ -926,8 +1166,21 @@ var CustomImportScript = (() => {
         "body > div.endpoints",
         "body > div.events-order-context",
         "div.endpoints[data-models]",
-        "div.events-order-context[data-context]"
+        "div.events-order-context[data-context]",
+        // Body-level utility holders on content pages: the Salesforce (Aura / Lightning Out)
+        // error holder, the Rollick widget host and the Bing UET beacon wrapper (zero-size,
+        // hidden; its tracking <img> is removed below, the wrapper div would stay behind).
+        "#auraErrorMessage",
+        "#rollick-flux-host",
+        '[id^="batBeacon"]',
+        // PhotoSwipe lightbox UI on product gallery pages (#Block__Gallery .pswp): only viewer
+        // controls ("Close", "Previous slide Next slide"), no photos (they live in .gallery-photo).
+        ".pswp"
       ]);
+      safeQueryAll(root, "ul.breadcrumb, .dynamicweb-map").forEach((el) => {
+        if (!el.isConnected || el.closest("table") || el.querySelector("table th")) return;
+        el.remove();
+      });
       removeAll(root, ['script[type="text/x-template"]']);
       safeQueryAll(root, "[data-template]").forEach((el) => {
         const hasMedia = el.querySelector("img, picture, video, iframe");
@@ -945,6 +1198,15 @@ var CustomImportScript = (() => {
         // Rating") and the hidden "Contact Dealer" form panel are result templates, not content.
         '[id^="Block__DealerLocatorWidget"] .modal-container',
         "#DealerFormContainer",
+        // Compare Floorplans tray (#compareFloorplansContainer, floorplan finder pages): a
+        // script-driven sticky widget whose selection slots, "Reset Selections / Close /
+        // Compare" controls and comparison-table templates would otherwise land as stray
+        // headings and paragraphs after the listing. The listing-toolbar block carries the
+        // Compare toggle.
+        "#compareFloorplansContainer",
+        // Easy Price "Learn More" pop-up of the model finder results (#FmrContainer): opened
+        // from a result card's price, not page content.
+        "#FmrContainer #EasyPrice_LearnMoreModal",
         ".modal__close-btn",
         ".modal-overlay",
         'label[id*="ModalTrigger"]',
@@ -987,6 +1249,16 @@ var CustomImportScript = (() => {
         if (!el.querySelector(BLOCK_CONTENT)) return;
         const parent = el.parentNode;
         if (!parent) return;
+        const href = el.tagName === "A" ? el.getAttribute("href") : null;
+        if (href && !/^(#|javascript:)/i.test(href)) {
+          const heading = el.querySelector("h1, h2, h3, h4, h5, h6");
+          if (heading && !heading.querySelector("a") && heading.textContent.trim()) {
+            const link = el.ownerDocument.createElement("a");
+            link.setAttribute("href", href);
+            while (heading.firstChild) link.appendChild(heading.firstChild);
+            heading.appendChild(link);
+          }
+        }
         while (el.firstChild) parent.insertBefore(el.firstChild, el);
         el.remove();
       });
@@ -1001,13 +1273,13 @@ var CustomImportScript = (() => {
       safeQueryAll(root, "table").forEach((table) => {
         if (!table.isConnected) return;
         const name = blockName(table);
-        if (!/^(cards category|table comparison)\b/.test(name)) return;
+        if (!/^(cards category|table comparison|accordion faq)\b/.test(name)) return;
         let next = table.nextElementSibling;
         let joined = false;
         while (next && next.tagName === "TABLE" && sameBlock(name, blockName(next))) {
           joined = true;
-          const rows = Array.from(next.querySelectorAll("tr")).slice(1);
-          const body = table.querySelector("tbody") || table;
+          const rows = Array.from(next.querySelectorAll(":scope > tbody > tr, :scope > thead > tr, :scope > tr")).slice(1);
+          const body = table.querySelector(":scope > tbody") || table;
           rows.forEach((row) => body.appendChild(row));
           const after = next.nextElementSibling;
           next.remove();
@@ -1033,7 +1305,7 @@ var CustomImportScript = (() => {
   }
 
   // tools/importer/transformers/winnebago-sections.js
-  var CHROME_SECTION_IDS = /* @__PURE__ */ new Set(["page-utilities", "order-context"]);
+  var CHROME_SECTION_IDS = /* @__PURE__ */ new Set(["page-utilities", "order-context", "form-error-holder"]);
   var MARKER = "data-excat-section-id";
   var FIRST_MARKER = "data-excat-first-section";
   function resolve(root, selectors) {

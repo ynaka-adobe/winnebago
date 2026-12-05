@@ -413,3 +413,34 @@ main .columns-media.red a.button:focus {
     padding: 60px;
   }
 }
+
+/* narrow-image with a CTA button (JS adds columns-media-has-cta): compact logo, left-aligned pill CTA */
+.columns-media.narrow-image.columns-media-has-cta .columns-media-content-col .button-container {
+  margin: 12px 0 0;
+}
+
+main .columns-media.narrow-image.columns-media-has-cta a.button:any-link {
+  display: inline-block;
+  margin: 0;
+  border-radius: var(--button-radius, 24px);
+  padding: 12px 26px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+@media (width >= 900px) {
+  .columns-media.narrow-image.columns-media-has-cta {
+    max-width: 840px;
+    margin-inline: auto;
+  }
+
+  .columns-media.narrow-image.columns-media-has-cta .columns-media-img-col {
+    flex: 0 0 18%;
+    align-self: flex-start;
+    padding: 0;
+  }
+
+  .columns-media.narrow-image.columns-media-has-cta .columns-media-content-col {
+    flex: 1 1 auto;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/grand-national-rally",
+  "path": "owners/grand-national-rally",
+  "timestamp": "2026-12-05T00:23:50.880Z",
+  "title": "Camp Winnebago | Winnebago",
+  "template": "model-category",
+  "blocks": [
+    "cards-category",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "section-nav",
+    "embed-media"
+  ],
+  "importScript": "41a3f41b1dd9"
+}

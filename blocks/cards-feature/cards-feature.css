@@ -61,3 +61,49 @@
     gap: 24px;
   }
 }
+
+/* option: tiles - image on top, centred linked title and copy (dealers-only portal tiles) */
+.cards-feature.tiles > ul > li {
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.cards-feature.tiles .cards-feature-card-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 373 / 201;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cards-feature.tiles .cards-feature-card-body {
+  padding-top: 20px;
+}
+
+.cards-feature.tiles .cards-feature-card-body h3 {
+  margin: 0 0 20px;
+  font-size: 36px; /* source 44px; the self-hosted UnitedSans-Heavy runs wider */
+  font-weight: 300;
+  letter-spacing: normal;
+  line-height: 44px;
+}
+
+.cards-feature.tiles .cards-feature-card-body h3 a:any-link {
+  color: var(--heading-color);
+  text-decoration: none;
+}
+
+.cards-feature.tiles .cards-feature-card-body p {
+  margin: 0 0 5px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+@media (width >= 900px) {
+  .cards-feature.tiles > ul {
+    gap: 40px;
+    padding: 50px 0 40px;
+  }
+}

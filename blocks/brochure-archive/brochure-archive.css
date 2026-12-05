@@ -1,0 +1,102 @@
+/*
+ * brochure-archive: source styled dropdown (winnebago.com .dropdown.dw-mod,
+ * Shopping Tools "Previous Models" list): white toggle with a navy rule and a red
+ * chevron, opening a white list of links below it (tile width, 480px at desktop).
+ */
+.brochure-archive {
+  position: relative;
+  max-width: 480px;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+main .brochure-archive .brochure-archive-toggle {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 14px 50px 14px 22px;
+  border-width: 1px 1px 2px;
+  border-style: solid;
+  border-color: rgb(241 242 242) rgb(241 242 242) var(--brand-navy);
+  border-radius: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: inherit;
+  font-size: inherit;
+  letter-spacing: normal;
+  line-height: inherit;
+  text-align: left;
+}
+
+main .brochure-archive .brochure-archive-toggle:not(:disabled):hover,
+main .brochure-archive .brochure-archive-toggle:not(:disabled):focus {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  box-shadow: inset 0 -2px 0;
+  outline: none;
+}
+
+/* chevron (source fa-angle-down, red, 1.4em) */
+.brochure-archive .brochure-archive-toggle::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 22px;
+  width: 8px;
+  height: 8px;
+  border-right: 3px solid var(--brand-red);
+  border-bottom: 3px solid var(--brand-red);
+  transform: translateY(-70%) rotate(45deg);
+}
+
+.brochure-archive .brochure-archive-toggle[aria-expanded='true']::after {
+  transform: translateY(-30%) rotate(-135deg);
+}
+
+.brochure-archive .brochure-archive-list {
+  position: absolute;
+  z-index: 100;
+  top: 100%;
+  left: 0;
+  box-sizing: border-box;
+  width: 100%;
+  max-height: 300px;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid rgb(211 211 211);
+  background-color: var(--background-color);
+  box-shadow: 0 3px 6px rgb(0 0 0 / 17.6%);
+  list-style: none;
+  text-align: left;
+  scrollbar-color: rgb(179 181 184) var(--background-color);
+}
+
+.brochure-archive .brochure-archive-list[hidden] {
+  display: none;
+}
+
+.brochure-archive .brochure-archive-list li {
+  margin: 0;
+  color: inherit;
+}
+
+main .brochure-archive .brochure-archive-list a:any-link {
+  display: block;
+  padding: 14px 22px;
+  border-bottom: 2px solid rgb(241 242 242);
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+main .brochure-archive .brochure-archive-list a:hover {
+  background-color: rgb(228 228 228);
+}
+
+main .brochure-archive .brochure-archive-list a:focus {
+  outline: none;
+  color: var(--brand-red);
+}

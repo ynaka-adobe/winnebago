@@ -18,11 +18,28 @@
   "contentPattern": {
     "structure": "one row per chip: optional icon | label (link = plain link chip) | optional filter value",
     "buttonCount": 0,
-    "imageCount": 1
+    "imageCount": 1,
+    "facetOptions": "price-range-inputs / collapsible-checkbox-list / sidebar use group rows instead of chips: [label | values]. A list (ul or one value per paragraph) renders a collapsible checkbox group (Bed Type: Bunk, Flex, ...); a number renders a $ price input and two consecutive number rows (Min Price | 0, Max Price | 480270) form a min/max range; a one-cell heading row is the sidebar title; a one-cell text row is a reset button. collapsible-checkbox-list starts groups closed; sidebar wraps everything in an aside that collapses behind a toggle under 900px. All emit model-filters:change with { filter, value, pressed, active, filters, price }, consumed by model-listing."
   },
-  "options": [],
+  "options": [
+    {
+      "class": "price-range-inputs",
+      "label": "Price Range Inputs"
+    },
+    {
+      "class": "collapsible-checkbox-list",
+      "label": "Collapsible Checkbox List"
+    },
+    {
+      "class": "sidebar",
+      "label": "Sidebar"
+    }
+  ],
   "memberVariantIds": [
-    "v_995bcf1bbc7a"
+    "v_995bcf1bbc7a",
+    "v_79200bae8f73",
+    "v_801db2b2e80c",
+    "v_40c5fc86c389"
   ],
   "usage": {
     "pagesUsing": [

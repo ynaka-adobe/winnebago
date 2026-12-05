@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/change-of-address-subscribe",
+  "path": "owners/owner-resources/change-of-address-subscribe",
+  "timestamp": "2026-12-04T20:35:52.089Z",
+  "title": "Change of Address - Subscribe - Winnebago",
+  "template": "text-page",
+  "blocks": [
+    "web-form"
+  ],
+  "importScript": "cdb526b48782"
+}

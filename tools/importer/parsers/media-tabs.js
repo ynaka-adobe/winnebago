@@ -273,7 +273,147 @@ function parseTabbedContent(element, document) {
   return cells;
 }
 
+// Source 3 - product specifications tab (#Block__Specifications > section): spec
+// categories #MoreSpecs > .accordeon-item (label .show-content, panel .faq-answer-wrapper).
+// Instance: #Block__Specifications #MoreSpecs (the category list), or - older mapping - the
+// "Show all / Hide all" column (div.show-hide-all-specs) beside div#product-specs, from
+// which the list is looked up. Each category becomes one tab; panel lines (<div> rows,
+// <br> separated <p> lines) become list items, a bold "Optional Equipment:" line becomes a
+// bold paragraph that starts a new list. The list is consumed and the Show/Hide toggle
+// (UI chrome that only drives the source accordion) is dropped, so neither is imported as
+// default content; #WeightsMeasurements stays for table-comparison.
+function isSpecsInstance(element) {
+  return element.matches('#MoreSpecs, .show-hide-all-specs')
+    || !!element.querySelector(':scope > .show-hide-all-specs')
+    || (!!element.closest('#Block__Specifications') && !!element.querySelector(':scope > .accordeon-item'));
+}
+
+function specCategories(element) {
+  const section = element.closest('#Block__Specifications') || element.closest('section') || element.parentElement;
+  const more = element.querySelector(':scope > .accordeon-item')
+    ? element
+    : (section && section.querySelector('#MoreSpecs'));
+  const toggle = section && section.querySelector('.show-hide-all-specs');
+  const toggleCol = toggle && !toggle.contains(element)
+    ? (toggle.parentElement && toggle.parentElement.children.length === 1 && toggle.parentElement !== section ? toggle.parentElement : toggle)
+    : null;
+  if (!more) return { more: null, items: [], toggle: toggleCol };
+  const items = Array.from(more.querySelectorAll('.accordeon-item'))
+    .filter((it) => !it.parentElement.closest('.accordeon-item'));
+  return { more, items, toggle: toggleCol };
+}
+
+function specPanel(root, document) {
+  const out = [];
+  let list = null;
+  const addLine = (nodes) => {
+    const li = document.createElement('li');
+    nodes.forEach((c) => appendInline(li, c, document));
+    while (li.firstChild && li.firstChild.nodeType === 3 && !li.firstChild.textContent.trim()) li.firstChild.remove();
+    while (li.lastChild && li.lastChild.nodeType === 3 && !li.lastChild.textContent.trim()) li.lastChild.remove();
+    if (!cleanText(li)) return;
+    if (li.firstChild.nodeType === 3) li.firstChild.textContent = li.firstChild.textContent.replace(/^\s+/, '');
+    if (li.lastChild.nodeType === 3) li.lastChild.textContent = li.lastChild.textContent.replace(/\s+$/, '');
+    // a line that is only bold text ending with ':' is a sub-heading ("Optional Equipment:")
+    const strongOnly = li.children.length === 1 && /^(STRONG|B)$/.test(li.children[0].tagName)
+      && cleanText(li.children[0]) === cleanText(li);
+    if (strongOnly && /:\s*$/.test(cleanText(li))) {
+      const p = document.createElement('p');
+      const s = document.createElement('strong');
+      s.textContent = cleanText(li);
+      p.append(s);
+      out.push(p);
+      list = null;
+      return;
+    }
+    if (!list) {
+      list = document.createElement('ul');
+      out.push(list);
+    }
+    list.append(li);
+  };
+  // split a container's inline children on <br> into lines
+  const splitLines = (el) => {
+    let buf = [];
+    Array.from(el.childNodes).forEach((c) => {
+      if (c.nodeType === 1 && c.tagName === 'BR') {
+        addLine(buf);
+        buf = [];
+      } else buf.push(c);
+    });
+    addLine(buf);
+  };
+  const walk = (el) => {
+    Array.from(el.children).forEach((c) => {
+      if (/^(SCRIPT|STYLE|BUTTON)$/.test(c.tagName)) return;
+      if (c.tagName === 'UL' || c.tagName === 'OL') {
+        c.querySelectorAll(':scope > li').forEach((li) => addLine(Array.from(li.childNodes)));
+        return;
+      }
+      if (c.tagName === 'TABLE') {
+        list = null;
+        out.push(c.cloneNode(true));
+        return;
+      }
+      if (c.tagName === 'IMG') {
+        const p = document.createElement('p');
+        p.append(makeImg(c, document));
+        out.push(p);
+        list = null;
+        return;
+      }
+      const blockKids = c.querySelector(':scope > div, :scope > p, :scope > ul, :scope > ol, :scope > table');
+      if (blockKids) walk(c);
+      else splitLines(c);
+    });
+  };
+  walk(root);
+  return out;
+}
+
+function parseSpecifications(element, document) {
+  const { more, items, toggle } = specCategories(element);
+  const cells = [];
+  items.forEach((it) => {
+    const label = cleanText(it.querySelector('.show-content') || it.querySelector('.pdp__specification-selector-text'));
+    if (!label) return;
+    const root = it.querySelector('.faq-answer-wrapper .faq-answer-wrapper') || it.querySelector('.faq-answer-wrapper');
+    const panel = root ? specPanel(root, document) : [];
+    cells.push([label, panel.length ? panel : '']);
+  });
+  if (cells.length) {
+    if (more && more !== element && !more.contains(element)) more.remove();
+    if (toggle && toggle !== element && !toggle.contains(element) && !element.contains(toggle)) toggle.remove();
+  }
+  return cells;
+}
+
 export default function parse(element, { document, params }) {
+  if (isSpecsInstance(element)) {
+    const specCells = parseSpecifications(element, document);
+    if (!specCells.length) {
+      // no spec categories: a lone Show/Hide toggle is UI chrome only; an empty list stays
+      if (element.querySelector('.show-hide-all-specs') || element.matches('.show-hide-all-specs')) element.remove();
+      return;
+    }
+    // the visible "MSRP Disclaimer" note (.legal-disclaimer-container) under the spec list
+    // stays as default content after the block
+    const notes = [];
+    element.querySelectorAll('.legal-disclaimer-container').forEach((box) => {
+      box.querySelectorAll('h1, h2, h3, h4, h5, h6, p').forEach((el) => {
+        if (el.querySelector('p')) return; // source nests <p><p>…</p></p>: keep the inner one
+        const t = (el.textContent || '').replace(/\s+/g, ' ').trim();
+        if (!t) return;
+        const n = document.createElement(/^H[1-6]$/.test(el.tagName) ? el.tagName.toLowerCase() : 'p');
+        n.textContent = t;
+        notes.push(n);
+      });
+    });
+    const specBlock = WebImporter.Blocks.createBlock(document, { name: 'media-tabs', cells: specCells });
+    element.replaceWith(specBlock, ...notes);
+    return;
+  }
+
   const isTabbedContent = element.matches('.tabbed-content')
     || (!element.matches('ul') && !!element.querySelector('.tabbed-content-tab'));
   const cells = isTabbedContent

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/rent-a-winnebago",
+  "path": "shopping-tools/rent-a-winnebago",
+  "timestamp": "2026-12-04T22:39:54.060Z",
+  "title": "Locate a Dealer - Winnebago",
+  "template": "dealer-locator",
+  "blocks": [
+    "dealer-locator"
+  ],
+  "importScript": "9174d0d68724"
+}

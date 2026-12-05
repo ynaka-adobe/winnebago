@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/dealer-directory/ca/british-columbia",
+  "path": "shopping-tools/dealer-directory/ca/british-columbia",
+  "timestamp": "2026-12-04T19:37:12.840Z",
+  "title": "Find an Authorized Winnebago Dealer in . Qualified staff waiting to meet all your needs.",
+  "template": "product-gallery",
+  "blocks": [
+    "section-nav",
+    "cards-dealer"
+  ],
+  "importScript": "c3ed0df136e5"
+}

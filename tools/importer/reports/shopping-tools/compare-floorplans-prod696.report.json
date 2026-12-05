@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/compare-floorplans?mainProductId=PROD696",
+  "path": "shopping-tools/compare-floorplans-prod696",
+  "timestamp": "2026-12-04T20:37:14.532Z",
+  "title": "Winnebago Product Models | Explore RV's & Trailers",
+  "template": "inventory-detail",
+  "blocks": [
+    "cards-category",
+    "cards-category",
+    "model-filters",
+    "model-listing"
+  ],
+  "importScript": "a623500a9a12"
+}

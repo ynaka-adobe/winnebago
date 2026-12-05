@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/careers/specialty-vehicles",
+  "path": "careers/specialty-vehicles",
+  "timestamp": "2026-12-05T00:24:30.520Z",
+  "title": "Specialty Vehicles - Winnebago",
+  "template": "text-page",
+  "blocks": [
+    "cards-category"
+  ],
+  "importScript": "c5b957bf9af7"
+}

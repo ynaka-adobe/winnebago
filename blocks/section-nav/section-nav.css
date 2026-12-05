@@ -112,6 +112,52 @@
   }
 }
 
+/* options: "Include:" label + radio-style choices, bold row checked
+   (source .dealer-directory-vehicle-type: #f2f2f2 bar, 125px options, 17px ring, 7px dot) */
+.section-nav.text.options .section-nav-list ul {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  background-color: #f2f2f2;
+}
+
+.section-nav.text.options .section-nav-item {
+  flex: 0 0 auto;
+}
+
+.section-nav.text.options .section-nav-label {
+  margin-bottom: 20px;
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  line-height: 16px;
+}
+
+.section-nav.text.options .section-nav-option {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 125px;
+  height: 30px;
+  padding-top: 3px;
+  font-size: 16px;
+  line-height: 17px;
+}
+
+.section-nav.text.options .section-nav-option::before {
+  content: "";
+  box-sizing: border-box;
+  flex: none;
+  width: 17px;
+  height: 17px;
+  margin-right: 5px;
+  border: 1px solid #d1d1d1;
+  border-radius: 99px;
+}
+
+.section-nav.text.options .section-nav-option.active::before {
+  background: radial-gradient(circle, var(--list-item-color) 3.5px, transparent 4px);
+}
+
 /* video library categories (section style video-library, source ul.video-search__categories):
    large uppercase UnitedSans-Black labels spread across a centred 70% row, no underline */
 main .section.video-library .section-nav.links .section-nav-list ul {

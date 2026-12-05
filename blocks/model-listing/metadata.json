@@ -1,0 +1,58 @@
+{
+  "variantName": "model-listing",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T16:55:58.082Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/shopping-tools/compare-floorplans",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + heading + text + image + field",
+    "purpose": "filterable, sortable results grid of floorplans (default) or models, with compare selection and load more"
+  },
+  "contentPattern": {
+    "structure": "optional config rows (Source = JSON sheet link, Page Size, Load More label, Compare label) + one row per card: image cell | body (heading name, type / description / Starting at $price paragraphs, CTA link) | optional specs cell (Key: Value lines shown on the card, e.g. Sleeps: 3, Length: 15 ft 11 in) | optional hidden filter-tags cell (Key: v1, v2 lines, e.g. Class: Class A, Bed Type: Queen). Filters via model-filters:change, sorts and switches Models/Floorplans view via listing-toolbar:change, emits model-listing:compare.",
+    "buttonCount": 1,
+    "imageCount": 1,
+    "hasDescription": true
+  },
+  "options": [
+    {
+      "class": "models",
+      "label": "Models"
+    }
+  ],
+  "memberVariantIds": [
+    "v_ca183802c306",
+    "v_accdd93daa3c",
+    "v_3a956d53d3cb"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/shopping-tools/compare-floorplans",
+      "/models/product/towables",
+      "/models/product/upcoming",
+      "/models/product/motorhomes"
+    ],
+    "reuseCount": 4
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "compare-floorplans results grid",
+      "model category pages (motorhomes, towables, upcoming) model grids"
+    ],
+    "notSuitableFor": [
+      "editorial card rows (use cards-product or cards-category)",
+      "dealer inventory (blocks/inventory)"
+    ]
+  },
+  "variants": {
+    "models": "model cards: tall photo panel, centred name, type, Starting at price and View Model pill; no compare checkbox; Load More after Page Size cards"
+  }
+}

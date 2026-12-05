@@ -101,6 +101,13 @@ export default function decorate(block) {
     });
   });
 
+  // narrow-image with a CTA button (e.g. logo beside heading, copy and a
+  // "Contact a Shopping Concierge" pill): compact logo column, left-aligned CTA
+  if (block.classList.contains('narrow-image')
+    && block.querySelector('.columns-media-content-col .button-container a.button')) {
+    block.classList.add('columns-media-has-cta');
+  }
+
   block.querySelectorAll('picture > img').forEach((img) => {
     const url = new URL(img.src, window.location.href);
     if (url.origin !== window.location.origin || /\.svg$/i.test(url.pathname)) return;

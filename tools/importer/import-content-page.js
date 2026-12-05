@@ -40827,6 +40827,9 @@ function pagePath(originalURL) {
   let rawPath = u.pathname.replace(/\/$/, "").replace(/\.html?$/, "");
   const productId = u.searchParams.get("ProductID") || u.searchParams.get("productid");
   if (productId) rawPath = `${rawPath}-${productId}`;
+  // Floorplan compare pages differ only by mainProductId (compare-floorplans?mainProductId=PROD621).
+  const mainProductId = u.searchParams.get("mainProductId");
+  if (!productId && mainProductId) rawPath = `${rawPath}-${mainProductId}`;
   // Recall notices share one page (recall-display?filename=24V-733+Noncompliance+Turn+Lights):
   // each notice gets its own child page named after the file.
   const filename = u.searchParams.get("filename");

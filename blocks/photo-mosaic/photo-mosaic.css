@@ -119,3 +119,220 @@ main > .section > .photo-mosaic-wrapper:has(.photo-mosaic-caption) {
     padding-right: 40px;
   }
 }
+
+/* lightbox (source PhotoSwipe: black stage, Close + Previous / Next slide) */
+.photo-mosaic .photo-mosaic-lightbox {
+  box-sizing: border-box;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 60px 70px;
+  border: 0;
+  background-color: #000;
+  color: #fff;
+}
+
+.photo-mosaic .photo-mosaic-lightbox::backdrop {
+  background-color: #000;
+}
+
+.photo-mosaic .photo-mosaic-lightbox-bar {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+}
+
+.photo-mosaic .photo-mosaic-lightbox-close {
+  margin: 0;
+}
+
+.photo-mosaic .photo-mosaic-lightbox-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-mosaic .photo-mosaic-lightbox .photo-mosaic-lightbox-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.photo-mosaic .photo-mosaic-lightbox-stage iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.photo-mosaic .photo-mosaic-lightbox-prev,
+.photo-mosaic .photo-mosaic-lightbox-next {
+  position: absolute;
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.photo-mosaic .photo-mosaic-lightbox-prev {
+  left: 11px;
+}
+
+.photo-mosaic .photo-mosaic-lightbox-next {
+  right: 11px;
+}
+
+.photo-mosaic .photo-mosaic-lightbox-prev::before {
+  content: "\2039";
+}
+
+.photo-mosaic .photo-mosaic-lightbox-next::before {
+  content: "\203A";
+}
+
+.photo-mosaic .photo-mosaic-lightbox.single :is(.photo-mosaic-lightbox-prev, .photo-mosaic-lightbox-next) {
+  display: none;
+}
+
+/*
+ * Categories look (product gallery, source .gallery-main-wrapper; class added by the JS):
+ * full-bleed tiles (1 column, 2 from 768px, max 1820px wide), 1px white borders,
+ * each tile = cover photo + centred white icon + red pill label; label hover zooms the photo.
+ */
+main > .section > .photo-mosaic-wrapper:has(.photo-mosaic.categories) {
+  max-width: 1820px;
+  padding: 0;
+}
+
+.photo-mosaic.categories .photo-mosaic-list {
+  grid-template-columns: 1fr;
+}
+
+.photo-mosaic.categories .photo-mosaic-category {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  max-height: 512px;
+  margin: 0;
+  border: 1px solid #fff;
+  line-height: 0;
+}
+
+.photo-mosaic.categories .photo-mosaic-category picture {
+  display: block;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.photo-mosaic.categories .photo-mosaic-category img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  transition: transform 0.25s ease-in;
+}
+
+.photo-mosaic.categories .photo-mosaic-category:has(.photo-mosaic-label:hover, .photo-mosaic-label:focus-visible) img {
+  transform: scale(1.1);
+}
+
+.photo-mosaic.categories .photo-mosaic-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  margin: auto;
+  padding: 10px;
+  line-height: 30px;
+  pointer-events: none;
+}
+
+.photo-mosaic.categories .photo-mosaic-overlay > * {
+  pointer-events: auto;
+}
+
+.photo-mosaic.categories .photo-mosaic-icon {
+  display: block;
+  width: 75px;
+  height: 45px;
+  margin-bottom: 10px;
+  background: center / contain no-repeat;
+}
+
+.photo-mosaic.categories .photo-mosaic-icon-exterior {
+  background-image: url("icons/exterior.svg");
+}
+
+.photo-mosaic.categories .photo-mosaic-icon-interior {
+  background-image: url("icons/interior.svg");
+}
+
+.photo-mosaic.categories .photo-mosaic-icon-video {
+  background-image: url("icons/video.svg");
+}
+
+.photo-mosaic.categories .photo-mosaic-icon-360 {
+  background-image: url("icons/360.svg");
+}
+
+.photo-mosaic.categories button.photo-mosaic-label {
+  width: 100%;
+  margin: 0 0 16px;
+  padding: 12px 28px;
+  border: 2px solid transparent;
+  border-radius: 48px;
+  background-color: var(--brand-red);
+  color: #fff;
+  font-family: var(--display-font-family);
+  font-size: 16px;
+  letter-spacing: 1.4px;
+  line-height: 20px;
+  text-transform: capitalize;
+  transition: 0.2s;
+}
+
+.photo-mosaic.categories button.photo-mosaic-label:hover,
+.photo-mosaic.categories button.photo-mosaic-label:focus-visible {
+  background-color: var(--brand-red-hover);
+  box-shadow: 0 2px 3px 0 rgb(0 0 0 / 30%);
+}
+
+@media (width >= 480px) {
+  .photo-mosaic.categories .photo-mosaic-overlay {
+    width: 50%;
+  }
+}
+
+@media (width >= 768px) {
+  .photo-mosaic.categories .photo-mosaic-list {
+    grid-template-columns: repeat(2, 1fr);
+    max-height: 1024px;
+  }
+
+  .photo-mosaic.categories button.photo-mosaic-label {
+    line-height: 12px;
+  }
+}
+
+@media (width >= 992px) {
+  .photo-mosaic.categories .photo-mosaic-overlay {
+    width: 33.3333%;
+  }
+}

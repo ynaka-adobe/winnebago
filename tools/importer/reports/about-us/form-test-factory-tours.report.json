@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/about-us/form-test-factory-tours",
+  "path": "about-us/form-test-factory-tours",
+  "timestamp": "2026-12-04T22:32:10.859Z",
+  "title": "Form Test - Factory Tours - Winnebago",
+  "template": "discover-landing",
+  "blocks": [
+    "hero-banner",
+    "embed-media",
+    "web-form"
+  ],
+  "importScript": "c265cbbe87d5"
+}

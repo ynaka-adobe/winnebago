@@ -10,7 +10,7 @@ Single block table. Content: rows: [tab label] [media panel: image(s), video/360
 
 ## Supported variations
 
-No variations.
+No authored variations. When every panel is text with a list (no images, embeds or /fragments/ links), e.g. the product spec categories, the block JS renders it as an accordion (`.media-tabs-specs`): round +/- toggles, Show all / Hide all controls.
 
 ## Universal Editor fields
 

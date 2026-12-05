@@ -7,6 +7,8 @@
  * - A label cell with several paragraphs: the first is the feature title,
  *   the rest its description.
  * - A cell containing only a check mark (✓, ✔, yes, check) is flagged for styling.
+ * - A header row starting with "Details" and plain values is a product spec
+ *   table (.table-comparison-specs).
  * Options: grey, dark (header styles).
  */
 
@@ -69,6 +71,11 @@ export default function decorate(block) {
   });
 
   block.dataset.cols = cols;
+  /* product spec table (header "Details" | model names, plain text values) */
+  if (thead.querySelector('th')?.textContent.trim().toLowerCase() === 'details'
+    && !table.querySelector('.table-comparison-feature, .table-comparison-check')) {
+    block.classList.add('table-comparison-specs');
+  }
   const wrapper = document.createElement('div');
   wrapper.className = 'table-comparison-scroll';
   wrapper.append(table);

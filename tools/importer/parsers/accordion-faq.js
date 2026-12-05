@@ -103,7 +103,43 @@ function parseItem(item, document) {
   return [question, answer.length ? answer : ''];
 }
 
+// Ant Design collapse (React apps under #root, e.g. the parts catalog model-year list
+// .searchBox2-contentDiv > .ant-collapse > .ant-collapse-item): dark stacked rows with a
+// chevron -> 'accordion-faq (blue)'. Same 2-cell rows: title = header text (arrow icon
+// dropped); content = .ant-collapse-content-box when rendered (the source loads it on
+// open, so it is usually empty and the cell stays empty). Repeating unit here is
+// div.ant-collapse-item; the DynamicWeb FAQ path below keeps div.accordeon-item.
+function antCollapseCells(element, document) {
+  const items = element.matches('.ant-collapse-item')
+    ? [element]
+    : Array.from(element.querySelectorAll('.ant-collapse-item'))
+      .filter((it) => !it.parentElement.closest('.ant-collapse-item'));
+  return items.map((it) => {
+    const header = it.querySelector(':scope > .ant-collapse-header') || it.querySelector('.ant-collapse-header');
+    let question = '';
+    if (header) {
+      const h = header.cloneNode(true);
+      h.querySelectorAll('.anticon, svg, [role="img"]').forEach((n) => n.remove());
+      question = cleanText(h);
+    }
+    const box = it.querySelector('.ant-collapse-content-box');
+    const answer = box ? answerContent(box, document) : [];
+    if (!question && !answer.length) return null;
+    return [question, answer.length ? answer : ''];
+  }).filter(Boolean);
+}
+
 export default function parse(element, { document }) {
+  if (!element.closest('.accordeon-item')
+    && (element.matches('.ant-collapse, .ant-collapse-item') || element.querySelector('.ant-collapse-item'))) {
+    const antCells = antCollapseCells(element, document);
+    if (antCells.length) {
+      const antBlock = WebImporter.Blocks.createBlock(document, { name: 'accordion-faq (blue)', cells: antCells });
+      element.replaceWith(antBlock);
+      return;
+    }
+  }
+
   // A single item (or its question bar) becomes a one-row block; the cleanup transformer
   // joins neighbouring accordion-faq tables into one block. A wrapper yields every item.
   const own = element.closest('.accordeon-item');

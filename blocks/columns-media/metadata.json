@@ -21,7 +21,7 @@
     "buttonCount": 1,
     "imageCount": 1,
     "hasDescription": true,
-    "notes": "narrow-image: small logo image cell (about 30% wide) beside left-aligned heading + text with inline links; wide-image whose content cell holds a CTA link renders as a left-aligned feature (heading, copy, Learn More text link) and is marked columns-media-feature"
+    "notes": "narrow-image: small logo image cell (about 30% wide) beside left-aligned heading + text with inline links; wide-image whose content cell holds a CTA link renders as a left-aligned feature (heading, copy, Learn More text link) and is marked columns-media-feature; narrow-image whose content cell holds a CTA button (heading, copy, pill link) gets a compact logo column and a left-aligned pill CTA (marked columns-media-has-cta)"
   },
   "options": [
     {
@@ -49,7 +49,8 @@
     "v_f11bb161e067",
     "v_82e5447d953b",
     "v_20d3ef700036",
-    "v_4531ec347e0c"
+    "v_4531ec347e0c",
+    "v_364aab9d0aaa"
   ],
   "usage": {
     "templates": [

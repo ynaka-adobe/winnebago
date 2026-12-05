@@ -1,0 +1,47 @@
+{
+  "variantName": "listing-toolbar",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T16:54:20.495Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/shopping-tools/compare-floorplans",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "button + field",
+    "purpose": "view switch (Models / Floorplans), sort select and compare link above a model listing"
+  },
+  "contentPattern": {
+    "structure": "key/value rows: Compare | link to compare page; Views | list of view names (links navigate, plain text switches the in-page model-listing; bold = active); Sort | list of sort options (Featured, Price: Low to High, ...). An unkeyed row is read as Views. Emits listing-toolbar:change { view, sort }; the compare link shows the count of floorplans selected in model-listing and passes their ids.",
+    "buttonCount": 2,
+    "fieldCount": 1,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_306a01050860",
+    "v_306a01050860-1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/shopping-tools/compare-floorplans",
+      "/models/motorhomes",
+      "/models/towables"
+    ],
+    "reuseCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "Models / Floorplans switch and sort bar on compare-floorplans and model category pages"
+    ],
+    "notSuitableFor": [
+      "page-level tab content (use tabs)",
+      "filter facets (use model-filters)"
+    ]
+  }
+}

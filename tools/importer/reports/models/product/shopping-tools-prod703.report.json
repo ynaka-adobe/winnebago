@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/shopping-tools?ProductID=PROD703",
+  "path": "models/product/shopping-tools-prod703",
+  "timestamp": "2026-12-04T19:04:07.413Z",
+  "title": "",
+  "template": "product-resources",
+  "blocks": [
+    "brochure-archive"
+  ],
+  "importScript": "66a7fbb8c533"
+}

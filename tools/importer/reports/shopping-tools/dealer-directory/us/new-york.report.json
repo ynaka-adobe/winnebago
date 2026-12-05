@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-york",
+  "path": "shopping-tools/dealer-directory/us/new-york",
+  "timestamp": "2026-12-04T19:50:10.440Z",
+  "title": "Find an Authorized Winnebago Dealer in . Qualified staff waiting to meet all your needs.",
+  "template": "product-gallery",
+  "blocks": [
+    "section-nav",
+    "cards-dealer"
+  ],
+  "importScript": "dfa324253265"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/theroadahead",
+  "path": "theroadahead",
+  "timestamp": "2026-12-05T00:26:43.052Z",
+  "title": "Winnebago Product Models | Explore RV's & Trailers",
+  "template": "model-finder",
+  "blocks": [
+    "cards-category",
+    "cards-category",
+    "model-filters",
+    "model-listing"
+  ],
+  "importScript": "9180e25e8765"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule",
+  "path": "owners/camp-winnebago/seminar-schedule",
+  "timestamp": "2026-12-04T20:32:24.943Z",
+  "title": "Seminar Schedule - Winnebago",
+  "template": "text-page",
+  "blocks": [
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq"
+  ],
+  "importScript": "cdb526b48782"
+}

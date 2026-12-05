@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/motorhomes",
+  "path": "models/motorhomes",
+  "timestamp": "2026-12-05T00:27:01.622Z",
+  "title": "Motorhomes - Winnebago",
+  "template": "model-type-finder",
+  "blocks": [
+    "cards-category",
+    "model-filters",
+    "model-listing"
+  ],
+  "importScript": "5d572a86e3ff"
+}

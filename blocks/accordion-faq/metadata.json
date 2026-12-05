@@ -18,11 +18,18 @@
     "structure": "rows: [question] [answer rich text]",
     "rows": "one per FAQ item",
     "buttonCount": 0,
-    "imageCount": 0
+    "imageCount": 0,
+    "blue": "same rows: [label e.g. model year] [body rich text, or a single link to a /fragments/ page loaded on first open]"
   },
-  "options": [],
+  "options": [
+    {
+      "class": "blue",
+      "label": "Blue"
+    }
+  ],
   "memberVariantIds": [
-    "v_ef830f26809f"
+    "v_ef830f26809f",
+    "v_86d7fa1ed569"
   ],
   "usage": {
     "pagesUsing": [

@@ -68,13 +68,21 @@ export default function decorate(block) {
   });
 
   // fall back to plain-text rows (no links)
+  const rows = [...block.children].filter((row) => row.textContent.trim());
+  // "Include:" label row + option rows, one in bold (dealer directory vehicle-type picker)
+  const isOptions = !links.length && rows.length > 1
+    && rows[0].textContent.trim().endsWith(':')
+    && rows.slice(1).some((row) => row.querySelector('strong, b'));
   if (!links.length) {
-    [...block.children].forEach((row) => {
-      const text = row.textContent.trim();
-      if (!text) return;
+    rows.forEach((row, i) => {
       const li = document.createElement('li');
       li.className = 'section-nav-item';
-      li.textContent = text;
+      li.textContent = row.textContent.trim();
+      if (isOptions && i === 0) li.classList.add('section-nav-label');
+      if (isOptions && i > 0) {
+        li.classList.add('section-nav-option');
+        if (row.querySelector('strong, b')) li.classList.add('active');
+      }
       ul.append(li);
     });
   }
@@ -87,6 +95,8 @@ export default function decorate(block) {
   if (links.length && !ul.querySelector('.active')) block.classList.add('links');
   // plain-text rows (no links) read as a stacked list, not a squeezed tab bar
   if (!links.length) block.classList.add('text');
+  // label + bold option: shown as a radio-style picker bar
+  if (isOptions) block.classList.add('options');
 
   const items = [...ul.children];
   items.forEach((li) => {

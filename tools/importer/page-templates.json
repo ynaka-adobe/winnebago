@@ -40718,7 +40718,128 @@
         "https://www.winnebago.com/shopping-tools/cpq/summary-print-pdf"
       ],
       "description": "Section landing page whose content is rendered without detectable blocks",
-      "blocks": []
+      "blocks": [],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/about-us": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/audience-menu": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/discover/why-winnebago": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/discover/why-winnebago/product-features": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/discover/why-winnebago/product-features/feature-detail": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/lifestyle": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/cpq": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/cpq/summary": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#RequestAQuoteModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(4)",
+          "#SaveAndShareModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/cpq/summary-print-pdf": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "discover-landing",
@@ -40728,7 +40849,114 @@
         "https://www.winnebago.com/discover/who-we-are"
       ],
       "description": "Landing page with a hero banner in the body, long text with an embedded video and a form",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "hero-banner",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/about-us/form-test-factory-tours": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed"
+            ]
+          }
+        },
+        {
+          "name": "embed-media",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/about-us/form-test-factory-tours": [
+              "#Block__PageContentRow > div:nth-child(4)"
+            ]
+          }
+        },
+        {
+          "name": "web-form",
+          "instances": [
+            "#Block__UserComments form",
+            "div.registration-form"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/about-us/form-test-factory-tours": [
+              "#dw-form-1038"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-banner",
+            "embed-media",
+            "web-form"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/about-us/form-test-factory-tours": [
+          "div.gm-style > div:nth-child(3)",
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#\\31 038_ConfirmationModalModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/discover": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/discover/who-we-are": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "product-detail",
@@ -47146,7 +47374,798 @@
         "https://www.winnebago.com/sitemap"
       ],
       "description": "Text-led page of default content with an optional category card row or form",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "web-form",
+          "instances": [
+            "#Block__UserComments form",
+            "div.registration-form"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/brochure": [
+              "#ParagraphText_Brochures > div"
+            ],
+            "https://www.winnebago.com/owners/owner-resources/change-of-address-subscribe": [
+              "#dw-form-14"
+            ],
+            "https://www.winnebago.com/owners/owner-resources/second-owner-registration-subscribe": [
+              "#dw-form-15"
+            ]
+          }
+        },
+        {
+          "name": "cards-category",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/careers": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed"
+            ],
+            "https://www.winnebago.com/careers/specialty-vehicles": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed"
+            ],
+            "https://www.winnebago.com/careers/towables": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed"
+            ]
+          }
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule": [
+              "#FaqAccordeonWrapper > div:nth-child(1)",
+              "#FaqAccordeonWrapper > div:nth-child(2)",
+              "#FaqAccordeonWrapper > div:nth-child(3)",
+              "#FaqAccordeonWrapper > div:nth-child(4)",
+              "#FaqAccordeonWrapper > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/monday-july-15-seminars": [
+              "#FaqAccordeonWrapper > div:nth-child(1)",
+              "#FaqAccordeonWrapper > div:nth-child(2) > div.grid__col-12.grid--direction-row.u-no-padding.grid--align-center.collapsed",
+              "#FaqAccordeonWrapper > div:nth-child(3)",
+              "#FaqAccordeonWrapper > div:nth-child(4)",
+              "#FaqAccordeonWrapper > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/sunday-july-14-seminars": [
+              "#FaqAccordeonWrapper > div:nth-child(1) > div.grid__col-12.grid--direction-row.u-no-padding.grid--align-center.collapsed",
+              "#FaqAccordeonWrapper > div:nth-child(2)",
+              "#FaqAccordeonWrapper > div:nth-child(3)",
+              "#FaqAccordeonWrapper > div:nth-child(4)",
+              "#FaqAccordeonWrapper > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/thursday-july-18-seminars": [
+              "#FaqAccordeonWrapper > div:nth-child(1)",
+              "#FaqAccordeonWrapper > div:nth-child(2)",
+              "#FaqAccordeonWrapper > div:nth-child(3)",
+              "#FaqAccordeonWrapper > div:nth-child(4)",
+              "#FaqAccordeonWrapper > div:nth-child(5) > div.grid__col-12.grid--direction-row.u-no-padding.grid--align-center.collapsed"
+            ],
+            "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/tuesday-july-16-seminars": [
+              "#FaqAccordeonWrapper > div:nth-child(1)",
+              "#FaqAccordeonWrapper > div:nth-child(2)",
+              "#FaqAccordeonWrapper > div:nth-child(3) > div.grid__col-12.grid--direction-row.u-no-padding.grid--align-center.collapsed",
+              "#FaqAccordeonWrapper > div:nth-child(4)",
+              "#FaqAccordeonWrapper > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/wednesday-july-17-seminars": [
+              "#FaqAccordeonWrapper > div:nth-child(1)",
+              "#FaqAccordeonWrapper > div:nth-child(2)",
+              "#FaqAccordeonWrapper > div:nth-child(3)",
+              "#FaqAccordeonWrapper > div:nth-child(4) > div.grid__col-12.grid--direction-row.u-no-padding.grid--align-center.collapsed",
+              "#FaqAccordeonWrapper > div:nth-child(5)"
+            ]
+          }
+        },
+        {
+          "name": "table-comparison",
+          "instances": [
+            "#WeightsMeasurements .accordeon-item > div.u-padding--lg",
+            "div.accordion > div.accordion-label"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/privacy-policy": [
+              "#Block__PageContentRow > div:nth-child(2) > div > div > div > table"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "web-form",
+            "cards-category",
+            "accordion-faq",
+            "table-comparison"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/brochure": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/california-consumers": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/careers": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/careers/specialty-vehicles": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/careers/towables": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/healthcare-price-transparency-act": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "body.pageDesignLayout5 > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/monday-july-15-seminars": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "body.pageDesignLayout5 > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/sunday-july-14-seminars": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "body.pageDesignLayout5 > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/thursday-july-18-seminars": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "body.pageDesignLayout5 > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/tuesday-july-16-seminars": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "body.pageDesignLayout5 > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/camp-winnebago/seminar-schedule/wednesday-july-17-seminars": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "body.pageDesignLayout5 > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/change-of-address-subscribe": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#\\31 4_ConfirmationModalModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/identify-your-rv": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(1) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(2) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(3) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(4) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(5) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(6) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(7) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(8) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(4) > li:nth-child(9) > a:nth-child(1)",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > ul:nth-child(6) > li:nth-child(1) > a:nth-child(1)",
+          "a.modal-link"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2010-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2011-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2012-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2013-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2014-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2015-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2016-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2017-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2018-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/audio-video-guides/2019-audio-visual": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1981": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1982": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1983": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1984": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1985": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1986": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1987": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1988": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1989": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1990": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1991": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1992": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1993": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1994": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1995": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1996": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1997": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1998": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/1999": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2000": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2001": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2002": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2003": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2004": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2005": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2006": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2007": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2008": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2009": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2010": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2011": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2012": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2013": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2014": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2015": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2016": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2017": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2018": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2019": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2020": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2021": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2022": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2023": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2024": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2025": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2026": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals/2027": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/paint-guides": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/owner-resources/second-owner-registration-subscribe": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#\\31 5_ConfirmationModalModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/privacy-policy": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/privacy-policy/privacy-notice-for-california-business-contacts": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/privacy-policy/privacy-notice-for-california-employees-applicants": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/sitemap": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "brochure-request",
@@ -47154,7 +48173,72 @@
         "https://www.winnebago.com/brochure-request"
       ],
       "description": "Request page with intro text and a media/form column layout",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "columns-media",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/brochure-request": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-media"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/brochure-request": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "gated-landing",
@@ -47162,7 +48246,92 @@
         "https://www.winnebago.com/dealers-only"
       ],
       "description": "Single landing page with an article-style hero and video/meta columns",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "hero-article",
+          "instances": [
+            "#Block__ArticleHead > section > div.background-image.image-filter--darken"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/dealers-only": [
+              "#Block__PageContentRow > div:nth-child(1)"
+            ]
+          }
+        },
+        {
+          "name": "section-nav",
+          "instances": [
+            "#Block__DealerDirectoryVehicleType"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "cards-feature",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/dealers-only": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-article",
+            "section-nav",
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/dealers-only": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "inventory-search",
@@ -47194,7 +48363,84 @@
         "https://www.winnebago.com/shopping-tools/compare-floorplans?mainProductId=PROD694"
       ],
       "description": "Detail page with stacked text sections, category card rows and expandable content",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "columns-media",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/inventory/detail": [
+              "#Block__PageContentRow > div.shoppingConciergeSection.dealer-inventory-shopping-concierge.dw-mod"
+            ]
+          }
+        },
+        {
+          "name": "cards-category",
+          "instances": [
+            "div.fmr__header > div.fmr__grid-container"
+          ],
+          "pageInstances": {}
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-media",
+            "cards-category"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/inventory/detail": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#galleryImageDetailModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(3)",
+          "#ShoppingConciergeModalModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "article-listing",
@@ -47521,7 +48767,73 @@
         "https://www.winnebago.com/theroadahead"
       ],
       "description": "Finder page with category cards, a large set of filter controls and expandable results",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "cards-category",
+          "instances": [
+            "div.fmr__header > div.fmr__grid-container"
+          ]
+        },
+        {
+          "name": "model-filters",
+          "instances": [
+            "#FmrContainer .fmr__filters"
+          ]
+        },
+        {
+          "name": "model-listing",
+          "instances": [
+            "#FmrContainer .fmr__models-result"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-category",
+            "model-filters",
+            "model-listing"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ]
     },
     {
       "name": "model-type-finder",
@@ -47529,7 +48841,73 @@
         "https://www.winnebago.com/models/motorhomes"
       ],
       "description": "Vehicle type finder with category cards, filter controls, a listing toolbar and expandable results",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "cards-category",
+          "instances": [
+            "div.fmr__header > div.fmr__grid-container"
+          ]
+        },
+        {
+          "name": "model-filters",
+          "instances": [
+            "#FmrContainer .fmr__filters"
+          ]
+        },
+        {
+          "name": "model-listing",
+          "instances": [
+            "#FmrContainer .fmr__models-result"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-category",
+            "model-filters",
+            "model-listing"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ]
     },
     {
       "name": "product-floorplans",
@@ -47644,7 +49022,80 @@
         "https://www.winnebago.com/models/product/floorplans?ProductID=PROD772"
       ],
       "description": "Product tab page made of a long run of floorplan images and text without wrapping blocks",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "model-listing",
+          "instances": [
+            "#Block__Floorplans .pdp__floorplans"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "name": "floorplans-banner",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [],
+          "id": "floorplans-banner",
+          "selector": [
+            "body > div.grid__col-md-12.grid__col--bleed > section > div.background-image"
+          ]
+        },
+        {
+          "name": "floorplans-content",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [],
+          "id": "floorplans-content",
+          "selector": [
+            "body > div.grid__col-md-12.grid__col--bleed > section > div.center-container"
+          ]
+        },
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "model-listing"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {}
     },
     {
       "name": "product-gallery",
@@ -47808,7 +49259,1055 @@
         "https://www.winnebago.com/shopping-tools/dealer-directory/us/wisconsin"
       ],
       "description": "Product tab page that opens with a lightbox photo gallery followed by accordion sections",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "accordion-faq",
+          "instances": [],
+          "pageInstances": {}
+        },
+        {
+          "name": "cards-product",
+          "instances": [],
+          "pageInstances": {}
+        },
+        {
+          "name": "cards-feature",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/owners/owner-resources/app": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed"
+            ]
+          }
+        },
+        {
+          "name": "section-nav",
+          "instances": [
+            "#Block__DealerDirectoryVehicleType"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/shopping-tools/dealer-directory": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/alberta": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/british-columbia": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/manitoba": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/new-brunswick": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/newfoundland-and-labrador": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/nova-scotia": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/ontario": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/quebec": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/alabama": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/alaska": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/arizona": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/california": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/colorado": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/connecticut": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/delaware": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/florida": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/georgia": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/idaho": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/illinois": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/indiana": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/iowa": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/kansas": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/kentucky": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/louisiana": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/maine": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/maryland": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/massachusetts": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/michigan": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/minnesota": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/mississippi": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/missouri": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/montana": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/nebraska": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/nevada": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-hampshire": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-jersey": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-mexico": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-york": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/north-carolina": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/north-dakota": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/ohio": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/oklahoma": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/oregon": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/pennsylvania": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/south-carolina": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/south-dakota": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/tennessee": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/texas": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/utah": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/vermont": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/virginia": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/washington": [
+              "#Block__DealerDirectoryVehicleType"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/wisconsin": [
+              "#Block__DealerDirectoryVehicleType"
+            ]
+          }
+        },
+        {
+          "name": "photo-mosaic",
+          "instances": [
+            "#Block__Gallery .gallery-main-wrapper"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "cards-dealer",
+          "instances": [
+            "#Block__DealerDirectorySearchResults"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/shopping-tools/dealer-directory/ca/ontario": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/california": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/florida": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/georgia": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/indiana": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/michigan": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-york": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/ohio": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/oregon": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/texas": [
+              "#Block__DealerDirectorySearchResults"
+            ],
+            "https://www.winnebago.com/shopping-tools/dealer-directory/us/washington": [
+              "#Block__DealerDirectorySearchResults"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "accordion-faq",
+            "cards-product",
+            "cards-feature",
+            "section-nav",
+            "photo-mosaic",
+            "cards-dealer"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/owners/owner-resources/app": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/alberta": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/british-columbia": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/manitoba": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/new-brunswick": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/newfoundland-and-labrador": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/nova-scotia": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/ontario": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/ca/quebec": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/alabama": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/alaska": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/arizona": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/california": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/colorado": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/connecticut": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/delaware": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/florida": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/georgia": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/idaho": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/illinois": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/indiana": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/iowa": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/kansas": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/kentucky": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/louisiana": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/maine": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/maryland": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/massachusetts": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/michigan": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/minnesota": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/mississippi": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/missouri": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/montana": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/nebraska": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/nevada": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-hampshire": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-jersey": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-mexico": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/new-york": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/north-carolina": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/north-dakota": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/ohio": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/oklahoma": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/oregon": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/pennsylvania": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/south-carolina": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/south-dakota": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/tennessee": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/texas": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/utah": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/vermont": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/virginia": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/washington": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/dealer-directory/us/wisconsin": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#FlyingWModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__PageContentRow > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(9)",
+          "#InventoryIframeModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "model-listing",
@@ -47819,7 +50318,229 @@
         "https://www.winnebago.com/models/towables"
       ],
       "description": "Model listing page with a filter panel, model results listing, text and category cards",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "model-filters",
+          "instances": [
+            "#Block__ShoppingTools > section.shopping-tools-main-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/models/product/motorhomes": [
+              "#FmrContainer > div > div.fmr__filters.grid__col-12.grid__col-lg-3.dw-mod"
+            ],
+            "https://www.winnebago.com/models/towables": [
+              "#FmrContainer .fmr__filters"
+            ]
+          }
+        },
+        {
+          "name": "model-listing",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/models/product/motorhomes": [
+              "#FmrContainer > div > div.fmr__models-result.grid__col-12.grid__col-lg-9.dw-mod"
+            ],
+            "https://www.winnebago.com/models/product/towables": [
+              "#FmrContainer"
+            ],
+            "https://www.winnebago.com/models/product/upcoming": [
+              "#FmrContainer"
+            ],
+            "https://www.winnebago.com/models/towables": [
+              "#FmrContainer .fmr__models-result"
+            ]
+          }
+        },
+        {
+          "name": "photo-mosaic",
+          "instances": [
+            "#Block__Gallery div.gallery-preview-wrapper"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "cards-category",
+          "instances": [
+            "div.paragraph-container.paragraph-container--no-padding.paragraphDesignLayout2"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/models/product/motorhomes": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/towables": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ]
+          }
+        },
+        {
+          "name": "dealer-search",
+          "instances": [
+            "div.dealer-locator-widget__body"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/models/product/motorhomes": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/towables": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/upcoming": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ]
+          }
+        },
+        {
+          "name": "hero-banner",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/models/towables": [
+              "#Block__PageContentRow > div:nth-child(3) > div > div > div > div > div.fmr__grid-container.fmr__single-group.paragraph-container--full-width.fmr__horizontal-scroll.scrollbar-hidden"
+            ]
+          }
+        },
+        {
+          "name": "hero-article",
+          "instances": [
+            "#Block__ArticleHead > section > div.background-image.image-filter--darken"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "listing-toolbar",
+          "instances": [],
+          "pageInstances": {}
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "model-filters",
+            "model-listing",
+            "photo-mosaic",
+            "cards-category",
+            "dealer-search",
+            "hero-banner",
+            "hero-article",
+            "listing-toolbar"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/models/product/motorhomes": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#MoreFiltersModalTrigger",
+          "div.fmr__filters.grid__col-12 > div:nth-child(2)",
+          "#EasyPrice_LearnMoreModalTrigger",
+          "div.fmr__container.center-container > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/towables": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#MoreFiltersModalTrigger",
+          "div.fmr__filters.grid__col-12 > div:nth-child(2)",
+          "#EasyPrice_LearnMoreModalTrigger",
+          "div.fmr__container.center-container > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/upcoming": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#MoreFiltersModalTrigger",
+          "div.fmr__filters.grid__col-12 > div:nth-child(2)",
+          "#EasyPrice_LearnMoreModalTrigger",
+          "div.fmr__container.center-container > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/towables": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#MoreFiltersModalTrigger",
+          "div.fmr__filters.grid__col-12 > div:nth-child(2)",
+          "#EasyPrice_LearnMoreModalTrigger",
+          "div.fmr__container.center-container > div:nth-child(3)",
+          "#FootnotesModalTrigger",
+          "#CompareFloorplans > div:nth-child(3)",
+          "#ShoppingConciergeModalModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "model-category",
@@ -47837,7 +50558,357 @@
         "https://www.winnebago.com/owners/grand-national-rally"
       ],
       "description": "Category landing that opens with video/meta columns, then text and rows of category cards, ending with a form",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "photo-mosaic",
+          "instances": [
+            "#Block__Gallery .gallery-main-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/models/product/motorhomes/accessibility-enhanced": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/adventure-truck": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/camper-van": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/class-c": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/camper-van": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/class-a": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/class-c": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/floorplans": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/travel-trailer": [
+              "#Block__PageContentRow > div:nth-child(2)"
+            ]
+          }
+        },
+        {
+          "name": "cards-category",
+          "instances": [
+            "div.paragraph-container.paragraph-container--no-padding.paragraphDesignLayout2"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/models/product/motorhomes/accessibility-enhanced": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/adventure-truck": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/camper-van": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/class-c": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/camper-van": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/class-a": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/class-c": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/floorplans": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/travel-trailer": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(2)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(3)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(4)",
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed > section > div:nth-child(2) > div > div:nth-child(5)"
+            ],
+            "https://www.winnebago.com/owners/camp-winnebago": [
+              "#Block__PageContentRow > div:nth-child(9)"
+            ],
+            "https://www.winnebago.com/owners/grand-national-rally": [
+              "#Block__PageContentRow > div:nth-child(9)"
+            ]
+          }
+        },
+        {
+          "name": "dealer-search",
+          "instances": [
+            "div.dealer-locator-widget__body"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/models/product/motorhomes/accessibility-enhanced": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/adventure-truck": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/camper-van": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/motorhomes/class-c": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/camper-van": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/class-a": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/class-c": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/floorplans": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ],
+            "https://www.winnebago.com/models/product/upcoming/travel-trailer": [
+              "#Block__DealerLocatorWidget8770 > div.dealer-locator-widget.u-padding-bottom--2em.u-margin-bottom-2em > div.dealer-locator-widget__body.u-padding-top--lg"
+            ]
+          }
+        },
+        {
+          "name": "section-nav",
+          "instances": [
+            "#Block__DealerDirectoryVehicleType"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/owners/camp-winnebago": [
+              "#Block__PageContentRow > div:nth-child(1)",
+              "#Block__PageContentRow > div:nth-child(5)",
+              "#Block__PageContentRow > div:nth-child(6)",
+              "#Block__PageContentRow > div:nth-child(7)",
+              "#Block__PageContentRow > div:nth-child(10)"
+            ],
+            "https://www.winnebago.com/owners/grand-national-rally": [
+              "#Block__PageContentRow > div:nth-child(1)",
+              "#Block__PageContentRow > div:nth-child(5)",
+              "#Block__PageContentRow > div:nth-child(6)",
+              "#Block__PageContentRow > div:nth-child(7)",
+              "#Block__PageContentRow > div:nth-child(10)"
+            ]
+          }
+        },
+        {
+          "name": "embed-media",
+          "instances": [
+            "div.all-electric-video-container"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/owners/camp-winnebago": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed.all-electric-video-container"
+            ],
+            "https://www.winnebago.com/owners/grand-national-rally": [
+              "#Block__PageContentRow > div.grid__col-md-12.grid__col--bleed.all-electric-video-container"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "photo-mosaic",
+            "cards-category",
+            "dealer-search",
+            "section-nav",
+            "embed-media"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/models/product/motorhomes/accessibility-enhanced": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/motorhomes/adventure-truck": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/motorhomes/camper-van": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/motorhomes/class-c": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/upcoming/camper-van": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/upcoming/class-a": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/upcoming/class-c": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/upcoming/floorplans": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/models/product/upcoming/travel-trailer": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#AllGoogleReviewsModalModalTrigger",
+          "#Block__DealerLocatorWidget8770 > div:nth-child(4)",
+          "#FlyingWModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/camp-winnebago": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/owners/grand-national-rally": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "product-resources",
@@ -48063,7 +51134,182 @@
         "https://www.winnebago.com/terms-of-use"
       ],
       "description": "Product tab page with a short text intro, an expand toggle and a long brochure/document archive list",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "brochure-archive",
+          "instances": [
+            "#Block__ShoppingTools .related-products-select-wrapper"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "media-tabs",
+          "instances": [
+            "#Block__Specifications #MoreSpecs"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "table-comparison",
+          "instances": [
+            "#WeightsMeasurements > div > div.dw-mod.u-padding--lg",
+            "#WeightsMeasurements .accordeon-item > div.u-padding--lg",
+            "div.accordion > div.accordion-label"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/owners/camp-winnebago/faq": [
+              "#FaqAccordeonWrapper > div:nth-child(1)",
+              "#FaqAccordeonWrapper > div:nth-child(2)",
+              "#FaqAccordeonWrapper > div:nth-child(3)",
+              "#FaqAccordeonWrapper > div:nth-child(4)",
+              "#FaqAccordeonWrapper > div:nth-child(5)",
+              "#FaqAccordeonWrapper > div:nth-child(6)",
+              "#FaqAccordeonWrapper > div:nth-child(7)",
+              "#FaqAccordeonWrapper > div:nth-child(8)",
+              "#FaqAccordeonWrapper > div:nth-child(9)"
+            ],
+            "https://www.winnebago.com/owners/owner-resources/parts/parts-catalog": [
+              "#root > section > section > section > main > div > div.winne-main-div-revived > div > div.searchBox2 > div.searchBox2-contentDiv"
+            ]
+          }
+        },
+        {
+          "name": "hero-banner",
+          "instances": [],
+          "pageInstances": {
+            "https://www.winnebago.com/owners/owner-resources/parts/parts-catalog": [
+              "#root > section > section > section > main > div > div.homePage-Header"
+            ]
+          }
+        },
+        {
+          "name": "web-form",
+          "instances": [
+            "#Block__UserComments form",
+            "div.registration-form"
+          ],
+          "pageInstances": {
+            "https://www.winnebago.com/shopping-tools/help-me-choose-wizard/result": [
+              "#dw-form-1023"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "name": "specifications",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [],
+          "id": "specifications",
+          "selector": [
+            "#Block__Specifications > section.product-specs"
+          ]
+        },
+        {
+          "name": "footnotes",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [],
+          "id": "footnotes",
+          "selector": [
+            "#footnotesContainer"
+          ]
+        },
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "brochure-archive",
+            "media-tabs",
+            "table-comparison",
+            "accordion-faq",
+            "hero-banner",
+            "web-form"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/owners/camp-winnebago/faq": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "body.pageDesignLayout5 > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/help-me-choose-wizard": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(2)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/shopping-tools/help-me-choose-wizard/result": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#HmcFloorplanPopupModalTrigger",
+          "#Block__PageContentRow > div:nth-child(4)",
+          "#FootnotesModalTrigger",
+          "#Block__PageContentRow > div:nth-child(4)",
+          "#EasyPrice_LearnMoreModalTrigger",
+          "div.modal-container"
+        ],
+        "https://www.winnebago.com/terms-of-use": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "empty-product-tab",
@@ -48071,7 +51317,50 @@
         "https://www.winnebago.com/models/product/specifications?ProductID="
       ],
       "description": "Product tab page with no product selected; nothing was captured",
-      "blocks": []
+      "blocks": [],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ]
     },
     {
       "name": "manuals-index",
@@ -48079,7 +51368,60 @@
         "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals"
       ],
       "description": "Index page of plain text and link lists",
-      "blocks": []
+      "blocks": [],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.winnebago.com/owners/owner-resources/manuals-and-diagrams/operator-manuals": [
+          "#usercentrics-cmp",
+          "#usercentrics-cmp-ui",
+          "#SignInModalTrigger",
+          "html > body:nth-child(2) > div:nth-child(3)",
+          "#VideoModalTrigger",
+          "div.modal-container"
+        ]
+      }
     },
     {
       "name": "dealer-locator",
@@ -48089,7 +51431,59 @@
         "https://www.winnebago.com/shopping-tools/rent-a-winnebago"
       ],
       "description": "Locator page with intro text, search forms and a dealer locator map",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "dealer-locator",
+          "instances": [
+            "#Block__LocateADealerContainer"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "dealer-locator"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ]
     },
     {
       "name": "floorplan-compare",
@@ -48173,7 +51567,82 @@
         "https://www.winnebago.com/shopping-tools/compare-floorplans?mainProductId=PROD742"
       ],
       "description": "Comparison tool page with category cards, a filter sidebar, a listing toolbar and a results listing",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "cards-category",
+          "instances": [
+            "div.fmr__header > div.fmr__grid-container"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "model-filters",
+          "instances": [
+            "#FmrContainer .fmr__filters"
+          ],
+          "pageInstances": {}
+        },
+        {
+          "name": "listing-toolbar",
+          "instances": [],
+          "pageInstances": {}
+        },
+        {
+          "name": "model-listing",
+          "instances": [
+            "#FmrContainer .fmr__models-result"
+          ],
+          "pageInstances": {}
+        }
+      ],
+      "sections": [
+        {
+          "id": "page-content",
+          "name": "page-content",
+          "selector": [
+            "#Block__PageContentRow",
+            "body > div.site.dw-mod"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-category",
+            "model-filters",
+            "listing-toolbar",
+            "model-listing"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "page-utilities",
+          "name": "page-utilities",
+          "selector": [
+            "body > div.endpoints"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "order-context",
+          "name": "order-context",
+          "selector": [
+            "body > div.events-order-context"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "form-error-holder",
+          "name": "form-error-holder",
+          "selector": [
+            "body > #auraErrorMessage"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ]
     }
   ],
   "metadata": {

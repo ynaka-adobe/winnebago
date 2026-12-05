@@ -59,3 +59,68 @@
 .accordion-faq .accordion-faq-item-body > :first-child {
   margin-top: 0;
 }
+
+/* Option: blue - dark stacked rows with chevron toggle.
+   Source: Cortona parts portal model-year list (ant-collapse). */
+.accordion-faq.blue {
+  overflow: hidden;
+  max-width: 419px;
+  margin: 0 auto;
+  border-radius: 20px;
+  background-color: var(--text-color);
+  color: var(--background-color);
+}
+
+.accordion-faq.blue .accordion-faq-item {
+  margin: 0;
+  border-bottom: 1px solid rgb(217 217 217);
+}
+
+.accordion-faq.blue .accordion-faq-item:last-of-type {
+  border-bottom: 0;
+}
+
+.accordion-faq.blue .accordion-faq-item-label {
+  gap: 12px;
+  padding: 12px 16px;
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 25.144px;
+}
+
+/* right chevron (source anticon-right, 12px), turns down when open */
+.accordion-faq.blue .accordion-faq-item-icon {
+  width: 8px;
+  height: 8px;
+  margin: 0 2px;
+  border-radius: 0;
+  background-color: transparent;
+  border-top: 1px solid currentcolor;
+  border-right: 1px solid currentcolor;
+  transform: rotate(45deg);
+  transition: transform 0.2s;
+}
+
+.accordion-faq.blue .accordion-faq-item .accordion-faq-item-icon::before,
+.accordion-faq.blue .accordion-faq-item .accordion-faq-item-icon::after {
+  display: none;
+}
+
+.accordion-faq.blue .accordion-faq-item[open] .accordion-faq-item-icon {
+  transform: rotate(135deg);
+}
+
+/* panel: source ant-collapse-content (light grey, 16px box) */
+.accordion-faq.blue .accordion-faq-item-body {
+  padding: 16px;
+  border-top: 1px solid rgb(217 217 217);
+  background-color: rgb(241 242 242);
+  color: rgb(0 0 0 / 85%);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.accordion-faq.blue .accordion-faq-item-body:empty {
+  display: none;
+}

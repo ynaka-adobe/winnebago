@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/gallery?ProductID=PROD729",
+  "path": "models/product/gallery-prod729",
+  "timestamp": "2026-12-04T20:05:15.399Z",
+  "title": "",
+  "template": "product-gallery",
+  "blocks": [
+    "photo-mosaic"
+  ],
+  "importScript": "4c6d9d6b05c9"
+}

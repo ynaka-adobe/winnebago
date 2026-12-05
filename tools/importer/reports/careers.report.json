@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/careers",
+  "path": "careers",
+  "timestamp": "2026-12-05T00:24:10.123Z",
+  "title": "Careers - Winnebago",
+  "template": "text-page",
+  "blocks": [
+    "cards-category"
+  ],
+  "importScript": "c5b957bf9af7"
+}

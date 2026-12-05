@@ -1,0 +1,45 @@
+{
+  "variantName": "brochure-archive",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T16:49:46.451Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/models/product/shopping-tools?ProductID=1035",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "field",
+    "purpose": "dropdown picker of past model brochures"
+  },
+  "contentPattern": {
+    "structure": "optional one-cell label row (placeholder, default Brochure Archive) + rows of brochure links: [year/label | link] or a list of links; every link becomes one dropdown option",
+    "fieldCount": 1,
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_c6abf4aacddb"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/models/product/shopping-tools"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "past-year brochure picker on product shopping-tools pages",
+      "any short list of downloadable documents shown as a dropdown"
+    ],
+    "notSuitableFor": [
+      "brochure request forms (use web-form)",
+      "long document libraries that need search"
+    ]
+  }
+}

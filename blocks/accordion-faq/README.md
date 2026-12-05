@@ -10,7 +10,9 @@ Single block table. Content: rows: [question] [answer rich text].
 
 ## Supported variations
 
-No variations.
+| Variation | Option class |
+| --- | --- |
+| Blue | `blue` |
 
 ## Universal Editor fields
 

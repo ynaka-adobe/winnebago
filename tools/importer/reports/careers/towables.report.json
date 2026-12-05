@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/careers/towables",
+  "path": "careers/towables",
+  "timestamp": "2026-12-05T00:24:52.490Z",
+  "title": "Towables - Winnebago",
+  "template": "text-page",
+  "blocks": [
+    "cards-category"
+  ],
+  "importScript": "c5b957bf9af7"
+}

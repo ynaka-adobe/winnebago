@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/locate-a-dealer",
+  "path": "shopping-tools/locate-a-dealer",
+  "timestamp": "2026-12-04T22:39:38.492Z",
+  "title": "Locate a Dealer - Winnebago",
+  "template": "dealer-locator",
+  "blocks": [
+    "dealer-locator"
+  ],
+  "importScript": "9174d0d68724"
+}

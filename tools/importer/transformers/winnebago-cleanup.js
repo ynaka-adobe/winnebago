@@ -151,6 +151,9 @@ export default function transform(hookName, element, payload) {
       '#auraErrorMessage',
       '#rollick-flux-host',
       '[id^="batBeacon"]',
+      // PhotoSwipe lightbox UI on product gallery pages (#Block__Gallery .pswp): only viewer
+      // controls ("Close", "Previous slide Next slide"), no photos (they live in .gallery-photo).
+      '.pswp',
     ]);
 
     // Breadcrumb (#content > ul.breadcrumb, e.g. /owners/owner-resources/video-library) and
@@ -191,6 +194,15 @@ export default function transform(hookName, element, payload) {
       // Rating") and the hidden "Contact Dealer" form panel are result templates, not content.
       '[id^="Block__DealerLocatorWidget"] .modal-container',
       '#DealerFormContainer',
+      // Compare Floorplans tray (#compareFloorplansContainer, floorplan finder pages): a
+      // script-driven sticky widget whose selection slots, "Reset Selections / Close /
+      // Compare" controls and comparison-table templates would otherwise land as stray
+      // headings and paragraphs after the listing. The listing-toolbar block carries the
+      // Compare toggle.
+      '#compareFloorplansContainer',
+      // Easy Price "Learn More" pop-up of the model finder results (#FmrContainer): opened
+      // from a result card's price, not page content.
+      '#FmrContainer #EasyPrice_LearnMoreModal',
       '.modal__close-btn',
       '.modal-overlay',
       'label[id*="ModalTrigger"]',
@@ -243,6 +255,18 @@ export default function transform(hookName, element, payload) {
       if (!el.querySelector(BLOCK_CONTENT)) return;
       const parent = el.parentNode;
       if (!parent) return;
+      // A link wrapping a card ("WinPortal Motorized" heading + text on /dealers-only) keeps its
+      // destination: the first heading without a link of its own becomes the link.
+      const href = el.tagName === 'A' ? el.getAttribute('href') : null;
+      if (href && !/^(#|javascript:)/i.test(href)) {
+        const heading = el.querySelector('h1, h2, h3, h4, h5, h6');
+        if (heading && !heading.querySelector('a') && heading.textContent.trim()) {
+          const link = el.ownerDocument.createElement('a');
+          link.setAttribute('href', href);
+          while (heading.firstChild) link.appendChild(heading.firstChild);
+          heading.appendChild(link);
+        }
+      }
       while (el.firstChild) parent.insertBefore(el.firstChild, el);
       el.remove();
     });
@@ -269,8 +293,10 @@ export default function transform(hookName, element, payload) {
       let joined = false;
       while (next && next.tagName === 'TABLE' && sameBlock(name, blockName(next))) {
         joined = true;
-        const rows = Array.from(next.querySelectorAll('tr')).slice(1);
-        const body = table.querySelector('tbody') || table;
+        // Only the block table's own rows: a cell can hold a content table (the Camp Winnebago
+        // FAQ price table), whose rows and tbody must not be picked up.
+        const rows = Array.from(next.querySelectorAll(':scope > tbody > tr, :scope > thead > tr, :scope > tr')).slice(1);
+        const body = table.querySelector(':scope > tbody') || table;
         rows.forEach((row) => body.appendChild(row));
         const after = next.nextElementSibling;
         next.remove();

@@ -108,7 +108,29 @@ function buildCard(card, document) {
   return [imageCell, body.length ? body : ''];
 }
 
+// image mosaic (section.image-grid-2023: WinnebagoLife feature tile + Service / Outdoor
+// Adventures / Gear / GoLife Community tiles). The catalog claims each tile but the first, so
+// the first claimed tile builds one 'mosaic' block from every tile of the grid (feature tile
+// included); the other claimed tiles go with the grid. Rows keep the cards convention:
+// [image | heading, description, CTA].
+function parseMosaic(element, document) {
+  const grid = element.closest('section.image-grid-2023 .grid')
+    || element.querySelector('section.image-grid-2023 .grid');
+  if (!grid) return false;
+  const tiles = Array.from(grid.children).filter((el) => isCard(el));
+  if (tiles.length < 2) return false;
+  const cells = tiles.map((tile) => buildCard(tile, document)).filter(Boolean);
+  const block = WebImporter.Blocks.createBlock(document, { name: 'cards-category (mosaic)', cells });
+  // the outer wrapper when the whole section was claimed, else the grid holding the tiles
+  const target = element.contains(grid) ? element : grid;
+  target.replaceWith(block);
+  return true;
+}
+
 export default function parse(element, { document }) {
+  if (element.closest('section.image-grid-2023') || element.querySelector('section.image-grid-2023')) {
+    if (parseMosaic(element, document)) return;
+  }
   let cards = [];
   if (isCard(element)) {
     // product-detail tiles: each matched element is one card (one block per match;
@@ -117,6 +139,9 @@ export default function parse(element, { document }) {
   } else {
     cards = Array.from(element.querySelectorAll('div.paragraph-container'))
       .filter((el) => isCard(el) && !el.parentElement.closest('div.paragraph-container[class*="grid__col-"]'));
+    // model-finder class chooser (div.fmr__grid-container): one card row (image | title + CTA)
+    // per .fmr__grid-col tile
+    if (!cards.length) cards = Array.from(element.querySelectorAll(':scope > .fmr__grid-col'));
     if (!cards.length) cards = [element];
   }
 
@@ -135,7 +160,10 @@ export default function parse(element, { document }) {
     || /\bwinn-conn-/.test(element.innerHTML.slice(0, 600)));
   let name = 'cards-category';
   if (isTall) name = 'cards-category (tall)';
-  else if (isAlt) name = 'cards-category (alt)';
+  // alt tiles whose CTAs are the red primary pill (careers job tiles) rather than white
+  else if (isAlt && element.querySelector('a.btn--primary') && !element.querySelector('.btn--white')) {
+    name = 'cards-category (alt, primary)';
+  } else if (isAlt) name = 'cards-category (alt)';
 
   const block = WebImporter.Blocks.createBlock(document, { name, cells });
   element.replaceWith(block);

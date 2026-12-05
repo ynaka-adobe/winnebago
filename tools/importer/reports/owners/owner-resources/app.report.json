@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/app",
+  "path": "owners/owner-resources/app",
+  "timestamp": "2026-12-04T19:38:42.608Z",
+  "title": "App - Winnebago",
+  "template": "product-gallery",
+  "blocks": [
+    "cards-feature"
+  ],
+  "importScript": "dfa324253265"
+}

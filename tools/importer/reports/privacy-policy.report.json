@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/privacy-policy",
+  "path": "privacy-policy",
+  "timestamp": "2026-12-04T20:32:58.232Z",
+  "title": "Privacy Policy - Winnebago",
+  "template": "text-page",
+  "blocks": [
+    "table-comparison"
+  ],
+  "importScript": "cdb526b48782"
+}

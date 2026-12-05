@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/specifications?ProductID=PROD588",
+  "path": "models/product/specifications-prod588",
+  "timestamp": "2026-12-05T00:30:46.875Z",
+  "title": "",
+  "template": "product-detail",
+  "blocks": [
+    "media-tabs",
+    "table-comparison"
+  ],
+  "importScript": "aa6cedf45c6f"
+}

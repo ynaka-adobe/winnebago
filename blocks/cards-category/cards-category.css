@@ -270,6 +270,36 @@ main .cards-category.alt a.button:focus {
   }
 }
 
+/* alt + primary (careers job tiles): contained 1240px row, red pill CTA */
+/* stylelint-disable no-descending-specificity */
+main .cards-category.alt.primary a.button:any-link {
+  width: auto;
+  border: 2px solid rgb(0 0 0 / 0%);
+  border-radius: var(--button-radius);
+  padding: 12px 28px;
+  background-color: var(--brand-red);
+  color: rgb(255 255 255);
+  font-family: var(--button-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  line-height: 12px;
+  text-transform: capitalize;
+}
+
+main .cards-category.alt.primary a.button:hover,
+main .cards-category.alt.primary a.button:focus {
+  background-color: var(--brand-red-hover);
+  color: rgb(255 255 255);
+}
+
+@media (width >= 900px) {
+  .cards-category.alt.primary {
+    max-width: 1240px;
+    margin: 40px auto 0;
+  }
+}
+
 /* ---------- tall: tall darkened photo tiles, heading + white pill CTA centred over the photo ---------- */
 .cards-category.tall:not(.cards-category-single) li {
   position: relative;
@@ -377,3 +407,168 @@ main .cards-category:not(.alt, .tall, .cards-category-single) li:hover a.button:
 main .cards-category:not(.alt, .tall, .cards-category-single) li:focus-within a.button:any-link {
   opacity: 1;
 }
+
+/* ---------- cta tiles (detected by JS: heading + CTA link, no copy) ----------
+ * darkened photo, title and outlined pill CTA centred and always visible.
+ * li:is(*, :hover, :focus-within) lets these outrank the default hover rules above. */
+.cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0 0 0 / 40%);
+}
+
+.cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body {
+  z-index: 1;
+  justify-content: center;
+  padding: 0 20px;
+  background-color: transparent;
+}
+
+.cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body h2,
+.cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body h3,
+.cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body h4 {
+  position: static;
+  width: auto;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  transform: none;
+}
+
+/* the CTA's paragraph wrapper must stay visible too (default tiles fade copy in on hover) */
+.cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body p {
+  opacity: 1;
+}
+
+main .cards-category.cards-category-cta li:is(*, :hover, :focus-within) a.button:any-link {
+  border: 2px solid rgb(255 255 255);
+  border-radius: 42px;
+  background-color: transparent;
+  opacity: 1;
+}
+
+/* class chooser (source .fmr__grid-container): centred 1316px row of tiles with 4px gutters,
+ * tiles share the row equally (4 classes or 2 vehicle types) */
+@media (width >= 900px) {
+  .cards-category.cards-category-cta {
+    max-width: 1316px;
+    margin: 0 auto;
+  }
+
+  .cards-category.cards-category-cta ul {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 4px;
+  }
+
+  .cards-category.cards-category-cta li {
+    min-height: 347px;
+  }
+
+  .cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body h2,
+  .cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body h3,
+  .cards-category.cards-category-cta li:is(*, :hover, :focus-within) .cards-category-card-body h4 {
+    margin: 0 0 16px;
+    font-size: 30px;
+    line-height: 30px;
+    letter-spacing: normal;
+    text-transform: none;
+  }
+
+  main .cards-category.cards-category-cta li:is(*, :hover, :focus-within) a.button:any-link {
+    box-sizing: border-box;
+    width: 200px;
+    padding: 10px 0;
+    border-radius: 40px;
+    font-size: 30px;
+    line-height: 45px;
+    letter-spacing: normal;
+  }
+}
+
+/* ---------- mosaic (source image-grid-2023): 720 feature + 2 x 360 tiles, then 2 x 720 ---------- */
+@media (width >= 900px) {
+  .cards-category.mosaic ul {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 394px;
+    grid-template-rows: 468px;
+  }
+
+  .cards-category.mosaic li {
+    min-height: 0;
+  }
+
+  .cards-category.mosaic li.cards-category-wide {
+    grid-column: span 2;
+  }
+
+  .cards-category.mosaic .cards-category-card-body h2,
+  .cards-category.mosaic .cards-category-card-body h3 {
+    width: 305px;
+  }
+}
+
+/* feature tile: photo with a translucent white copy box on its lower left */
+.cards-category.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body {
+  inset: auto auto 0 0;
+  box-sizing: border-box;
+  width: min(468px, 100%);
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 40px;
+  background-color: rgb(255 255 255 / 80%);
+  color: rgb(52 57 62);
+  text-align: left;
+}
+
+.cards-category.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body h2,
+.cards-category.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body h3 {
+  position: static;
+  width: auto;
+  margin: 0 0 6px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: rgb(42 42 42);
+  font-size: 30px;
+  line-height: 30px;
+  letter-spacing: normal;
+  text-transform: none;
+  transform: none;
+}
+
+.cards-category.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body p {
+  margin: 0 0 4px;
+  color: rgb(52 57 62);
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: normal;
+  opacity: 1;
+}
+
+.cards-category.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body .button-container {
+  margin: 20px 0 0;
+}
+
+main .cards-category.mosaic li.cards-category-feature:is(*, :hover, :focus-within) a.button:any-link {
+  padding: 12px 28px;
+  font-size: 16px;
+  line-height: 12px;
+  text-transform: capitalize;
+  opacity: 1;
+}
+
+/* "Explore All RVs" title above the class chooser */
+main .section:has(.cards-category-cta) .default-content-wrapper h1 {
+  margin: 0;
+  padding: 70px 0 22px;
+  text-align: center;
+}
+
+main .cards-category.cards-category-cta li:is(*, :hover, :focus-within) a.button:is(:hover, :focus) {
+  background-color: rgb(255 255 255 / 20%);
+}
+/* stylelint-enable no-descending-specificity */

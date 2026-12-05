@@ -33,8 +33,15 @@
     ]
   },
   "usage": {
-    "pagesUsing": ["/en/catcorp"],
+    "pagesUsing": [
+      "/en/catcorp"
+    ],
     "reuseCount": 1,
     "lastUsed": "2026-06-23T00:00:00.000Z"
-  }
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_aae3a61e188f-5"
+  ],
+  "canonicalModel": "standalone"
 }

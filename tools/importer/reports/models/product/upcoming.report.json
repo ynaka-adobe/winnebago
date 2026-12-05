@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/upcoming",
+  "path": "models/product/upcoming",
+  "timestamp": "2026-12-05T00:19:41.969Z",
+  "title": "Upcoming - Winnebago",
+  "template": "model-listing",
+  "blocks": [
+    "model-listing",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "b69fbb021648"
+}

@@ -22,6 +22,32 @@ export default function decorate(block) {
     block.classList.add('cards-category-single');
   }
 
+  // mosaic (source image-grid-2023): the first tile is the wide feature panel with an
+  // overlaid copy box, the next two are narrow tiles, the rest share the second row
+  if (block.classList.contains('mosaic')) {
+    cards.forEach((li, i) => {
+      if (i === 0) li.classList.add('cards-category-feature');
+      if (i === 0 || i >= 3) li.classList.add('cards-category-wide');
+    });
+  }
+
+  // photo tiles carrying only a heading + CTA link (no description copy): darkened
+  // photo with the title and an outlined pill CTA always visible (category tiles)
+  const hasCopy = (body) => [...body.querySelectorAll('p')].some((p) => {
+    const clone = p.cloneNode(true);
+    clone.querySelectorAll('a, picture').forEach((el) => el.remove());
+    return clone.textContent.trim() !== '';
+  });
+  if (cards.length > 1
+    && !block.classList.contains('alt') && !block.classList.contains('tall')
+    && cards.every((li) => {
+      const body = li.querySelector('.cards-category-card-body');
+      return li.querySelector('.cards-category-card-image') && body
+        && body.querySelector('h2, h3, h4') && body.querySelector('a') && !hasCopy(body);
+    })) {
+    block.classList.add('cards-category-cta');
+  }
+
   ul.querySelectorAll('picture > img').forEach((img) => {
     const url = new URL(img.src, window.location.href);
     if (url.origin !== window.location.origin || /\.svg$/i.test(url.pathname)) return;

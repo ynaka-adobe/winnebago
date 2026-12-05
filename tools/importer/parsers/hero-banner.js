@@ -137,6 +137,15 @@ export default function parse(element, { document }) {
     p.append(link);
     content.push(p);
   });
+  // Text-only header without heading/paragraph markup (React apps under #root, e.g. the
+  // parts catalog div.homePage-Header > span "3D/2D Parts Catalog"): the text is the title
+  // (text row; no background image row, as for other image-less heroes). Only applies when
+  // nothing else was found, so existing heroes keep their output.
+  if (!media.length && !content.length && cleanText(element)) {
+    const h = document.createElement('h1');
+    h.textContent = cleanText(element);
+    content.push(h);
+  }
   if (content.length) cells.push([content]);
   if (!cells.length) cells.push(['']);
 

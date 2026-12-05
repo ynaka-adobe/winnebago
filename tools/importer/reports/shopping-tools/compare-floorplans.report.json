@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/compare-floorplans",
+  "path": "shopping-tools/compare-floorplans",
+  "timestamp": "2026-12-05T00:25:44.259Z",
+  "title": "Winnebago Product Models | Explore RV's & Trailers",
+  "template": "inventory-detail",
+  "blocks": [
+    "cards-category",
+    "cards-category",
+    "model-filters",
+    "model-listing"
+  ],
+  "importScript": "8cb274beacf8"
+}

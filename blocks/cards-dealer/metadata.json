@@ -1,0 +1,55 @@
+{
+  "variantName": "cards-dealer",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T16:50:45.714Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/shopping-tools/dealer-directory/us/georgia",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text + link",
+    "purpose": "dealer directory grid for one state or province"
+  },
+  "contentPattern": {
+    "structure": "one row per dealer: city | dealer name (optional link) | details (badge links such as Flying W Service Excellence Dealer, address lines, phone as tel: link or plain number). Also accepts one cell with one paragraph per line in that order.",
+    "buttonCount": 0,
+    "imageCount": 0,
+    "hasDescription": false
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_df1b928f82f6"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/shopping-tools/dealer-directory/ca/ontario",
+      "/shopping-tools/dealer-directory/us/california",
+      "/shopping-tools/dealer-directory/us/florida",
+      "/shopping-tools/dealer-directory/us/georgia",
+      "/shopping-tools/dealer-directory/us/indiana",
+      "/shopping-tools/dealer-directory/us/michigan",
+      "/shopping-tools/dealer-directory/us/new-york",
+      "/shopping-tools/dealer-directory/us/ohio",
+      "/shopping-tools/dealer-directory/us/oregon",
+      "/shopping-tools/dealer-directory/us/texas",
+      "/shopping-tools/dealer-directory/us/washington"
+    ],
+    "reuseCount": 11
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "dealer directory pages by state / province",
+      "static lists of locations with address and phone"
+    ],
+    "notSuitableFor": [
+      "dealer lookup by ZIP or city (use dealer-search or dealer-locator)",
+      "image-led cards"
+    ]
+  }
+}

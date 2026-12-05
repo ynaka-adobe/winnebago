@@ -594,3 +594,79 @@ main .section.centered .default-content-wrapper p:has(> picture:only-child) img 
   clip-path: inset(50%) !important;
   white-space: nowrap !important;
 }
+
+/* stylelint-disable no-descending-specificity */
+
+/* Model listing / category pages: product tab links with no product (Shopping Tools | Specifications) */
+main .default-content-wrapper p:has(a[href$="/shopping-tools?ProductID="]) {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+main .default-content-wrapper p a[href$="/shopping-tools?ProductID="]:any-link,
+main .default-content-wrapper p a[href$="/specifications?ProductID="]:any-link {
+  padding: 16px;
+  color: var(--brand-red);
+  font-family: var(--display-font-family);
+  font-size: 22.4px;
+  letter-spacing: 7px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+/* Dealer directory (state pages): centred red title and intro above the dealer list */
+main .section:has(.cards-dealer) .default-content-wrapper {
+  text-align: center;
+}
+
+main .section:has(.cards-dealer) .default-content-wrapper h2 {
+  margin: 0;
+  color: var(--brand-red);
+  font-family: var(--display-font-family);
+  font-size: 44px;
+  font-weight: 300;
+  line-height: 44px;
+}
+
+main .section:has(.cards-dealer) .default-content-wrapper p {
+  margin: 0 0 25px;
+}
+
+/* Brochure request: centred red title on a full-bleed grey band */
+main .section:has(.columns-media.red) .default-content-wrapper:has(a[href$="/brochure"]) {
+  padding: 60px 20px 40px;
+  background-color: rgb(242 242 242);
+  box-shadow: 0 0 0 100vmax rgb(242 242 242);
+  clip-path: inset(0 -100vmax);
+  text-align: center;
+}
+
+main .section:has(.columns-media.red) .default-content-wrapper:has(a[href$="/brochure"]) h2 {
+  margin: 0;
+  color: var(--brand-red);
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 60px;
+}
+
+main .section:has(.columns-media.red) .default-content-wrapper:has(a[href$="/brochure"]) p {
+  margin: 0;
+}
+
+/* Model listing / category pages: centred "Find the Nearest Dealers" intro above the dealer search */
+main .section:has(a[href$="/shopping-tools?ProductID="]) .default-content-wrapper:has(+ .dealer-search-wrapper) {
+  text-align: center;
+}
+
+main .section:has(a[href$="/shopping-tools?ProductID="]) .default-content-wrapper:has(+ .dealer-search-wrapper) h3 {
+  margin: 40px 0 0;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 40px;
+}
+
+main .section:has(a[href$="/shopping-tools?ProductID="]) .default-content-wrapper:has(+ .dealer-search-wrapper) p {
+  margin: 10px 0 20px;
+}
+/* stylelint-enable no-descending-specificity */

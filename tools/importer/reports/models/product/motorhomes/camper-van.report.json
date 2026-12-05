@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes/camper-van",
+  "path": "models/product/motorhomes/camper-van",
+  "timestamp": "2026-12-05T00:21:06.549Z",
+  "title": "Motorhomes: Class B - Winnebago",
+  "template": "model-category",
+  "blocks": [
+    "photo-mosaic",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "41a3f41b1dd9"
+}

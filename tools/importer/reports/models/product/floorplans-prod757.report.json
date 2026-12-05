@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/floorplans?ProductID=PROD757",
+  "path": "models/product/floorplans-prod757",
+  "timestamp": "2026-12-05T00:51:44.357Z",
+  "title": "",
+  "template": "product-floorplans",
+  "blocks": [
+    "model-listing"
+  ],
+  "importScript": "a8687b491fbe"
+}

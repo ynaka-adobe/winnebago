@@ -162,3 +162,42 @@
 .table-comparison[data-cols='2']:not(.grey, .dark) thead th:not(:first-child) {
   color: var(--brand-red);
 }
+
+/* product spec table (JS: .table-comparison-specs). Source: .product-specs table */
+/* stylelint-disable no-descending-specificity -- spec rules override the generic ones above */
+.table-comparison.table-comparison-specs table {
+  table-layout: auto;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.table-comparison.table-comparison-specs :where(th, td) {
+  width: auto;
+}
+
+.table-comparison.table-comparison-specs thead th {
+  height: auto;
+  padding: 6px;
+  background-color: var(--light-color);
+  color: var(--brand-red);
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+/* source hides the "Details" corner label (u-hide-text) */
+.table-comparison.table-comparison-specs thead th:first-child {
+  padding: 0;
+  color: transparent;
+}
+
+.table-comparison.table-comparison-specs tbody tr td,
+.table-comparison.table-comparison-specs td.table-comparison-label {
+  padding: 6px;
+  border-bottom: 1px solid rgb(211 211 211);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* stylelint-enable no-descending-specificity */

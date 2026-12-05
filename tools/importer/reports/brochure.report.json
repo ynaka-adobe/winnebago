@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/brochure",
+  "path": "brochure",
+  "timestamp": "2026-12-04T20:31:36.043Z",
+  "title": "Brochure - Winnebago",
+  "template": "text-page",
+  "blocks": [
+    "web-form"
+  ],
+  "importScript": "cdb526b48782"
+}

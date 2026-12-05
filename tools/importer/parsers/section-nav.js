@@ -49,6 +49,44 @@ export default function parse(element, ctx) {
     if (out.length) element.replaceWith(...out);
     return;
   }
+  // Dealer directory vehicle-type switch (#Block__DealerDirectoryVehicleType): an "Include:"
+  // label and Motorhomes / Towables radio inputs, no links (the source filters with script).
+  // The group label first, then one text row per option, the checked one in bold.
+  // Gated on a radio group without links, so link-based instances are unaffected.
+  const radios = Array.from(element.querySelectorAll('input[type="radio"]'));
+  if (radios.length && !element.querySelector('a[href]')) {
+    const rows = [];
+    radios.forEach((input) => {
+      const id = input.getAttribute('id');
+      const lbl = (id && element.querySelector(`label[for="${id}"]`)) || input.closest('label')
+        || (input.nextElementSibling && input.nextElementSibling.tagName === 'LABEL' ? input.nextElementSibling : null);
+      const text = ((lbl && lbl.textContent) || input.getAttribute('value') || '').replace(/\s+/g, ' ').trim();
+      if (!text) return;
+      const p = document.createElement('p');
+      if (input.hasAttribute('checked')) {
+        const strong = document.createElement('strong');
+        strong.textContent = text;
+        p.append(strong);
+      } else {
+        p.textContent = text;
+      }
+      rows.push([p]);
+    });
+    if (rows.length) {
+      // group label ("Include:") as the first plain-text row, in source reading order
+      const labels = Array.from(element.querySelectorAll('h1, h2, h3, h4, h5, h6, legend'))
+        .map((h) => (h.textContent || '').replace(/\s+/g, ' ').trim())
+        .filter(Boolean)
+        .map((t) => {
+          const p = document.createElement('p');
+          p.textContent = t;
+          return [p];
+        });
+      const block = WebImporter.Blocks.createBlock(document, { name: 'section-nav', cells: [...labels, ...rows] });
+      element.replaceWith(block);
+      return;
+    }
+  }
   // The catalog also filed image + text feature panels (gowhereyoufeel's model features)
   // under section-nav. A panel with a photo and a real paragraph is a columns-media block.
   const hasPhoto = element.querySelector('img, picture');

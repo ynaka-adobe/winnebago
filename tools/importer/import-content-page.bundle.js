@@ -149,6 +149,11 @@ var CustomImportScript = (() => {
       p.append(link);
       content.push(p);
     });
+    if (!media.length && !content.length && cleanText(element)) {
+      const h = document.createElement("h1");
+      h.textContent = cleanText(element);
+      content.push(h);
+    }
     if (content.length) cells.push([content]);
     if (!cells.length) cells.push([""]);
     const section = element.matches("section") ? element : element.querySelector("section") || element;
@@ -1038,12 +1043,27 @@ var CustomImportScript = (() => {
     if (!imageCell && !body.length) return null;
     return [imageCell, body.length ? body : ""];
   }
+  function parseMosaic(element, document) {
+    const grid = element.closest("section.image-grid-2023 .grid") || element.querySelector("section.image-grid-2023 .grid");
+    if (!grid) return false;
+    const tiles = Array.from(grid.children).filter((el) => isCard(el));
+    if (tiles.length < 2) return false;
+    const cells = tiles.map((tile) => buildCard(tile, document)).filter(Boolean);
+    const block = WebImporter.Blocks.createBlock(document, { name: "cards-category (mosaic)", cells });
+    const target = element.contains(grid) ? element : grid;
+    target.replaceWith(block);
+    return true;
+  }
   function parse8(element, { document }) {
+    if (element.closest("section.image-grid-2023") || element.querySelector("section.image-grid-2023")) {
+      if (parseMosaic(element, document)) return;
+    }
     let cards = [];
     if (isCard(element)) {
       cards.push(element);
     } else {
       cards = Array.from(element.querySelectorAll("div.paragraph-container")).filter((el) => isCard(el) && !el.parentElement.closest('div.paragraph-container[class*="grid__col-"]'));
+      if (!cards.length) cards = Array.from(element.querySelectorAll(":scope > .fmr__grid-col"));
       if (!cards.length) cards = [element];
     }
     const cells = cards.map((card) => buildCard(card, document)).filter(Boolean);
@@ -1052,7 +1072,9 @@ var CustomImportScript = (() => {
     const isAlt = !isTall && (!!element.querySelector(".btn--white, .image-filter--darken") || /\bwinn-conn-/.test(element.innerHTML.slice(0, 600)));
     let name = "cards-category";
     if (isTall) name = "cards-category (tall)";
-    else if (isAlt) name = "cards-category (alt)";
+    else if (isAlt && element.querySelector("a.btn--primary") && !element.querySelector(".btn--white")) {
+      name = "cards-category (alt, primary)";
+    } else if (isAlt) name = "cards-category (alt)";
     const block = WebImporter.Blocks.createBlock(document, { name, cells });
     element.replaceWith(block);
   }
@@ -1184,6 +1206,35 @@ var CustomImportScript = (() => {
       });
       if (out.length) element.replaceWith(...out);
       return;
+    }
+    const radios = Array.from(element.querySelectorAll('input[type="radio"]'));
+    if (radios.length && !element.querySelector("a[href]")) {
+      const rows = [];
+      radios.forEach((input) => {
+        const id = input.getAttribute("id");
+        const lbl = id && element.querySelector(`label[for="${id}"]`) || input.closest("label") || (input.nextElementSibling && input.nextElementSibling.tagName === "LABEL" ? input.nextElementSibling : null);
+        const text = (lbl && lbl.textContent || input.getAttribute("value") || "").replace(/\s+/g, " ").trim();
+        if (!text) return;
+        const p = document.createElement("p");
+        if (input.hasAttribute("checked")) {
+          const strong = document.createElement("strong");
+          strong.textContent = text;
+          p.append(strong);
+        } else {
+          p.textContent = text;
+        }
+        rows.push([p]);
+      });
+      if (rows.length) {
+        const labels = Array.from(element.querySelectorAll("h1, h2, h3, h4, h5, h6, legend")).map((h) => (h.textContent || "").replace(/\s+/g, " ").trim()).filter(Boolean).map((t) => {
+          const p = document.createElement("p");
+          p.textContent = t;
+          return [p];
+        });
+        const block2 = WebImporter.Blocks.createBlock(document, { name: "section-nav", cells: [...labels, ...rows] });
+        element.replaceWith(block2);
+        return;
+      }
     }
     const hasPhoto = element.querySelector("img, picture");
     const hasCopy = Array.from(element.querySelectorAll("p")).some((p) => (p.textContent || "").trim().length > 60);
@@ -1752,7 +1803,120 @@ var CustomImportScript = (() => {
     if (!cells.length) cells.push(["", ""]);
     return cells;
   }
+  function isSpecsInstance(element) {
+    return element.matches("#MoreSpecs, .show-hide-all-specs") || !!element.querySelector(":scope > .show-hide-all-specs") || !!element.closest("#Block__Specifications") && !!element.querySelector(":scope > .accordeon-item");
+  }
+  function specCategories(element) {
+    const section = element.closest("#Block__Specifications") || element.closest("section") || element.parentElement;
+    const more = element.querySelector(":scope > .accordeon-item") ? element : section && section.querySelector("#MoreSpecs");
+    const toggle = section && section.querySelector(".show-hide-all-specs");
+    const toggleCol = toggle && !toggle.contains(element) ? toggle.parentElement && toggle.parentElement.children.length === 1 && toggle.parentElement !== section ? toggle.parentElement : toggle : null;
+    if (!more) return { more: null, items: [], toggle: toggleCol };
+    const items = Array.from(more.querySelectorAll(".accordeon-item")).filter((it) => !it.parentElement.closest(".accordeon-item"));
+    return { more, items, toggle: toggleCol };
+  }
+  function specPanel(root, document) {
+    const out = [];
+    let list = null;
+    const addLine = (nodes) => {
+      const li = document.createElement("li");
+      nodes.forEach((c) => appendInline2(li, c, document));
+      while (li.firstChild && li.firstChild.nodeType === 3 && !li.firstChild.textContent.trim()) li.firstChild.remove();
+      while (li.lastChild && li.lastChild.nodeType === 3 && !li.lastChild.textContent.trim()) li.lastChild.remove();
+      if (!cleanText13(li)) return;
+      if (li.firstChild.nodeType === 3) li.firstChild.textContent = li.firstChild.textContent.replace(/^\s+/, "");
+      if (li.lastChild.nodeType === 3) li.lastChild.textContent = li.lastChild.textContent.replace(/\s+$/, "");
+      const strongOnly = li.children.length === 1 && /^(STRONG|B)$/.test(li.children[0].tagName) && cleanText13(li.children[0]) === cleanText13(li);
+      if (strongOnly && /:\s*$/.test(cleanText13(li))) {
+        const p = document.createElement("p");
+        const s = document.createElement("strong");
+        s.textContent = cleanText13(li);
+        p.append(s);
+        out.push(p);
+        list = null;
+        return;
+      }
+      if (!list) {
+        list = document.createElement("ul");
+        out.push(list);
+      }
+      list.append(li);
+    };
+    const splitLines = (el) => {
+      let buf = [];
+      Array.from(el.childNodes).forEach((c) => {
+        if (c.nodeType === 1 && c.tagName === "BR") {
+          addLine(buf);
+          buf = [];
+        } else buf.push(c);
+      });
+      addLine(buf);
+    };
+    const walk = (el) => {
+      Array.from(el.children).forEach((c) => {
+        if (/^(SCRIPT|STYLE|BUTTON)$/.test(c.tagName)) return;
+        if (c.tagName === "UL" || c.tagName === "OL") {
+          c.querySelectorAll(":scope > li").forEach((li) => addLine(Array.from(li.childNodes)));
+          return;
+        }
+        if (c.tagName === "TABLE") {
+          list = null;
+          out.push(c.cloneNode(true));
+          return;
+        }
+        if (c.tagName === "IMG") {
+          const p = document.createElement("p");
+          p.append(makeImg5(c, document));
+          out.push(p);
+          list = null;
+          return;
+        }
+        const blockKids = c.querySelector(":scope > div, :scope > p, :scope > ul, :scope > ol, :scope > table");
+        if (blockKids) walk(c);
+        else splitLines(c);
+      });
+    };
+    walk(root);
+    return out;
+  }
+  function parseSpecifications(element, document) {
+    const { more, items, toggle } = specCategories(element);
+    const cells = [];
+    items.forEach((it) => {
+      const label = cleanText13(it.querySelector(".show-content") || it.querySelector(".pdp__specification-selector-text"));
+      if (!label) return;
+      const root = it.querySelector(".faq-answer-wrapper .faq-answer-wrapper") || it.querySelector(".faq-answer-wrapper");
+      const panel = root ? specPanel(root, document) : [];
+      cells.push([label, panel.length ? panel : ""]);
+    });
+    if (cells.length) {
+      if (more && more !== element && !more.contains(element)) more.remove();
+      if (toggle && toggle !== element && !toggle.contains(element) && !element.contains(toggle)) toggle.remove();
+    }
+    return cells;
+  }
   function parse14(element, { document, params }) {
+    if (isSpecsInstance(element)) {
+      const specCells = parseSpecifications(element, document);
+      if (!specCells.length) {
+        if (element.querySelector(".show-hide-all-specs") || element.matches(".show-hide-all-specs")) element.remove();
+        return;
+      }
+      const notes = [];
+      element.querySelectorAll(".legal-disclaimer-container").forEach((box) => {
+        box.querySelectorAll("h1, h2, h3, h4, h5, h6, p").forEach((el) => {
+          if (el.querySelector("p")) return;
+          const t = (el.textContent || "").replace(/\s+/g, " ").trim();
+          if (!t) return;
+          const n = document.createElement(/^H[1-6]$/.test(el.tagName) ? el.tagName.toLowerCase() : "p");
+          n.textContent = t;
+          notes.push(n);
+        });
+      });
+      const specBlock = WebImporter.Blocks.createBlock(document, { name: "media-tabs", cells: specCells });
+      element.replaceWith(specBlock, ...notes);
+      return;
+    }
     const isTabbedContent = element.matches(".tabbed-content") || !element.matches("ul") && !!element.querySelector(".tabbed-content-tab");
     const cells = isTabbedContent ? parseTabbedContent(element, document) : parseGallery(element, document, params);
     const block = WebImporter.Blocks.createBlock(document, { name: "media-tabs", cells });
@@ -1813,8 +1977,65 @@ var CustomImportScript = (() => {
     });
     return out;
   }
+  function cssUrl(style) {
+    const m = (style || "").match(/background(?:-image)?\s*:[^;]*url\(\s*['"]?([^'")]+)['"]?\s*\)/i);
+    return m ? m[1] : "";
+  }
+  function galleryVideoUrl(item) {
+    const raw = item.getAttribute("data-video") || item.getAttribute("data-src-video") || "";
+    const m = raw.match(/\bsrc\s*=\s*['"]([^'"]+)['"]/i) || raw.match(/\bhref\s*=\s*['"]([^'"]+)['"]/i) || raw.match(/^\s*((?:https?:)?\/\/\S+)\s*$/i);
+    let url = m ? m[1].replace(/&amp;/g, "&") : "";
+    if (!url) {
+      const a = item.closest("a[href]") || item.querySelector("a[href]");
+      if (a && !/^(#|javascript:)/i.test(a.getAttribute("href"))) url = a.getAttribute("href");
+    }
+    if (!url) return "";
+    return url.startsWith("//") ? `https:${url}` : absUrl15(url);
+  }
+  function galleryTiles(main, document) {
+    const rows = [];
+    main.querySelectorAll(".gallery-wrapper").forEach((wrapper) => {
+      const btn = wrapper.querySelector("button.load--gallery, button");
+      const label = cleanText14(btn) || btn && (btn.getAttribute("aria-label") || "").trim() || "";
+      let first = true;
+      wrapper.querySelectorAll(".gallery-photo").forEach((item) => {
+        const inner = item.querySelector("img[src]");
+        const raw = item.getAttribute("src") || item.getAttribute("data-src") || cssUrl(item.getAttribute("style")) || inner && inner.getAttribute("src") || "";
+        if (!raw || /[?&]Image=(&|$)/i.test(raw)) return;
+        const img = document.createElement("img");
+        img.src = imageUrl7(raw);
+        img.alt = (item.getAttribute("alt") || item.getAttribute("aria-label") || "").trim();
+        let tile = img;
+        if (item.classList.contains("gallery-video") || item.hasAttribute("data-video")) {
+          const url = galleryVideoUrl(item);
+          if (url) {
+            tile = document.createElement("a");
+            tile.href = url;
+            tile.append(img);
+          }
+        }
+        let cap = "";
+        if (first && label) {
+          cap = document.createElement("p");
+          cap.textContent = label;
+        }
+        first = false;
+        rows.push([tile, cap]);
+      });
+    });
+    return rows;
+  }
   function parse15(element, { document }) {
     const cells = [];
+    const galleryMain = element.matches(".gallery-main-wrapper") ? element : element.querySelector(".gallery-main-wrapper");
+    if (galleryMain && galleryMain.querySelector(".gallery-wrapper .gallery-photo")) {
+      const rows = galleryTiles(galleryMain, document);
+      if (rows.length) {
+        const block2 = WebImporter.Blocks.createBlock(document, { name: "photo-mosaic", cells: rows });
+        element.replaceWith(block2);
+        return;
+      }
+    }
     let tiles = Array.from(element.querySelectorAll(".news-slide"));
     if (!tiles.length) tiles = Array.from(element.querySelectorAll("figure"));
     if (!tiles.length) {
@@ -2008,7 +2229,31 @@ var CustomImportScript = (() => {
     if (!question && !answer.length) return null;
     return [question, answer.length ? answer : ""];
   }
+  function antCollapseCells(element, document) {
+    const items = element.matches(".ant-collapse-item") ? [element] : Array.from(element.querySelectorAll(".ant-collapse-item")).filter((it) => !it.parentElement.closest(".ant-collapse-item"));
+    return items.map((it) => {
+      const header = it.querySelector(":scope > .ant-collapse-header") || it.querySelector(".ant-collapse-header");
+      let question = "";
+      if (header) {
+        const h = header.cloneNode(true);
+        h.querySelectorAll('.anticon, svg, [role="img"]').forEach((n) => n.remove());
+        question = cleanText16(h);
+      }
+      const box = it.querySelector(".ant-collapse-content-box");
+      const answer = box ? answerContent(box, document) : [];
+      if (!question && !answer.length) return null;
+      return [question, answer.length ? answer : ""];
+    }).filter(Boolean);
+  }
   function parse17(element, { document }) {
+    if (!element.closest(".accordeon-item") && (element.matches(".ant-collapse, .ant-collapse-item") || element.querySelector(".ant-collapse-item"))) {
+      const antCells = antCollapseCells(element, document);
+      if (antCells.length) {
+        const antBlock = WebImporter.Blocks.createBlock(document, { name: "accordion-faq (blue)", cells: antCells });
+        element.replaceWith(antBlock);
+        return;
+      }
+    }
     const own = element.closest(".accordeon-item");
     const target = own || element;
     const items = own ? [own] : Array.from(element.querySelectorAll(".accordeon-item")).filter((it) => !it.parentElement.closest(".accordeon-item"));
@@ -2133,7 +2378,8 @@ var CustomImportScript = (() => {
     });
     if (content.length) cells.push([content]);
     if (!cells.length) cells.push([""]);
-    const block = WebImporter.Blocks.createBlock(document, { name: "hero-article", cells });
+    const isDark = !bg && !!element.querySelector(".paragraph-container--height-xl") && !!element.querySelector("h1.editorTitle2, h2.editorTitle2");
+    const block = WebImporter.Blocks.createBlock(document, { name: isDark ? "hero-article (dark)" : "hero-article", cells });
     element.replaceWith(block);
   }
 
@@ -2887,7 +3133,10 @@ var CustomImportScript = (() => {
         // hidden; its tracking <img> is removed below, the wrapper div would stay behind).
         "#auraErrorMessage",
         "#rollick-flux-host",
-        '[id^="batBeacon"]'
+        '[id^="batBeacon"]',
+        // PhotoSwipe lightbox UI on product gallery pages (#Block__Gallery .pswp): only viewer
+        // controls ("Close", "Previous slide Next slide"), no photos (they live in .gallery-photo).
+        ".pswp"
       ]);
       safeQueryAll(root, "ul.breadcrumb, .dynamicweb-map").forEach((el) => {
         if (!el.isConnected || el.closest("table") || el.querySelector("table th")) return;
@@ -2910,6 +3159,15 @@ var CustomImportScript = (() => {
         // Rating") and the hidden "Contact Dealer" form panel are result templates, not content.
         '[id^="Block__DealerLocatorWidget"] .modal-container',
         "#DealerFormContainer",
+        // Compare Floorplans tray (#compareFloorplansContainer, floorplan finder pages): a
+        // script-driven sticky widget whose selection slots, "Reset Selections / Close /
+        // Compare" controls and comparison-table templates would otherwise land as stray
+        // headings and paragraphs after the listing. The listing-toolbar block carries the
+        // Compare toggle.
+        "#compareFloorplansContainer",
+        // Easy Price "Learn More" pop-up of the model finder results (#FmrContainer): opened
+        // from a result card's price, not page content.
+        "#FmrContainer #EasyPrice_LearnMoreModal",
         ".modal__close-btn",
         ".modal-overlay",
         'label[id*="ModalTrigger"]',
@@ -2952,6 +3210,16 @@ var CustomImportScript = (() => {
         if (!el.querySelector(BLOCK_CONTENT)) return;
         const parent = el.parentNode;
         if (!parent) return;
+        const href = el.tagName === "A" ? el.getAttribute("href") : null;
+        if (href && !/^(#|javascript:)/i.test(href)) {
+          const heading = el.querySelector("h1, h2, h3, h4, h5, h6");
+          if (heading && !heading.querySelector("a") && heading.textContent.trim()) {
+            const link = el.ownerDocument.createElement("a");
+            link.setAttribute("href", href);
+            while (heading.firstChild) link.appendChild(heading.firstChild);
+            heading.appendChild(link);
+          }
+        }
         while (el.firstChild) parent.insertBefore(el.firstChild, el);
         el.remove();
       });
@@ -2971,8 +3239,8 @@ var CustomImportScript = (() => {
         let joined = false;
         while (next && next.tagName === "TABLE" && sameBlock(name, blockName(next))) {
           joined = true;
-          const rows = Array.from(next.querySelectorAll("tr")).slice(1);
-          const body = table.querySelector("tbody") || table;
+          const rows = Array.from(next.querySelectorAll(":scope > tbody > tr, :scope > thead > tr, :scope > tr")).slice(1);
+          const body = table.querySelector(":scope > tbody") || table;
           rows.forEach((row2) => body.appendChild(row2));
           const after = next.nextElementSibling;
           next.remove();
@@ -43879,6 +44147,8 @@ var CustomImportScript = (() => {
     let rawPath = u.pathname.replace(/\/$/, "").replace(/\.html?$/, "");
     const productId = u.searchParams.get("ProductID") || u.searchParams.get("productid");
     if (productId) rawPath = `${rawPath}-${productId}`;
+    const mainProductId = u.searchParams.get("mainProductId");
+    if (!productId && mainProductId) rawPath = `${rawPath}-${mainProductId}`;
     const filename = u.searchParams.get("filename");
     if (filename && /\/recall-display$/.test(rawPath)) {
       rawPath = `${rawPath}/${filename.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;

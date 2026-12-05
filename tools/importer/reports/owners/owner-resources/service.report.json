@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/owner-resources/service",
+  "path": "owners/owner-resources/service",
+  "timestamp": "2026-12-04T22:39:16.296Z",
+  "title": "Locate a Dealer - Winnebago",
+  "template": "dealer-locator",
+  "blocks": [
+    "dealer-locator"
+  ],
+  "importScript": "9174d0d68724"
+}

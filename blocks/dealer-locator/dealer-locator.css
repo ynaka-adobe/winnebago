@@ -1,0 +1,260 @@
+/* dealer-locator: structural layout only; brand styling comes from the design pass */
+.dealer-locator {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dealer-locator .dealer-locator-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dealer-locator .dealer-locator-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dealer-locator .dealer-locator-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dealer-locator .dealer-locator-field input,
+.dealer-locator .dealer-locator-field select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.dealer-locator fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.dealer-locator legend {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: 700;
+}
+
+.dealer-locator .dealer-locator-choice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.dealer-locator .dealer-locator-submit {
+  align-self: stretch;
+  cursor: pointer;
+}
+
+.dealer-locator .dealer-locator-status:empty {
+  display: none;
+}
+
+.dealer-locator .dealer-locator-results {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dealer-locator .dealer-locator-result {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgb(0 0 0 / 15%);
+}
+
+.dealer-locator .dealer-locator-result-name {
+  margin: 0;
+}
+
+.dealer-locator .dealer-locator-result-address {
+  font-style: normal;
+}
+
+.dealer-locator .dealer-locator-result-map {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.dealer-locator .dealer-locator-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dealer-locator .dealer-locator-map {
+  position: relative;
+  min-height: 360px;
+  background-color: rgb(0 0 0 / 5%);
+}
+
+.dealer-locator .dealer-locator-map iframe,
+.dealer-locator .dealer-locator-map picture,
+.dealer-locator .dealer-locator-map img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+}
+
+.dealer-locator.is-loading .dealer-locator-results {
+  opacity: 0.5;
+}
+
+@media (width >= 900px) {
+  .dealer-locator {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .dealer-locator .dealer-locator-panel {
+    flex: 0 0 380px;
+    max-height: 800px;
+    overflow-y: auto;
+  }
+
+  .dealer-locator .dealer-locator-map {
+    flex: 1 1 auto;
+    min-height: 600px;
+  }
+}
+
+/* source #Block__LocateADealerContainer: grey band, white 450px search card on the left,
+ * map on the right; brand form styling */
+main > .section > .dealer-locator-wrapper {
+  max-width: none;
+  padding: 40px 0 0;
+  background-color: rgb(241 242 242);
+}
+
+main .dealer-locator .dealer-locator-panel {
+  box-sizing: border-box;
+  padding: 40px;
+  border-radius: 15px;
+  background-color: rgb(255 255 255);
+  color: var(--text-color);
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+main .dealer-locator .dealer-locator-intro h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  line-height: 36px;
+}
+
+main .dealer-locator .dealer-locator-form {
+  text-align: left;
+}
+
+main .dealer-locator .dealer-locator-field label {
+  color: var(--brand-navy);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+main .dealer-locator .dealer-locator-field input,
+main .dealer-locator .dealer-locator-field select {
+  height: 52px;
+  padding: 0 25px;
+  border: 1px solid rgb(241 242 242);
+  border-bottom: 2px solid var(--text-color);
+  border-radius: 0;
+  background-color: rgb(255 255 255);
+  font-size: 16px;
+}
+
+main .dealer-locator legend {
+  margin-bottom: 12px;
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 16px;
+}
+
+main .dealer-locator .dealer-locator-choice {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+main .dealer-locator .dealer-locator-submit {
+  height: 44px;
+  margin: 0;
+  padding: 14px 23.8px;
+  border: 2px solid rgb(0 0 0 / 0%);
+  border-radius: 42px;
+  background-color: var(--brand-red);
+  color: rgb(255 255 255);
+  font-family: var(--display-font-family);
+  font-size: 14px;
+  line-height: 12px;
+  text-transform: uppercase;
+}
+
+/* no location yet: the source shows the search button disabled (grey) */
+main .dealer-locator .dealer-locator-form:invalid .dealer-locator-submit {
+  background-color: rgb(229 229 229);
+  color: rgb(101 101 101);
+}
+
+main .dealer-locator .dealer-locator-links {
+  gap: 0;
+}
+
+main .dealer-locator .dealer-locator-links p {
+  margin: 0;
+  padding: 4px 8px;
+  font-family: var(--display-font-family);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 22.5px;
+}
+
+main .dealer-locator .dealer-locator-links a:any-link {
+  color: var(--text-color);
+}
+
+@media (width >= 900px) {
+  main .dealer-locator {
+    gap: 0;
+  }
+
+  main .dealer-locator .dealer-locator-panel {
+    flex: 0 0 450px;
+    max-height: none;
+    margin: 0 75px 100px;
+  }
+
+  main .dealer-locator .dealer-locator-map {
+    min-height: 607px;
+    margin-bottom: 100px;
+  }
+}

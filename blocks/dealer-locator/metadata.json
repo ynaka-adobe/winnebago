@@ -1,0 +1,47 @@
+{
+  "variantName": "dealer-locator",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-12-04T16:52:44.792Z",
+  "sourceContext": {
+    "originUrl": "https://www.winnebago.com/owners/owner-resources/service",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "image + video + button + link",
+    "purpose": "full dealer locator app: search panel, results list and map"
+  },
+  "contentPattern": {
+    "structure": "optional key/value config rows (Feed URL, Radius, Default Radius, Vehicle Types, Services, Map URL) + content rows: first heading = panel title, a picture = initial map placeholder, remaining links/text render below the form (Search by State or Province, Outside the US & Canada, Contact our Brand Experts). Renders a required location field (City, State or ZIP), radius select (never zero), optional vehicle-type radios and service checkboxes, Search button, results list and map. URL params q (also sent by dealer-search) and maxDistance prefill and auto-run the search.",
+    "fieldCount": 2,
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_3693789fb7c1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "/owners/owner-resources/service",
+      "/shopping-tools/locate-a-dealer",
+      "/shopping-tools/rent-a-winnebago"
+    ],
+    "reuseCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "Locate a Dealer and service-dealer locator pages with a map"
+    ],
+    "notSuitableFor": [
+      "the compact 3-nearest-dealers lookup on content pages (use dealer-search)",
+      "inventory location search with mandatory ZIP + radius URL parameters (use location-search)",
+      "static dealer directories by state (use cards-dealer)"
+    ]
+  }
+}

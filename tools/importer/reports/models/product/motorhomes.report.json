@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/product/motorhomes",
+  "path": "models/product/motorhomes",
+  "timestamp": "2026-12-05T00:18:51.523Z",
+  "title": "Motorhomes - Winnebago",
+  "template": "model-listing",
+  "blocks": [
+    "model-filters",
+    "model-listing",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "cards-category",
+    "dealer-search"
+  ],
+  "importScript": "b69fbb021648"
+}

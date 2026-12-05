@@ -1,0 +1,160 @@
+/* listing-toolbar: compare link, Models / Floorplans switch and sort above a model listing.
+   Source: winnebago.com/models/product/* .filters__header-button-container
+   (2px grey rule, 49% tab group, 168px sort dropdown). */
+.listing-toolbar {
+  color: var(--brand-charcoal);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.listing-toolbar .listing-toolbar-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 8px 8px;
+  border-bottom: 2px solid rgb(211 211 211);
+}
+
+/* compare (.fmr-compare-button-container) */
+.listing-toolbar .listing-toolbar-compare-slot {
+  display: flex;
+  align-items: center;
+}
+
+/* models view: the slot keeps its width so the view tabs stay centred */
+.listing-toolbar .listing-toolbar-compare-slot.listing-toolbar-compare-off {
+  visibility: hidden;
+}
+
+.listing-toolbar a.listing-toolbar-compare:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 14px;
+  border-radius: 25px;
+  color: var(--brand-charcoal);
+  font-family: roboto, arial, helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 21px;
+  text-decoration: none;
+}
+
+.listing-toolbar a.listing-toolbar-compare:hover,
+.listing-toolbar a.listing-toolbar-compare:focus {
+  background-color: rgb(211 211 211);
+  color: var(--brand-charcoal);
+}
+
+.listing-toolbar .listing-toolbar-compare-icon {
+  width: 20px;
+  height: 20px;
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 3h8v18H3zm2 2v14h4V5zm8-2h8v18h-8zm2 2v14h4V5z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* Models / Floorplans (.filters__model-count-wrapper, .filters__toggle-button) */
+.listing-toolbar .listing-toolbar-views {
+  display: flex;
+  flex: 0 0 100%;
+  order: -1;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 48px;
+  margin-bottom: 20px;
+}
+
+main .listing-toolbar .listing-toolbar-view {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 49%;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  margin: 0;
+  padding: 1px 6px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: rgb(101 101 101);
+  font-family: roboto, arial, helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: normal;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+main .listing-toolbar .listing-toolbar-view:hover,
+main .listing-toolbar .listing-toolbar-view:focus {
+  background: rgb(211 211 211);
+  box-shadow: none;
+  color: rgb(101 101 101);
+}
+
+main .listing-toolbar .listing-toolbar-view-active,
+main .listing-toolbar .listing-toolbar-view-active:hover,
+main .listing-toolbar .listing-toolbar-view-active:focus {
+  border-bottom: 2px solid var(--brand-charcoal);
+  color: rgb(0 0 0);
+}
+
+/* sort (.filters__sort-desktop-dropdown: 140px pill, red chevron) */
+.listing-toolbar .listing-toolbar-sort {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.listing-toolbar .listing-toolbar-sort-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.listing-toolbar .listing-toolbar-sort-select {
+  box-sizing: border-box;
+  width: 140px;
+  height: 46px;
+  margin: 0 14px;
+  padding: 0 34px 0 22px;
+  border: 0;
+  border-radius: 25px;
+  background: rgb(255 255 255) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath fill='%23cd0e2d' d='M207 381.5 12.7 187.1a24 24 0 0 1 0-33.9l22.7-22.7a24 24 0 0 1 33.9 0L224 284.5l154.7-154a24 24 0 0 1 33.9 0l22.7 22.7a24 24 0 0 1 0 33.9L241 381.5a24 24 0 0 1-34 0z'/%3E%3C/svg%3E") no-repeat right 10px center / 15px 17px;
+  color: var(--brand-charcoal);
+  font-family: var(--body-font-family);
+  font-size: 14px;
+  line-height: normal;
+  appearance: none;
+  cursor: pointer;
+}
+
+.listing-toolbar .listing-toolbar-sort-select:hover {
+  background-color: rgb(211 211 211);
+}
+
+@media (width >= 900px) {
+  .listing-toolbar .listing-toolbar-bar {
+    flex-wrap: nowrap;
+  }
+
+  .listing-toolbar .listing-toolbar-compare-slot {
+    flex: 0 0 25%;
+  }
+
+  .listing-toolbar .listing-toolbar-views {
+    flex-basis: 49%;
+    order: 0;
+    margin-bottom: 0;
+  }
+
+  .listing-toolbar .listing-toolbar-sort {
+    flex: 0 0 168px;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/owners/camp-winnebago/faq",
+  "path": "owners/camp-winnebago/faq",
+  "timestamp": "2026-12-04T18:38:58.603Z",
+  "title": "Camp Winnebago FAQ",
+  "template": "product-resources",
+  "blocks": [
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq"
+  ],
+  "importScript": "66a7fbb8c533"
+}

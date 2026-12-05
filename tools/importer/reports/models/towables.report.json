@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/models/towables",
+  "path": "models/towables",
+  "timestamp": "2026-12-05T00:20:02.193Z",
+  "title": "Towables - Winnebago",
+  "template": "model-listing",
+  "blocks": [
+    "model-filters",
+    "model-listing",
+    "hero-banner"
+  ],
+  "importScript": "b69fbb021648"
+}

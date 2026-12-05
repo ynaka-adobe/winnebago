@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/dealer-directory",
+  "path": "shopping-tools/dealer-directory",
+  "timestamp": "2026-12-04T19:39:50.923Z",
+  "title": "Dealer Directory - Winnebago",
+  "template": "product-gallery",
+  "blocks": [
+    "section-nav"
+  ],
+  "importScript": "dfa324253265"
+}

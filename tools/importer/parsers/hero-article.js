@@ -143,6 +143,10 @@ export default function parse(element, { document }) {
 
   if (!cells.length) cells.push(['']);
 
-  const block = WebImporter.Blocks.createBlock(document, { name: 'hero-article', cells });
+  // photo-less full-width title band (dealers-only welcome: .paragraph-container--height-xl
+  // with an .editorTitle2 heading on the section's charcoal background)
+  const isDark = !bg && !!element.querySelector('.paragraph-container--height-xl')
+    && !!element.querySelector('h1.editorTitle2, h2.editorTitle2');
+  const block = WebImporter.Blocks.createBlock(document, { name: isDark ? 'hero-article (dark)' : 'hero-article', cells });
   element.replaceWith(block);
 }

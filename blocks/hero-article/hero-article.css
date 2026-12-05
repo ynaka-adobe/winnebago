@@ -151,3 +151,43 @@ main > .section > .hero-article-wrapper {
     font-size: 16px;
   }
 }
+
+/* option: dark - photo-less 550px charcoal title band (dealers-only welcome):
+   white letter-spaced title and intro centred */
+/* stylelint-disable no-descending-specificity */
+main > .section > .hero-article-wrapper:has(.hero-article.dark) {
+  max-width: none;
+  padding: 0;
+}
+
+.hero-article.dark,
+.hero-article.dark.no-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 550px;
+  height: auto;
+  background-color: rgb(42 42 42);
+}
+
+.hero-article.dark .hero-article-content,
+.hero-article.dark.no-image .hero-article-content {
+  padding: 20px;
+  color: rgb(255 255 255);
+  text-align: center;
+}
+
+.hero-article.dark .hero-article-content :is(h1, h2) {
+  margin: 0;
+  color: rgb(255 255 255);
+  font-size: 60px;
+  font-weight: 700;
+  letter-spacing: 10px;
+  line-height: 60px;
+}
+
+.hero-article.dark .hero-article-content p {
+  margin: 0 0 5px;
+  color: rgb(255 255 255);
+}
+/* stylelint-enable no-descending-specificity */

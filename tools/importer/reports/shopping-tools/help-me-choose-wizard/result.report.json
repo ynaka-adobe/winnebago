@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/shopping-tools/help-me-choose-wizard/result",
+  "path": "shopping-tools/help-me-choose-wizard/result",
+  "timestamp": "2026-12-04T18:37:17.250Z",
+  "title": "Result - Winnebago",
+  "template": "product-resources",
+  "blocks": [
+    "web-form"
+  ],
+  "importScript": "2666075696aa"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.winnebago.com/dealers-only",
+  "path": "dealers-only",
+  "timestamp": "2026-12-05T00:27:19.970Z",
+  "title": "Dealers Only - Winnebago",
+  "template": "gated-landing",
+  "blocks": [
+    "hero-article",
+    "cards-feature"
+  ],
+  "importScript": "a05d5ed53210"
+}
