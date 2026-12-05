@@ -6,15 +6,37 @@ const MAX_AGE = 180 * 24 * 60 * 60 * 1000;
 const MEASUREMENT_ID = 'G-S2JFE1LDXJ';
 const LIVE_HOST = 'winnebago.xsc.demo.adobe.com';
 
-function readPreferences() {
+function readPreferences(allowDefault = true) {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return null;
+    if (raw === null) {
+      if (!allowDefault) return null;
+      const probe = `${STORAGE_KEY}-availability`;
+      if (localStorage.getItem(probe) !== null) {
+        // eslint-disable-next-line no-console
+        console.warn('Site preference storage cannot be safely checked; analytics remains off.');
+        return null;
+      }
+      try {
+        localStorage.setItem(probe, 'available');
+        if (localStorage.getItem(probe) !== 'available') throw new Error('Storage did not retain probe');
+      } finally {
+        localStorage.removeItem(probe);
+      }
+      return { functional: false, analytics: true, defaultAnalytics: true };
+    }
     const value = JSON.parse(raw);
-    const age = Date.now() - value.savedAt;
-    if (value.version === 1 && typeof value.analytics === 'boolean'
+    const age = Date.now() - (value?.savedAt ?? NaN);
+    if (value?.version === 1 && typeof value.analytics === 'boolean'
       && typeof value.functional === 'boolean' && Number.isFinite(value.savedAt)
-      && age >= 0 && age < MAX_AGE) return value;
+      && age >= 0 && age < MAX_AGE) {
+      return {
+        version: 1,
+        savedAt: value.savedAt,
+        functional: value.functional,
+        analytics: value.analytics,
+      };
+    }
     // eslint-disable-next-line no-console
     console.warn('Site preferences are expired or invalid; optional services remain disabled.');
   } catch (error) {
@@ -29,10 +51,13 @@ let analyticsReader = () => ({ loader: 'not requested', pageViewQueued: false })
 
 export function getSitePreferences() {
   const value = preferencesReader();
+  let analyticsSource = 'off';
+  if (value?.analytics) analyticsSource = value.defaultAnalytics ? 'default-policy' : 'saved-choice';
   return {
     functional: value?.functional === true,
     analytics: value?.analytics === true,
-    decided: Boolean(value),
+    decided: Boolean(value) && value.defaultAnalytics !== true,
+    analyticsSource,
   };
 }
 
@@ -120,7 +145,7 @@ export default async function initSitePreferences() {
   close.type = 'button';
   close.setAttribute('aria-label', 'Close privacy settings');
   const introduction = node('div', 'site-preferences-introduction');
-  const description = node('p', '', 'First-party site preferences for this demo. Essential storage saves your choices. Optional services stay off until you accept them. You can change your choices at any time.');
+  const description = node('p', '', 'Google Analytics starts immediately by default for new visitors to this demo. This default is not an affirmative opt-in. Saved opt-outs remain respected. Functional tools require a separate choice. You can turn Analytics off here at any time.');
   description.id = 'site-preferences-description';
   const privacy = node('a', '', 'Privacy Policy');
   privacy.href = '/privacy-policy';
@@ -197,6 +222,11 @@ export default async function initSitePreferences() {
   });
   const status = node('p', 'site-preferences-status');
   status.setAttribute('role', 'status');
+  if (preferences?.defaultAnalytics) {
+    status.textContent = 'Analytics is on by default, not by your saved choice. Save with Analytics off to opt out; closing without saving also opts out.';
+  } else if (!preferences) {
+    status.textContent = 'Analytics remains off because a safe saved choice or fresh-visitor storage state could not be established. Check your storage settings or save an explicit choice.';
+  }
   const actions = node('div', 'site-preferences-actions');
   const save = node('button', 'site-preferences-save', 'Save Settings');
   const accept = node('button', 'site-preferences-accept', 'Accept All');
@@ -430,7 +460,7 @@ export default async function initSitePreferences() {
   ));
   accept.addEventListener('click', () => commit(true, true));
   close.addEventListener('click', () => {
-    if (!preferences) commit(false, false);
+    if (!getSitePreferences().decided) commit(false, false);
     dialog.close();
   });
   dialog.addEventListener('cancel', (event) => {
@@ -459,7 +489,7 @@ export default async function initSitePreferences() {
     open();
   });
   function refreshPreferences() {
-    preferences = readPreferences();
+    preferences = readPreferences(preferences?.defaultAnalytics === true);
     applyFunctional();
     notifyPrivacy();
     startAnalytics();
@@ -471,7 +501,7 @@ export default async function initSitePreferences() {
   window.addEventListener('popstate', syncPersona);
   window.addEventListener('pageshow', (event) => {
     if (!event.persisted) return;
-    preferences = readPreferences();
+    preferences = readPreferences(preferences?.defaultAnalytics === true);
     applyFunctional();
     notifyPrivacy();
     classification.reenter();
@@ -514,5 +544,5 @@ export default async function initSitePreferences() {
   await loadCSS(`${window.hlx.codeBasePath}/styles/site-preferences.css`);
   floating.hidden = false;
   floating.style.removeProperty('display');
-  if (!preferences) open();
+  if (!getSitePreferences().decided) open();
 }

@@ -59,21 +59,17 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function open(page, query, choices) {
-  if (choices) {
+  if (choices !== null) {
     await page.addInitScript((value) => {
       if (!localStorage.getItem('winnebago-site-preferences')) {
         localStorage.setItem('winnebago-site-preferences', JSON.stringify({
           version: 1, savedAt: Date.now(), ...value,
         }));
       }
-    }, choices);
+    }, choices || { functional: false, analytics: false });
   }
   await page.goto(`${origin}/insights-fixture${query ?? '?insights=1'}`);
   await page.waitForFunction(() => window.ready);
-  if (!choices) {
-    await page.locator('.site-preferences[open]').waitFor();
-    await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
-  }
 }
 
 async function snapshot(page) {
@@ -816,4 +812,114 @@ test('GA observation metadata rejects inherited and non-string stage names', asy
   });
   await expect(page.locator('#winnebago-insights')).toContainText('No GA activity observed since Start.');
   await expect(page.locator('#winnebago-insights')).not.toContainText('private email');
+});
+
+test('fresh default policy starts one sanitized page view immediately, without Functional or a saved opt-in', async ({ page }) => {
+  await open(page, '?insights=1&audience=owner&email=private@example.invalid#secret', null);
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  await expect(page.locator('.site-preferences[open]')).toContainText('not an affirmative opt-in');
+  await expect(page.locator('.site-preferences-panel:not([hidden])')
+    .getByRole('switch', { name: 'Analytics', exact: true })).toBeChecked();
+  await expect(page.locator('.site-preferences-panel:not([hidden])')
+    .getByRole('switch', { name: 'Functional', exact: true })).not.toBeChecked();
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+  expect(await classification(page)).toBe('owner');
+  expect(await page.evaluate(() => localStorage.getItem('winnebago-site-preferences'))).toBeNull();
+  expect(await page.evaluate(() => localStorage.getItem('winnebago-site-preferences-availability'))).toBeNull();
+  expect(await page.evaluate(() => localStorage.getItem('demoProfile'))).toBeNull();
+  const fields = await page.evaluate(() => window.dataLayer.find((entry) => entry[0] === 'event')[2]);
+  expect(fields).toEqual({
+    send_to: 'G-S2JFE1LDXJ',
+    page_location: `${origin}/insights-fixture`,
+    page_referrer: '',
+    page_title: 'Winnebago',
+  });
+  await page.getByRole('button', { name: 'Close privacy settings' }).click();
+  await expect(page.locator('#winnebago-insights')).toContainText('Off / unavailable');
+  expect(await page.evaluate(() => window['ga-disable-G-S2JFE1LDXJ'])).toBe(true);
+  await page.reload();
+  await page.waitForFunction(() => window.ready);
+  expect(await queuedEvents(page)).toEqual([]);
+});
+
+test('default banner Save-off persists rejection; regrant never duplicates the document page view', async ({ page }) => {
+  await open(page, '?insights=1', null);
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  const panel = () => page.locator('.site-preferences-panel:not([hidden])');
+  await panel().getByRole('switch', { name: 'Analytics', exact: true }).uncheck();
+  await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('winnebago-site-preferences')).analytics)).toBe(false);
+  await page.locator('#winnebago-insights [data-site-preferences]').click();
+  await panel().getByRole('switch', { name: 'Analytics', exact: true }).check();
+  await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+  expect(await page.evaluate(() => window.gaTestLoads)).toBe(1);
+  await expect(page.locator('#winnebago-insights')).toContainText('Saved choice');
+  await page.reload();
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+['{broken', 'null', '', JSON.stringify({
+  version: 1, savedAt: 1, functional: false, analytics: true,
+})].forEach((raw) => {
+  test(`invalid or expired saved policy ${raw} cannot become default permission`, async ({ page }) => {
+    await page.addInitScript((value) => {
+      localStorage.setItem('winnebago-site-preferences', value);
+    }, raw);
+    await open(page, '?insights=1', null);
+    await page.waitForTimeout(100);
+    expect(await queuedEvents(page)).toEqual([]);
+    expect(await page.evaluate(() => window.gaTestLoads || 0)).toBe(0);
+    await expect(page.locator('.site-preferences-panel:not([hidden])')
+      .getByRole('switch', { name: 'Analytics', exact: true })).not.toBeChecked();
+  });
+});
+
+['read', 'write', 'silent-write'].forEach((failure) => {
+  test(`fresh ${failure} storage failure keeps default analytics off`, async ({ page }) => {
+    await page.addInitScript((mode) => {
+      if (mode === 'read') {
+        Object.defineProperty(window, 'localStorage', {
+          get() { throw new DOMException('Blocked', 'SecurityError'); },
+        });
+      } else {
+        const original = Storage.prototype.setItem;
+        Storage.prototype.setItem = function setItem(key, value) {
+          if (key === 'winnebago-site-preferences-availability') {
+            if (mode === 'write') throw new DOMException('Full', 'QuotaExceededError');
+            return undefined;
+          }
+          return original.call(this, key, value);
+        };
+      }
+    }, failure);
+    await open(page, '?insights=1', null);
+    await page.waitForTimeout(100);
+    expect(await queuedEvents(page)).toEqual([]);
+    expect(await page.evaluate(() => window.gaTestLoads || 0)).toBe(0);
+    await expect(page.locator('.site-preferences-panel:not([hidden])')
+      .getByRole('switch', { name: 'Analytics', exact: true })).not.toBeChecked();
+  });
+});
+
+test('cross-tab rejection and removal of a known choice never revert to default-on in that document', async ({ page }) => {
+  await open(page, '?insights=1', null);
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  await page.evaluate(() => {
+    localStorage.setItem('winnebago-site-preferences', JSON.stringify({
+      version: 1, savedAt: Date.now(), functional: false, analytics: false,
+    }));
+    window.dispatchEvent(new StorageEvent('storage', { key: 'winnebago-site-preferences' }));
+  });
+  expect(await page.evaluate(() => window['ga-disable-G-S2JFE1LDXJ'])).toBe(true);
+  await page.evaluate(() => {
+    localStorage.removeItem('winnebago-site-preferences');
+    window.dispatchEvent(new StorageEvent('storage', { key: 'winnebago-site-preferences' }));
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+  });
+  expect(await page.evaluate(() => window['ga-disable-G-S2JFE1LDXJ'])).toBe(true);
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+  await page.locator('.site-preferences-panel:not([hidden])')
+    .getByRole('switch', { name: 'Analytics', exact: true }).uncheck();
 });

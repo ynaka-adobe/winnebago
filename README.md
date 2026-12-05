@@ -12,13 +12,22 @@ The demo uses a first-party Privacy Settings drawer, not the production
 Winnebago Usercentrics CMP or a legal-compliance certification. Essential storage
 remembers choices for up to 180 days. Functional consent controls the existing
 first-party demo-profile persistence; Analytics consent controls GA4
-`G-S2JFE1LDXJ`. Optional services default to off. Save Settings accepts only the
+`G-S2JFE1LDXJ`. Functional services default to off. Save Settings accepts only the
 selected services; closing an undecided dialog saves essential-only preferences.
 The persistent bottom-left fingerprint button and footer's Privacy Settings
 control reopen the drawer for changes or revocation.
 
-Google's tag loads only after explicit or previously saved analytics consent and
-only on `winnebago.xsc.demo.adobe.com`, never local or EDS preview hosts.
+Google Analytics starts immediately for new visitors under this demo's default-on
+policy, only when the preference record is genuinely absent and storage is
+readable/writable. This is not an affirmative opt-in. The banner shows Analytics
+on and explains how to opt out; Functional remains separately off by default.
+Valid saved opt-outs are preserved. Malformed/expired records and storage failures
+fail closed, never become default permission. Deleting a known choice in another
+tab does not re-enable Analytics in an already open document. Closing a fresh
+banner without saving opts out. This is a demo policy, not a legal-compliance claim.
+
+Google's tag loads only with Analytics permission and only on
+`winnebago.xsc.demo.adobe.com`, never local or EDS preview hosts.
 It sends one manual page view per document, with query strings, fragments, and
 referrers omitted.
 Analytics cookies are scoped to the demo hostname and expire
@@ -70,7 +79,8 @@ including when the booklet is closed. **Clear** erases just the journey;
 and stored journey. Restoring a cached page checks the latest consent/start state
 and tab journey instead of reviving stale records. Storage failures are reported;
 local observations can continue in this document, but continuation/cleanup cannot
-be guaranteed while storage is inaccessible. No extra Google click events are sent.
+be guaranteed while storage is inaccessible. The journey itself sends no Google
+click events; the separate classification rules below may queue an interaction.
 
 Insights JavaScript/CSS and observation listeners load only after explicit
 activation or a consented tab-session continuation. The production GA4 setup,

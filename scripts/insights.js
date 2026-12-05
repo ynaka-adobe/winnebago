@@ -206,6 +206,9 @@ async function buildInsights(force) {
     if (panel.hidden && !forceRender) return;
     const local = observations.snapshot();
     const ga = getAnalyticsStatus();
+    let analyticsBasis = 'Off / unavailable';
+    if (consent.analyticsSource === 'default-policy') analyticsBasis = 'Default policy; not affirmative opt-in';
+    else if (consent.analyticsSource === 'saved-choice') analyticsBasis = 'Saved choice';
     status.textContent = started ? 'Local observations on. Booklet observations are not GA events.' : 'Local observations off. Allow Functional, then choose Start local session.';
     if (session.unavailable) status.textContent += ' Tab storage unavailable; this document only.';
     start.textContent = started ? 'Stop and clear session' : 'Start local session';
@@ -247,7 +250,7 @@ async function buildInsights(force) {
       if (record.type === 'scroll') detail = `${record.percent}% scroll`;
       return element('li', `${detail} | ${new Date(record.time).toLocaleTimeString()}`);
     }));
-    rows(transport, [['Measurement ID', ga.measurementId], ['Analytics consent', consent.analytics ? 'Allowed' : 'Off'], ['Host', ga.liveHost ? 'Published demo' : 'Excluded from GA collection'], ['Loader', ga.loader], ['GA classification property', ga.demoPersona || 'Not set / reset'], ['Classification source (local)', CLASSIFICATION_SOURCES[ga.classificationSource] || 'Not set'], ['Classification lifetime', consent.analytics ? ga.classificationPersistence : 'Not active'], ['Current document page view', ga.pageViewQueued ? 'Queued; may predate local observations' : 'Not queued'], ['Collection / report receipt', 'Unknown; use the Google account report']]);
+    rows(transport, [['Measurement ID', ga.measurementId], ['Analytics permission', consent.analytics ? 'Allowed' : 'Off'], ['Analytics basis', analyticsBasis], ['Host', ga.liveHost ? 'Published demo' : 'Excluded from GA collection'], ['Loader', ga.loader], ['GA classification property', ga.demoPersona || 'Not set / reset'], ['Classification source (local)', CLASSIFICATION_SOURCES[ga.classificationSource] || 'Not set'], ['Classification lifetime', consent.analytics ? ga.classificationPersistence : 'Not active'], ['Current document page view', ga.pageViewQueued ? 'Queued; may predate local observations' : 'Not queued'], ['Collection / report receipt', 'Unknown; use the Google account report']]);
     stream.replaceChildren(...gaRecords.slice().reverse().map((record) => {
       const item = element('li', `${STAGES[record.stage]} | ${new Date(record.time).toLocaleTimeString()}`);
       const details = element('details');
