@@ -2,7 +2,7 @@
   "status": "success",
   "url": "https://www.winnebago.com/models/rhapsody/r251",
   "path": "models/rhapsody/r251",
-  "timestamp": "2026-12-04T05:28:31.721Z",
+  "timestamp": "2026-12-05T04:07:44.423Z",
   "title": "R251 - Winnebago",
   "template": "content-page",
   "blocks": [
@@ -19,5 +19,5 @@
     "fragments/gallery/models/rhapsody/r251/exterior",
     "fragments/gallery/models/rhapsody/r251/interior"
   ],
-  "importScript": "94644fe54025"
+  "importScript": "3076f927114e"
 }

@@ -156,6 +156,23 @@ export default function transform(hookName, element, payload) {
       '.pswp',
     ]);
 
+    // Decorative footer artwork of the Cortona parts portal shell (/owners/owner-resources/parts/
+    // parts-catalog, rendered by the portal's script): a 350KB SVG that Edge Delivery rejects
+    // (SVG limit 40KB). Matched on the resolved src, whatever form the attribute takes.
+    safeQueryAll(root, 'img').forEach((img) => {
+      const src = `${img.getAttribute('src') || ''} ${img.src || ''} ${img.getAttribute('srcset') || ''}`;
+      if (!/Footer_Background\.[\w]+\.svg/i.test(src)) return;
+      const holder = img.closest('picture') || img;
+      const p = holder.parentElement;
+      holder.remove();
+      if (p && p.tagName === 'P' && !p.textContent.trim() && !p.querySelector('img')) p.remove();
+    });
+    // It is usually a CSS background, turned into an image only after this transformer runs.
+    safeQueryAll(root, '[style*="Footer_Background"]').forEach((el) => {
+      el.style.removeProperty('background-image');
+      el.style.removeProperty('background');
+    });
+
     // Breadcrumb (#content > ul.breadcrumb, e.g. /owners/owner-resources/video-library) and
     // the rendered Google Map widget (.dynamicweb-map: tiles, controls and a "Keyboard
     // shortcuts" table, e.g. /about-us/copy-of-factory-tours). The map's address text and
@@ -307,6 +324,33 @@ export default function transform(hookName, element, payload) {
         const th = table.querySelector('tr:first-child > th');
         if (th) th.textContent = 'Table Comparison';
       }
+    });
+
+    // Edge Delivery rejects SVG images over 40KB and images over 20MB on preview (floorplan
+    // drawings, the W_White.svg banner, full-size Rhapsody gallery photos). Route them through the
+    // site's image service, which renders SVG to PNG and resizes photos.
+    const IMAGE_SERVICE = 'https://www.winnebago.com/Admin/Public/GetImage.ashx';
+    safeQueryAll(root, 'img[src]').forEach((img) => {
+      const src = img.getAttribute('src');
+      let url;
+      try { url = new URL(src, 'https://www.winnebago.com/'); } catch (e) { return; }
+      if (!/(^|\.)winnebago\.com$/.test(url.hostname)) return;
+      if (/GetImage\.ashx$/i.test(url.pathname)) {
+        if (/\.svg$/i.test(url.searchParams.get('Image') || '') && !/^png$/i.test(url.searchParams.get('Format') || '')) {
+          url.searchParams.set('Format', 'png');
+          img.setAttribute('src', url.href);
+        }
+        return;
+      }
+      if (!/^\/Files\//i.test(url.pathname)) return;
+      const isSvg = /\.svg$/i.test(url.pathname);
+      const inGallery = !!img.closest('table') && /photo mosaic/i.test(img.closest('table').querySelector('th')?.textContent || '');
+      if (!isSvg && !(inGallery && /\.(jpe?g|png)$/i.test(url.pathname))) return;
+      const service = new URL(IMAGE_SERVICE);
+      service.searchParams.set('Width', isSvg ? '1920' : '2400');
+      service.searchParams.set('Format', isSvg ? 'png' : 'WebP');
+      service.searchParams.set('Image', decodeURIComponent(url.pathname));
+      img.setAttribute('src', service.href);
     });
 
     // Tracking pixels (bat.bing.com, facebook.com/tr, ...) injected into the body as images.

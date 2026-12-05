@@ -2,16 +2,26 @@
   "status": "success",
   "url": "https://www.winnebago.com/owners/factory-service-center",
   "path": "owners/factory-service-center",
-  "timestamp": "2026-12-04T04:08:24.580Z",
+  "timestamp": "2026-12-05T03:36:38.871Z",
   "title": "Factory Service Center - Winnebago",
   "template": "content-page",
   "blocks": [
     "hero-banner",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "columns-media",
     "embed-media",
     "embed-media",
     "cards-category",
     "section-nav",
     "section-nav"
   ],
-  "importScript": "20c229f02a2c"
+  "importScript": "3076f927114e"
 }

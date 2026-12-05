@@ -586,6 +586,34 @@ var CustomImportScript = (() => {
           if (th) th.textContent = "Table Comparison";
         }
       });
+      const IMAGE_SERVICE = "https://www.winnebago.com/Admin/Public/GetImage.ashx";
+      safeQueryAll(root, "img[src]").forEach((img2) => {
+        var _a;
+        const src = img2.getAttribute("src");
+        let url;
+        try {
+          url = new URL(src, "https://www.winnebago.com/");
+        } catch (e) {
+          return;
+        }
+        if (!/(^|\.)winnebago\.com$/.test(url.hostname)) return;
+        if (/GetImage\.ashx$/i.test(url.pathname)) {
+          if (/\.svg$/i.test(url.searchParams.get("Image") || "") && !/^png$/i.test(url.searchParams.get("Format") || "")) {
+            url.searchParams.set("Format", "png");
+            img2.setAttribute("src", url.href);
+          }
+          return;
+        }
+        if (!/^\/Files\//i.test(url.pathname)) return;
+        const isSvg = /\.svg$/i.test(url.pathname);
+        const inGallery = !!img2.closest("table") && /photo mosaic/i.test(((_a = img2.closest("table").querySelector("th")) == null ? void 0 : _a.textContent) || "");
+        if (!isSvg && !(inGallery && /\.(jpe?g|png)$/i.test(url.pathname))) return;
+        const service = new URL(IMAGE_SERVICE);
+        service.searchParams.set("Width", isSvg ? "1920" : "2400");
+        service.searchParams.set("Format", isSvg ? "png" : "WebP");
+        service.searchParams.set("Image", decodeURIComponent(url.pathname));
+        img2.setAttribute("src", service.href);
+      });
       safeQueryAll(root, "img").forEach((img2) => {
         const src = img2.getAttribute("src") || "";
         if (!TRACKING_IFRAME.test(src)) return;

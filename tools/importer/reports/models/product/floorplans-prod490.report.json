@@ -2,11 +2,11 @@
   "status": "success",
   "url": "https://www.winnebago.com/models/product/floorplans?ProductID=PROD490",
   "path": "models/product/floorplans-prod490",
-  "timestamp": "2026-12-05T00:28:57.621Z",
+  "timestamp": "2026-12-05T03:42:05.180Z",
   "title": "",
   "template": "product-floorplans",
   "blocks": [
     "model-listing"
   ],
-  "importScript": "a8687b491fbe"
+  "importScript": "768ae6eccdf0"
 }

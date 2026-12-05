@@ -2,12 +2,12 @@
   "status": "success",
   "url": "https://www.winnebago.com/owners/owner-resources/parts/parts-catalog",
   "path": "owners/owner-resources/parts/parts-catalog",
-  "timestamp": "2026-12-04T18:37:15.051Z",
+  "timestamp": "2026-12-05T03:55:28.520Z",
   "title": "Winnebago Cortona Portal",
   "template": "product-resources",
   "blocks": [
     "accordion-faq",
     "hero-banner"
   ],
-  "importScript": "2666075696aa"
+  "importScript": "c3adab762556"
 }
