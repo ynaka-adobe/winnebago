@@ -6,6 +6,33 @@ This project provides a foundation for starting an AEM Edge Delivery Services pr
 
 This specific repo has been _slightly_ modified to be compatible with DA's live preview.
 
+## Demo privacy and analytics
+
+The demo uses a first-party Privacy Settings drawer, not the production
+Winnebago Usercentrics CMP or a legal-compliance certification. Essential storage
+remembers choices for up to 180 days. Functional consent controls the existing
+first-party demo-profile persistence; Analytics consent controls GA4
+`G-S2JFE1LDXJ`. Optional services default to off. Save Settings accepts only the
+selected services; closing an undecided dialog saves essential-only preferences.
+The persistent bottom-left fingerprint button and footer's Privacy Settings
+control reopen the drawer for changes or revocation.
+
+Google's tag loads only after explicit or previously saved analytics consent and
+only on `winnebago.xsc.demo.adobe.com`, never local or EDS preview hosts.
+It sends one manual page view per document with query strings, fragments, and
+referrers omitted. Analytics cookies are scoped to the demo hostname and expire
+after 30 days. Revoking consent disables the measurement ID and removes its
+host-scoped analytics cookies. No production GTM, advertising, Google signals,
+user-provided data, or automatic form tracking is enabled by this integration.
+
+Keep Enhanced measurement, Google signals, user-provided data collection, and
+Ads personalization disabled in the GA4 stream/property configuration. Also
+disable automatic event detection and user-provided data collection in the
+Google tag's configuration; these are separate settings. Client configuration
+alone cannot reliably disable server-enabled automatic tracking.
+Changes to these files require a separate code deployment; restoring homepage
+content does not deploy analytics automatically.
+
 ## Getting started
 
 ### 1. Github

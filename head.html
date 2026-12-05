@@ -20,16 +20,26 @@
   (function () {
     try {
       var q = new URLSearchParams(location.search);
+      var remember = false;
+      try {
+        var preferences = JSON.parse(localStorage.getItem('winnebago-site-preferences') || 'null');
+        var age = preferences ? Date.now() - preferences.savedAt : -1;
+        remember = preferences && preferences.version === 1 && preferences.functional === true
+          && typeof preferences.analytics === 'boolean'
+          && Number.isFinite(preferences.savedAt) && age >= 0 && age < 15552000000;
+      } catch (e) { console.warn('Demo preference storage is unavailable; personalization will not be persisted.', e); }
       var cur = {};
-      try { cur = JSON.parse(localStorage.getItem('demoProfile') || '{}'); } catch (e) { cur = {}; }
+      try { cur = JSON.parse(remember ? localStorage.getItem('demoProfile') || '{}' : '{}'); } catch (e) { cur = {}; }
       var p = q.get('p'); if (p === null) p = q.get('persona');
       if (p !== null && p !== '') cur.persona = parseInt(p, 10);
       var li = q.get('li'); if (li === null) li = q.get('loggedin');
       if (li !== null) cur.loggedIn = (li === '1' || li === 'true');
       var r = q.get('region'); if (r === null) r = q.get('r');
       if (r) cur.region = r.toUpperCase();
-      try { localStorage.setItem('demoProfile', JSON.stringify(cur)); } catch (e) { /* noop */ }
-      document.cookie = 'demoProfile=' + encodeURIComponent(JSON.stringify(cur)) + ';path=/;max-age=2592000;SameSite=Lax';
+      if (remember) {
+        try { localStorage.setItem('demoProfile', JSON.stringify(cur)); } catch (e) { console.warn('Demo preferences could not be saved.', e); }
+        document.cookie = 'demoProfile=' + encodeURIComponent(JSON.stringify(cur)) + ';path=/;max-age=2592000;SameSite=Lax';
+      }
       window.demoProfile = cur;
       window.adobeDataLayer = window.adobeDataLayer || [];
       window.adobeDataLayer.push({ demo: cur });

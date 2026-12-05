@@ -1,1 +1,3 @@
-// add delayed functionality here
+import initSitePreferences from './site-preferences.js';
+
+initSitePreferences();
