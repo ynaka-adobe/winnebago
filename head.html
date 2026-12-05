@@ -68,6 +68,24 @@
     } catch (e) { /* noop */ }
   })();
 </script>
+<script nonce="aem">
+  (() => {
+    const detail = [...new URLSearchParams(location.search).keys()]
+      .some((key) => ['vehicle', 'inventoryid'].includes(key.toLowerCase()));
+    if (!/^\/inventory\/?$/i.test(location.pathname) || detail) return;
+    const image = document.createElement('link');
+    image.rel = 'preload';
+    image.as = 'image';
+    image.href = '/blocks/inventory/inventory-hero.webp';
+    image.fetchPriority = 'high';
+    if (matchMedia('(width < 600px)').matches) {
+      image.imageSrcset = '/blocks/inventory/inventory-hero-mobile.webp 1x, /blocks/inventory/inventory-hero.webp 2x';
+    }
+    document.head.append(image);
+  })();
+</script>
 <script nonce="aem" src="/scripts/aem.js" type="module"></script>
 <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+<!-- Fetch imported tokens in parallel while preserving the critical stylesheet cascade. -->
+<link rel="preload" href="/styles/brand.css" as="style"/>
 <link rel="stylesheet" href="/styles/styles.css"/>
