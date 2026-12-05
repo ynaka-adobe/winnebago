@@ -4,6 +4,7 @@ import { resolveAudience, PERSONA_AUDIENCES, CITY_AUDIENCE_NAMES } from './perso
 import { readVisitorProfile } from './city-audiences.js';
 import createSession from './insights-session.js';
 import createObservations, { safePath } from './insights-observations.js';
+import { CLASSIFICATION_SOURCES } from './analytics-classification.js';
 
 let controller;
 let initializing;
@@ -13,6 +14,7 @@ const STAGES = {
   loader_failed: 'Loader failed',
   page_view_queued: 'Page view queued in gtag',
   persona_property_set: 'Demo persona set for the next GA event',
+  classification_change_queued: 'Classification transition queued in gtag',
 };
 
 function element(tag, text, className) {
@@ -204,7 +206,7 @@ async function buildInsights(force) {
     if (panel.hidden && !forceRender) return;
     const local = observations.snapshot();
     const ga = getAnalyticsStatus();
-    status.textContent = started ? 'Local observations on. No extra GA events are sent.' : 'Local observations off. Allow Functional, then choose Start local session.';
+    status.textContent = started ? 'Local observations on. Booklet observations are not GA events.' : 'Local observations off. Allow Functional, then choose Start local session.';
     if (session.unavailable) status.textContent += ' Tab storage unavailable; this document only.';
     start.textContent = started ? 'Stop and clear session' : 'Start local session';
     start.disabled = !started && !consent.functional;
@@ -245,12 +247,16 @@ async function buildInsights(force) {
       if (record.type === 'scroll') detail = `${record.percent}% scroll`;
       return element('li', `${detail} | ${new Date(record.time).toLocaleTimeString()}`);
     }));
-    rows(transport, [['Measurement ID', ga.measurementId], ['Analytics consent', consent.analytics ? 'Allowed' : 'Off'], ['Host', ga.liveHost ? 'Published demo' : 'Excluded from GA collection'], ['Loader', ga.loader], ['Demo persona property', ga.demoPersona || 'Not set / reset'], ['Current document page view', ga.pageViewQueued ? 'Queued; may predate local observations' : 'Not queued'], ['Collection / report receipt', 'Unknown; use the Google account report']]);
+    rows(transport, [['Measurement ID', ga.measurementId], ['Analytics consent', consent.analytics ? 'Allowed' : 'Off'], ['Host', ga.liveHost ? 'Published demo' : 'Excluded from GA collection'], ['Loader', ga.loader], ['GA classification property', ga.demoPersona || 'Not set / reset'], ['Classification source (local)', CLASSIFICATION_SOURCES[ga.classificationSource] || 'Not set'], ['Classification lifetime', consent.analytics ? ga.classificationPersistence : 'Not active'], ['Current document page view', ga.pageViewQueued ? 'Queued; may predate local observations' : 'Not queued'], ['Collection / report receipt', 'Unknown; use the Google account report']]);
     stream.replaceChildren(...gaRecords.slice().reverse().map((record) => {
       const item = element('li', `${STAGES[record.stage]} | ${new Date(record.time).toLocaleTimeString()}`);
       const details = element('details');
       const fields = { stage: record.stage, measurementId: ga.measurementId };
       if (record.stage === 'page_view_queued') fields.event = 'page_view';
+      if (record.stage === 'classification_change_queued') fields.event = 'demo_classification_change';
+      if (CLASSIFICATION_SOURCES[record.source]) {
+        fields.localClassificationSource = CLASSIFICATION_SOURCES[record.source];
+      }
       if (record.stage === 'persona_property_set') {
         fields.user_properties = { demo_persona: record.demoPersona };
       }
@@ -283,11 +289,16 @@ async function buildInsights(force) {
   });
   window.addEventListener('winnebago:analytics-observation', (event) => {
     if (!started || !getSitePreferences().functional
-      || !STAGES[event.detail?.stage]
+      || typeof event.detail?.stage !== 'string' || !Object.hasOwn(STAGES, event.detail.stage)
       || event.detail.measurementId !== getAnalyticsStatus().measurementId) return;
     const persona = ['shopper', 'owner', 'upgrader'].includes(event.detail.demoPersona)
       ? event.detail.demoPersona : null;
-    gaRecords.push({ stage: event.detail.stage, demoPersona: persona, time: Date.now() });
+    const source = typeof event.detail.classificationSource === 'string'
+      && Object.hasOwn(CLASSIFICATION_SOURCES, event.detail.classificationSource)
+      ? event.detail.classificationSource : null;
+    gaRecords.push({
+      stage: event.detail.stage, demoPersona: persona, source, time: Date.now(),
+    });
     gaRecords = gaRecords.slice(-30);
     scheduleRender();
   });

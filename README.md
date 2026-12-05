@@ -19,8 +19,9 @@ control reopen the drawer for changes or revocation.
 
 Google's tag loads only after explicit or previously saved analytics consent and
 only on `winnebago.xsc.demo.adobe.com`, never local or EDS preview hosts.
-It sends one manual page view per document with query strings, fragments, and
-referrers omitted. Analytics cookies are scoped to the demo hostname and expire
+It sends one manual page view per document, with query strings, fragments, and
+referrers omitted.
+Analytics cookies are scoped to the demo hostname and expire
 after 30 days. Revoking consent disables the measurement ID and removes its
 host-scoped analytics cookies. No production GTM, advertising, Google signals,
 user-provided data, or automatic form tracking is enabled by this integration.
@@ -43,8 +44,9 @@ continue a local click journey across navigation in the same tab.
 
 The booklet shows browser-reported information, demo audience context,
 components at least 10% visible, safe link categories, scroll milestones, and
-the site's own GA loader/page-view queue notifications. Local interactions
-never become extra GA events. Queued, loader loaded, and Google report
+the site's own GA loader/page-view queue notifications. The booklet's local
+observations never become GA events; the separately consented shopping rules
+below record Owner-to-Upgrader transitions. Queued, loader loaded, and Google report
 processing are distinct; collection and reporting receipt are unknown to the
 tool. **Open Google Realtime** links to the actual account report, which may
 require Google sign-in.
@@ -72,7 +74,7 @@ be guaranteed while storage is inaccessible. No extra Google click events are se
 
 Insights JavaScript/CSS and observation listeners load only after explicit
 activation or a consented tab-session continuation. The production GA4 setup,
-single consented page view, ads settings, and preview-host exclusion are unchanged.
+ads settings and preview-host exclusion are unchanged.
 
 ### GA demo persona audiences
 
@@ -80,13 +82,54 @@ With Analytics consent, an explicitly selected demo persona adds the user
 property `demo_persona` to the existing page view: `shopper`, `owner`, or
 `upgrader` (the site's `lifecycle` audience). Stored choices also require
 Functional consent. City simulations, default/reset, and invalid choices clear
-the property; no location, identity, or additional interaction event is sent.
+the manual property when no section-interest rule applies. No location or identity
+is sent.
 
 The GA property has a user-scoped **Demo persona** custom dimension and matching
 **Shopper**, **Owner**, and **Upgrader** audiences. A same-document change applies
 to the next recorded GA interaction; the Persona tool normally navigates and
 produces the next consented page view. Local reset or consent withdrawal does not
 instantly remove server-side audience membership.
+
+### Section interest and ordered shopping transitions
+
+With Analytics consent, successful navigation to `/owners` or its descendants
+classifies interest as `owner`; `/discover` and descendants classify as `shopper`.
+Exact route boundaries, the document's canonical URL, and error-page/status guards
+are required. Opening a menu, a prevented section link, or a similarly named route
+does not qualify.
+
+The most recently entered qualifying section overrides the analytics value of
+an explicit demo persona, without changing the EDS Persona tool or personalized
+content. Classification is remembered only in this tab while Analytics is allowed,
+until reset, withdrawal, or tab closure; no Functional permission is repurposed.
+The classification and its local source/lifetime are shown in Insights.
+
+Only a current **Owner** (explicit demo choice or Owners-section interest) becomes
+**Upgrader** on a real pointer/keyboard click to the site's `/inventory` shopping
+links or a link in **Shopping Tools > Find Your Next RV**. Other users and other
+navigation groups do not qualify. The Upgrader result survives the resulting
+navigation, including a Discover destination; later reentry into a qualifying
+section may replace it. Reset clears the tab state; remaining on an actual
+Owners/Discover page still qualifies for that section's interest.
+
+Ordinary same-tab site navigation carries the classification into the existing
+destination page view, without a second click event or navigation delay.
+Clicks without a next same-tab site page view queue a consented
+`demo_classification_change` event with
+`demo_persona=upgrader` set first. Its only event fields are the destination
+measurement ID and the existing sanitized page location/title/empty referrer:
+no clicked URL, link text, or additional user trait. This recorded interaction is
+needed for same-page/external links that produce no next site page view.
+Navigation is never delayed or prevented for analytics. Queueing on an external
+same-tab departure cannot guarantee dispatch before unloading; a later site
+interaction still receives the retained classification. New tabs, downloads,
+modified clicks and same-page anchors retain their normal behavior. A cached
+Owners/Discover page's actual reentry uses this classification event rather than
+duplicating that document's page view.
+Storage failure is reported and limits continuity to the current document.
+These are browsing-interest classifications, never verified RV ownership.
+Existing GA custom dimension and audiences use the same three wire values.
 
 ## Getting started
 

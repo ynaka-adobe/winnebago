@@ -1,5 +1,5 @@
 import { loadCSS } from './aem.js';
-import { resolveGAPersona } from './persona-profile.js';
+import createClassification, { upgradeTrigger, successfulSection } from './analytics-classification.js';
 
 const STORAGE_KEY = 'winnebago-site-preferences';
 const MAX_AGE = 180 * 24 * 60 * 60 * 1000;
@@ -52,7 +52,9 @@ function notifyAnalytics(stage) {
   if (!window.winnebagoInsightsActive || !getSitePreferences().functional) return;
   const detail = { stage, measurementId: MEASUREMENT_ID };
   if (stage === 'page_view_queued') detail.event = 'page_view';
+  if (stage === 'classification_change_queued') detail.event = 'demo_classification_change';
   if (stage === 'persona_property_set') detail.demoPersona = getAnalyticsStatus().demoPersona;
+  detail.classificationSource = getAnalyticsStatus().classificationSource;
   window.dispatchEvent(new CustomEvent('winnebago:analytics-observation', {
     detail,
   }));
@@ -87,16 +89,25 @@ export default async function initSitePreferences() {
   let pageViewSent = false;
   let failed = false;
   let lastPersona;
+  let lastSource;
+  let pendingClassificationEvent = false;
   let returnFocus;
   const analyticsAllowed = () => preferences?.analytics === true
     && window.location.hostname === LIVE_HOST;
+  const classification = createClassification(analyticsAllowed);
   preferencesReader = () => preferences;
   analyticsReader = () => {
     let loader = 'not requested';
     if (loading) loader = 'scheduled';
     if (loaded) loader = 'loaded';
     if (failed) loader = 'failed';
-    return { loader, pageViewQueued: pageViewSent, demoPersona: lastPersona ?? null };
+    return {
+      loader,
+      pageViewQueued: pageViewSent,
+      demoPersona: lastPersona ?? null,
+      classificationSource: lastSource ?? null,
+      classificationPersistence: classification.persistence,
+    };
   };
   window[`ga-disable-${MEASUREMENT_ID}`] = !analyticsAllowed();
 
@@ -122,7 +133,7 @@ export default async function initSitePreferences() {
   const services = [
     ['functional', 'Functional', 'Allow explicitly started local demo tools and remember demo personalization preferences.', 'Demo preferences', 'First-party demoProfile storage and explicitly activated local Insights diagnostics. No advertising service is connected.'],
     ['essential', 'Essential', 'Required to save your privacy choices.', 'Privacy preferences', 'First-party local storage for your choices, retained for up to 180 days. Always enabled.'],
-    ['analytics', 'Analytics', 'Allow Google Analytics to measure page views and your explicitly selected demo persona.', 'Google Analytics', 'Google Analytics 4 (G-S2JFE1LDXJ) measures page views using analytics cookies and an optional simulated demo persona. No actual ownership or identity is inferred. Page URLs exclude query strings and fragments. Advertising features are disabled.'],
+    ['analytics', 'Analytics', 'Allow Google Analytics to measure page views, demo persona and section interest.', 'Google Analytics', 'Google Analytics 4 (G-S2JFE1LDXJ) measures page views and Owner-to-Upgrader shopping transitions. Section interest is remembered only in this tab while Analytics is allowed. These classifications are not verified ownership or identity. Page URLs exclude query strings and fragments. Advertising features are disabled.'],
   ];
   ['Categories', 'Services'].forEach((name, index) => {
     const tab = node('button', '', name);
@@ -219,9 +230,12 @@ export default async function initSitePreferences() {
   floating.append(fingerprint);
   document.body.append(floating);
 
-  function stopAnalytics() {
+  function stopAnalytics(clearClassification = true) {
     window[`ga-disable-${MEASUREMENT_ID}`] = true;
     lastPersona = undefined;
+    lastSource = undefined;
+    pendingClassificationEvent = false;
+    if (clearClassification) classification.clear();
     removeCookies(/^_ga(?:_|$)/);
   }
 
@@ -246,11 +260,45 @@ export default async function initSitePreferences() {
   function syncPersona() {
     if (!analyticsAllowed() || typeof window.gtag !== 'function') return;
     const profile = preferences?.functional ? window.demoProfile : {};
-    const persona = resolveGAPersona(new URLSearchParams(window.location.search), profile);
+    const { persona, source } = classification.resolve(
+      new URLSearchParams(window.location.search),
+      profile,
+    );
+    lastSource = source;
+    if (persona !== 'upgrader') pendingClassificationEvent = false;
     if (persona === lastPersona) return;
     window.gtag('set', 'user_properties', { demo_persona: persona });
     lastPersona = persona;
     notifyAnalytics('persona_property_set');
+  }
+
+  function eventFields() {
+    return {
+      send_to: MEASUREMENT_ID,
+      page_location: `${window.location.origin}${window.location.pathname}`,
+      page_referrer: '',
+      page_title: 'Winnebago',
+    };
+  }
+
+  function sendClassificationEvent() {
+    if (!pendingClassificationEvent || !analyticsAllowed() || !loaded) return;
+    pendingClassificationEvent = false;
+    window.gtag('event', 'demo_classification_change', {
+      ...eventFields(),
+    });
+    notifyAnalytics('classification_change_queued');
+  }
+
+  function hasNextPageView(event, link) {
+    const destination = new URL(link.href);
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey
+      || (link.target && link.target !== '_self') || link.hasAttribute('download')
+      || destination.origin !== window.location.origin
+      || (destination.origin === window.location.origin
+        && destination.pathname === window.location.pathname
+        && destination.search === window.location.search)) return false;
+    return true;
   }
 
   function configureAnalytics() {
@@ -286,15 +334,11 @@ export default async function initSitePreferences() {
     });
     configureAnalytics();
     if (!pageViewSent) {
-      window.gtag('event', 'page_view', {
-        send_to: MEASUREMENT_ID,
-        page_location: `${window.location.origin}${window.location.pathname}`,
-        page_referrer: '',
-        page_title: 'Winnebago',
-      });
+      window.gtag('event', 'page_view', eventFields());
       pageViewSent = true;
       notifyAnalytics('page_view_queued');
     }
+    sendClassificationEvent();
   }
 
   function startAnalytics() {
@@ -336,7 +380,7 @@ export default async function initSitePreferences() {
       loading = false;
       failed = true;
       script.remove();
-      stopAnalytics();
+      stopAnalytics(false);
       status.textContent = 'Google Analytics could not load. Your privacy choices are saved.';
       // eslint-disable-next-line no-console
       console.error('Consent-approved Google Analytics failed to load.');
@@ -423,11 +467,34 @@ export default async function initSitePreferences() {
   window.addEventListener('storage', (event) => {
     if (event.key === STORAGE_KEY || event.key === null) refreshPreferences();
   });
-  window.addEventListener('pageshow', (event) => {
-    if (event.persisted) refreshPreferences();
-  });
   window.addEventListener('winnebago:persona-change', syncPersona);
   window.addEventListener('popstate', syncPersona);
+  window.addEventListener('pageshow', (event) => {
+    if (!event.persisted) return;
+    preferences = readPreferences();
+    applyFunctional();
+    notifyPrivacy();
+    classification.reenter();
+    const alreadySent = pageViewSent;
+    startAnalytics();
+    if (analyticsAllowed() && loaded && alreadySent && successfulSection()) {
+      pendingClassificationEvent = true;
+      sendClassificationEvent();
+    }
+  });
+  document.addEventListener('click', (event) => {
+    if (!analyticsAllowed() || !event.isTrusted
+      || event.defaultPrevented || event.button !== 0) return;
+    const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+    if (!link) return;
+    const source = upgradeTrigger(link);
+    if (!source) return;
+    syncPersona();
+    if (lastPersona !== 'owner' || !classification.upgrade(source)) return;
+    syncPersona();
+    pendingClassificationEvent = !hasNextPageView(event, link);
+    sendClassificationEvent();
+  });
   const addFooterLink = () => {
     const footer = document.querySelector('footer .footer-legal ul');
     if (!footer || footer.querySelector('[data-site-preferences]')) return;

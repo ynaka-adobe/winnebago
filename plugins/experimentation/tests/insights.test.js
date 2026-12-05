@@ -20,13 +20,26 @@ test.beforeEach(async ({ page }) => {
   }));
   const head = await readFile(path.join(root, 'head.html'), 'utf8');
   const persona = head.match(/<script nonce="aem">[\s\S]*?<\/script>/)[0];
-  await page.route((url) => ['/insights-fixture', '/owners', '/inventory', '/discover']
-    .includes(url.pathname), (route) => route.fulfill({
-    contentType: 'text/html',
-    body: `<head>${persona}</head>
+  await page.route(
+    (url) => url.pathname === '/insights-fixture'
+    || /^\/(owners|discover)(\/|$)/.test(url.pathname)
+    || ['/owners-club', '/discoveries', '/models/owners', '/models', '/inventory'].includes(url.pathname),
+    (route) => route.fulfill({
+      contentType: 'text/html',
+      status: route.request().url().includes('/missing') ? 404 : 200,
+      body: `<head>${persona}<link rel="canonical" href="${origin}${new URL(route.request().url()).pathname}"></head>
       <header><a href="/models?email=private@example.invalid#secret">Private label</a>
-        <a href="/models" role="button" onclick="event.preventDefault()">Products</a></header>
-      <main style="min-height:2400px">
+        <a href="/models" role="button" onclick="event.preventDefault()">Products</a>
+        <div class="nav-menu-item"><a class="nav-menu-link" href="/shopping-tools">Shopping Tools</a>
+          <div class="nav-group"><div class="nav-group-title"><span class="nav-group-label">find your next rv</span></div>
+            <div class="nav-group-body"><a class="nav-link" href="/discover/rv">Next RV link</a></div>
+          </div>
+          <div class="nav-group"><div class="nav-group-title"><span class="nav-group-label">other group</span></div>
+            <div class="nav-group-body"><a class="nav-link" href="/models">Unrelated group link</a></div>
+          </div>
+        </div>
+      </header>
+      <main class="${route.request().url().includes('/missing') ? 'error' : ''}" style="min-height:2400px">
         <div class="block" data-block-name="hero-banner" data-block-status="loaded" style="height:300px">
           <h1>Test page</h1><a href="/inventory?phone=5555555555#secret">Private customer text</a>
           <a href="mailto:private@example.invalid">Private address</a>
@@ -41,7 +54,8 @@ test.beforeEach(async ({ page }) => {
         window.testPersonaNotify = notifyPersonaChange;
         window.ready = true;
       </script>`,
-  }));
+    }),
+  );
 });
 
 async function open(page, query, choices) {
@@ -556,4 +570,250 @@ test('withdrawal clears hidden buffers and regrant cannot retain a reset persona
   expect(await page.evaluate(() => window.gaTestLoads)).toBe(1);
   expect(await page.evaluate(() => window.dataLayer.filter((entry) => entry[0] === 'event').length))
     .toBe(1);
+});
+
+async function classification(page) {
+  return page.evaluate(() => window.dataLayer
+    ?.filter((entry) => entry[0] === 'set' && entry[1] === 'user_properties')
+    .at(-1)?.[2].demo_persona ?? null);
+}
+
+async function queuedEvents(page) {
+  return page.evaluate(() => window.dataLayer
+    ?.filter((entry) => entry[0] === 'event').map((entry) => entry[1]) || []);
+}
+
+async function navigateFixture(page, pathValue) {
+  await page.goto(`${origin}${pathValue}`);
+  await page.waitForFunction(() => window.ready && window.gaTestLoads === 1);
+}
+
+test('latest successful section wins, persists in this tab, and does not change EDS persona', async ({ page }) => {
+  await open(page, '?audience=shopper', { functional: false, analytics: true });
+  await navigateFixture(page, '/owners/owner-resources?audience=shopper');
+  expect(await classification(page)).toBe('owner');
+  expect(await page.evaluate(() => window.demoProfile.audience)).toBe('shopper');
+  await navigateFixture(page, '/discover/innovation?audience=owner');
+  expect(await classification(page)).toBe('shopper');
+  expect(await page.evaluate(() => window.demoProfile.audience)).toBe('owner');
+  await navigateFixture(page, '/models?audience=lifecycle');
+  expect(await classification(page)).toBe('shopper');
+  await navigateFixture(page, '/owners');
+  expect(await classification(page)).toBe('owner');
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+['/owners-club', '/discoveries', '/models/owners', '/owners/missing', '/discover/missing'].forEach((pathValue) => {
+  test(`${pathValue} cannot manufacture section interest`, async ({ page }) => {
+    await open(page, '', { functional: false, analytics: true });
+    await navigateFixture(page, pathValue);
+    expect(await classification(page)).toBeNull();
+    expect(await page.evaluate(() => sessionStorage.getItem('winnebago-ga-classification'))).toBeNull();
+  });
+});
+
+test('menu opening and a prevented Owners link are not section entry', async ({ page }) => {
+  await open(page, '', { functional: false, analytics: true });
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  await page.evaluate(() => {
+    document.addEventListener('click', (event) => event.preventDefault());
+    document.querySelector('header > a').href = '/owners';
+  });
+  await page.locator('.nav-menu-link').click();
+  await page.locator('header > a').first().click();
+  expect(await classification(page)).toBeNull();
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+['owner', 'shopper', 'lifecycle'].forEach((persona) => {
+  ['main a[href^="/inventory"]', '.nav-group .nav-link'].forEach((selector) => {
+    test(`${persona} prerequisite for ${selector} via keyboard activation`, async ({ page }) => {
+      await open(page, `?audience=${persona}`, { functional: false, analytics: true });
+      await page.waitForFunction(() => window.gaTestLoads === 1);
+      await page.evaluate(() => {
+        document.addEventListener('click', (event) => event.preventDefault());
+        document.querySelector('main a').target = '_blank';
+        document.querySelector('.nav-group .nav-link').target = '_blank';
+      });
+      await page.locator(selector).first().press('Enter');
+      expect(await classification(page)).toBe(persona === 'owner' ? 'upgrader'
+        : { shopper: 'shopper', lifecycle: 'upgrader' }[persona]);
+      expect(await queuedEvents(page)).toEqual(persona === 'owner'
+        ? ['page_view', 'demo_classification_change'] : ['page_view']);
+      expect(await page.evaluate(() => window.gaTestLoads)).toBe(1);
+      const events = await page.evaluate(() => window.dataLayer
+        .filter((entry) => entry[0] === 'event').map((entry) => entry[2]));
+      expect(events.every((event) => event.page_location === `${origin}/insights-fixture`)).toBe(true);
+      expect(JSON.stringify(events)).not.toMatch(/private|5555555555|secret|email=|phone=/);
+    });
+  });
+});
+
+test('Upgrader is carried through a Discover target and a later section entry can replace it', async ({ page }) => {
+  await open(page, '', { functional: false, analytics: true });
+  await navigateFixture(page, '/owners');
+  await page.locator('.nav-group .nav-link').first().click();
+  await page.waitForURL(`${origin}/discover/rv`);
+  await page.waitForFunction(() => window.ready && window.gaTestLoads === 1);
+  expect(page.url()).toBe(`${origin}/discover/rv`);
+  expect(await classification(page)).toBe('upgrader');
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+  await navigateFixture(page, '/discover/another-page');
+  expect(await classification(page)).toBe('upgrader');
+  await navigateFixture(page, '/models');
+  expect(await classification(page)).toBe('upgrader');
+  await navigateFixture(page, '/discover');
+  expect(await classification(page)).toBe('shopper');
+  await navigateFixture(page, '/owners');
+  expect(await classification(page)).toBe('owner');
+});
+
+test('inventory transition from explicit Owner survives its resulting navigation', async ({ page }) => {
+  await open(page, '?audience=owner', { functional: false, analytics: true });
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  await page.locator('main a[href^="/inventory"]').click();
+  await page.waitForURL('**/inventory?phone=5555555555#secret');
+  await page.waitForFunction(() => window.ready && window.gaTestLoads === 1);
+  expect(new URL(page.url()).pathname).toBe('/inventory');
+  expect(await classification(page)).toBe('upgrader');
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+['https://external.example/?email=private@example.invalid', '#next-rv'].forEach((destination) => {
+  test(`${destination} in the exact group records one Owner transition only`, async ({ page }) => {
+    await open(page, '?audience=owner', { functional: false, analytics: true });
+    await page.waitForFunction(() => window.gaTestLoads === 1);
+    await page.evaluate((value) => {
+      document.addEventListener('click', (event) => event.preventDefault());
+      document.querySelector('.nav-group .nav-link').href = value;
+    }, destination);
+    await page.locator('.nav-group .nav-link').first().click();
+    expect(await classification(page)).toBe('upgrader');
+    await page.locator('.nav-group .nav-link').first().click();
+    expect(await queuedEvents(page)).toEqual(['page_view', 'demo_classification_change']);
+  });
+});
+
+test('unrelated shopping group and scripted clicks cannot upgrade an Owner', async ({ page }) => {
+  await open(page, '?audience=owner', { functional: false, analytics: true });
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  await page.evaluate(() => {
+    document.addEventListener('click', (event) => event.preventDefault());
+    document.querySelector('main a').click();
+  });
+  await page.getByText('Unrelated group link', { exact: true }).click();
+  expect(await classification(page)).toBe('owner');
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+test('consent off disables section and click rules and clears tab classification', async ({ page }) => {
+  await open(page, '?audience=owner', { functional: true, analytics: false });
+  await page.evaluate(() => {
+    document.addEventListener('click', (event) => event.preventDefault());
+  });
+  await page.locator('main a[href^="/inventory"]').click();
+  expect(await queuedEvents(page)).toEqual([]);
+  await page.goto(`${origin}/owners`);
+  await page.waitForFunction(() => window.ready);
+  expect(await classification(page)).toBeNull();
+  expect(await page.evaluate(() => sessionStorage.getItem('winnebago-ga-classification'))).toBeNull();
+});
+
+test('reset and Analytics withdrawal erase interest without granting either consent', async ({ page }) => {
+  await open(page, '', { functional: true, analytics: true });
+  await navigateFixture(page, '/owners');
+  await navigateFixture(page, '/models?demo-profile-reset=1');
+  expect(await classification(page)).toBeNull();
+  await navigateFixture(page, '/discover');
+  expect(await classification(page)).toBe('shopper');
+  await page.locator('[data-site-preferences]').first().click();
+  await page.locator('.site-preferences-panel:not([hidden])')
+    .getByRole('switch', { name: 'Analytics', exact: true }).uncheck();
+  await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
+  expect(await page.evaluate(() => sessionStorage.getItem('winnebago-ga-classification'))).toBeNull();
+  const before = await page.evaluate(() => window.dataLayer.length);
+  await page.evaluate(() => window.testPersonaNotify());
+  expect(await page.evaluate(() => window.dataLayer.length)).toBe(before);
+});
+
+test('cached section reentry reevaluates interest, but rechecks revoked consent first', async ({ page }) => {
+  await open(page, '', { functional: false, analytics: true });
+  await navigateFixture(page, '/owners');
+  await page.evaluate(() => {
+    sessionStorage.setItem('winnebago-ga-classification', JSON.stringify({
+      persona: 'shopper', source: 'discover', section: 'discover', skipNextEntry: false,
+    }));
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+  });
+  expect(await classification(page)).toBe('owner');
+  expect(await queuedEvents(page)).toEqual(['page_view', 'demo_classification_change']);
+  const before = await page.evaluate(() => window.dataLayer.length);
+  await page.evaluate(() => {
+    localStorage.setItem('winnebago-site-preferences', JSON.stringify({
+      version: 1, savedAt: Date.now(), functional: false, analytics: false,
+    }));
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+  });
+  expect(await page.evaluate(() => window.dataLayer.length)).toBe(before);
+  expect(await page.evaluate(() => window['ga-disable-G-S2JFE1LDXJ'])).toBe(true);
+});
+
+test('an unvisited canonical mismatch cannot manufacture section interest', async ({ page }) => {
+  await open(page, '', { functional: false, analytics: true });
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  await page.evaluate(() => {
+    window.history.replaceState({}, '', '/owners');
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+  });
+  expect(await classification(page)).toBeNull();
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+test('reset while Google is loading cancels the obsolete transition event', async ({ page }) => {
+  await page.route('https://www.googletagmanager.com/gtag/js**', async (route) => {
+    await new Promise((resolve) => { setTimeout(resolve, 900); });
+    await route.fulfill({
+      contentType: 'application/javascript', body: 'window.gaTestLoads = 1;',
+    });
+  });
+  await open(page, '?audience=owner', { functional: true, analytics: true });
+  await page.evaluate(() => document.addEventListener('click', (event) => event.preventDefault()));
+  await page.locator('main a[href^="/inventory"]').click();
+  await page.evaluate(() => {
+    window.history.replaceState({}, '', '?demo-profile-reset=1');
+    window.testPersonaNotify();
+  });
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  expect(await classification(page)).toBeNull();
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+test('Google loader failure does not erase a consented section interest for the next page', async ({ page }) => {
+  await page.route('https://www.googletagmanager.com/gtag/js**', (route) => route.abort());
+  await open(page, '', { functional: false, analytics: true });
+  await page.goto(`${origin}/owners`);
+  await page.waitForFunction(() => window.ready);
+  await expect(page.locator('.site-preferences-status')).toContainText('could not load');
+  expect(await page.evaluate(() => JSON.parse(sessionStorage.getItem('winnebago-ga-classification')).persona))
+    .toBe('owner');
+  await page.route('https://www.googletagmanager.com/gtag/js**', (route) => route.fulfill({
+    contentType: 'application/javascript', body: 'window.gaTestLoads = 1;',
+  }));
+  await navigateFixture(page, '/models');
+  expect(await classification(page)).toBe('owner');
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+});
+
+test('GA observation metadata rejects inherited and non-string stage names', async ({ page }) => {
+  await open(page, '?insights=1', { functional: true, analytics: false });
+  await page.getByRole('button', { name: 'Start local session' }).click();
+  await page.evaluate(() => {
+    ['toString', '__proto__', ['page_view_queued']].forEach((stage) => {
+      window.dispatchEvent(new CustomEvent('winnebago:analytics-observation', {
+        detail: { stage, measurementId: 'G-S2JFE1LDXJ', classificationSource: 'private email' },
+      }));
+    });
+  });
+  await expect(page.locator('#winnebago-insights')).toContainText('No GA activity observed since Start.');
+  await expect(page.locator('#winnebago-insights')).not.toContainText('private email');
 });
