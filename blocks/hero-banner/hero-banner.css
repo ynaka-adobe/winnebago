@@ -759,3 +759,76 @@ main > .section:has(.hero-banner-homepage) {
     font-size: 60px;
   }
 }
+
+/* Model hero: first row contains desktop and optional mobile photos in separate cells. */
+.hero-banner.grey.model {
+  box-sizing: border-box;
+  justify-content: flex-start;
+  padding: 128px 0 0;
+}
+
+.hero-banner.grey.model > div:first-child > div + div picture {
+  display: none;
+}
+
+.hero-banner.grey.model :is(h1, h2) {
+  max-width: none;
+  margin: 0;
+  padding: 0 81.6px;
+  font-size: 48px;
+  font-weight: 300;
+  line-height: 35px;
+  text-align: center;
+  text-shadow: 0 2px 4px #242424;
+}
+
+.hero-banner.grey.model p {
+  max-width: none;
+  margin: 0;
+  padding: 24px 96px 0;
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  text-shadow: none;
+}
+
+@media (width < 768px) {
+  .hero-banner.grey.model > div:first-child:has(> div + div picture) > div:first-child picture {
+    display: none;
+  }
+
+  .hero-banner.grey.model > div:first-child > div + div picture {
+    display: block;
+  }
+}
+
+@media (width >= 900px) {
+  /* The source desktop hero starts behind the opaque header; mobile starts below it. */
+  main .section:first-of-type > .hero-banner-wrapper:has(.hero-banner.grey.model) {
+    margin-top: calc(-1 * var(--nav-height));
+  }
+
+  .hero-banner.grey.model {
+    padding-top: 208px;
+  }
+
+  .hero-banner.grey.model :is(h1, h2) {
+    padding: 0 85.2px;
+    font-size: 56px;
+    text-align: start;
+  }
+
+  .hero-banner.grey.model p {
+    padding-right: 86px;
+    padding-left: 86px;
+    text-align: start;
+  }
+}
+
+@media (width >= 1400px) {
+  .hero-banner.grey.model picture img {
+    height: 600px;
+  }
+}

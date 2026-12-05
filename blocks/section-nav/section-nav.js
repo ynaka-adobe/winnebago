@@ -37,7 +37,10 @@ function resolveAnchors(links) {
     if (document.getElementById(id)) return;
     const heading = [...main.querySelectorAll('h1, h2, h3, h4, h5, h6')]
       .find((h) => !h.closest('.section-nav') && slugify(h.textContent).includes(id));
-    const target = heading || (ANCHOR_BLOCKS[id] && main.querySelector(ANCHOR_BLOCKS[id]));
+    const modelOverview = id === 'overview' && a.closest('.section-nav.model')
+      ? main.querySelector('.columns-intro') : null;
+    const target = modelOverview || heading
+      || (ANCHOR_BLOCKS[id] && main.querySelector(ANCHOR_BLOCKS[id]));
     if (!target) return;
     // the target itself, not its section: one section can hold the whole model page
     const holder = target.parentElement?.classList.contains(`${target.classList[0]}-wrapper`) ? target.parentElement : target;
