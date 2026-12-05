@@ -72,15 +72,26 @@
   list-style: none;
 }
 
+.dealer-locator .dealer-locator-more[hidden] {
+  display: none;
+}
+
 .dealer-locator .dealer-locator-result {
   display: flex;
   flex-direction: column;
   gap: 4px;
   padding-bottom: 16px;
   border-bottom: 1px solid rgb(0 0 0 / 15%);
+  text-align: left;
 }
 
 .dealer-locator .dealer-locator-result-name {
+  margin: 0;
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.dealer-locator .dealer-locator-result p {
   margin: 0;
 }
 
@@ -249,7 +260,7 @@ main .dealer-locator .dealer-locator-links a:any-link {
 
   main .dealer-locator .dealer-locator-panel {
     flex: 0 0 450px;
-    max-height: none;
+    max-height: 800px;
     margin: 0 75px 100px;
   }
 

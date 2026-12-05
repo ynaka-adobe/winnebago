@@ -5,12 +5,12 @@
  *
  * Authoring (all rows optional):
  *   - key/value config rows (first cell is the key):
- *       Feed URL       dealer feed endpoint, called as
- *                      <feed>?q=&maxDistance=&vehicleType=&service=&rental=
+ *       Feed URL       /winnebago/dealers.json?Group=81 (or Group=106 for rentals)
  *       Radius         search radius options in miles, e.g. "50, 100, 300, 650"
  *       Default Radius preselected radius (default: the largest option)
  *       Vehicle Types  optional radio filter, e.g. "Motorhomes, Towables"
  *       Services       optional checkbox filters, e.g. "Service Locations, Available Rentals"
+ *       Default Services initially selected service labels, e.g. "Service Locations"
  *       Map URL        map embed base (default Google Maps embed); the location is appended as q
  *   - every other row is content: a heading becomes the panel title, a picture is the
  *     initial map placeholder, links / text render below the form (dealer directory,
@@ -18,7 +18,11 @@
  * The location is required and the radius is never zero (zero / empty values are dropped).
  * URL parameters q and maxDistance prefill the form and run the search on load.
  */
-const CONFIG_KEYS = ['feed-url', 'radius', 'default-radius', 'vehicle-types', 'services', 'map-url'];
+import {
+  readDealerFeed, dealerOptions, dealerQuery, dealerPageURL, loadDealerPage,
+} from './dealer-data.js';
+
+const CONFIG_KEYS = ['feed-url', 'radius', 'default-radius', 'vehicle-types', 'services', 'default-services', 'map-url'];
 const DEFAULT_RADII = [50, 100, 300, 650];
 const DEFAULT_MAP = 'https://maps.google.com/maps?output=embed';
 
@@ -41,7 +45,8 @@ function readConfig(block) {
     if (CONFIG_KEYS.includes(key)) {
       const link = cells[1].querySelector('a');
       const items = [...cells[1].querySelectorAll('li')].map((li) => li.textContent.trim());
-      config[key] = items.length ? items.join(',') : (link ? link.getAttribute('href') : cells[1].textContent).trim();
+      if (key === 'feed-url') config[key] = readDealerFeed(cells[1], window.location.href);
+      else config[key] = items.length ? items.join(',') : (link ? link.getAttribute('href') : cells[1].textContent).trim();
     } else {
       content.push(...cells);
     }
@@ -57,18 +62,6 @@ function radii(config) {
 function pick(obj, ...keys) {
   const key = keys.find((k) => obj[k] !== undefined && obj[k] !== null && obj[k] !== '');
   return key ? String(obj[key]) : '';
-}
-
-function normalizeDealers(json) {
-  let list = [];
-  if (Array.isArray(json)) list = json;
-  else if (json && typeof json === 'object') list = json.dealers || json.data || json.results || json.items || [];
-  if (!Array.isArray(list)) return [];
-  const dealers = list.filter((d) => d && typeof d === 'object');
-  if (dealers.every((d) => Number.isFinite(Number.parseFloat(d.distance)))) {
-    dealers.sort((a, b) => Number.parseFloat(a.distance) - Number.parseFloat(b.distance));
-  }
-  return dealers;
 }
 
 function el(tag, className, text) {
@@ -94,7 +87,7 @@ function renderDealer(dealer, onFocus) {
     address.textContent = [street, cityLine].filter(Boolean).join(', ');
     li.append(address);
   }
-  if (Number.isFinite(distance)) li.append(el('p', 'dealer-locator-result-distance', `${distance.toFixed(1)} miles`));
+  if (Number.isFinite(distance)) li.append(el('p', 'dealer-locator-result-distance', `Approx. ${distance.toFixed(1)} miles straight-line`));
   if (phone) {
     const a = el('a', 'dealer-locator-result-phone', phone);
     a.href = `tel:${phone.replace(/[^0-9+]/g, '')}`;
@@ -130,7 +123,14 @@ function choiceGroup(type, name, legendText, values) {
 }
 
 export default function decorate(block) {
-  const { config, content } = readConfig(block);
+  let config;
+  let content;
+  try {
+    ({ config, content } = readConfig(block));
+  } catch (error) {
+    block.textContent = error.message;
+    return;
+  }
   instance += 1;
   const uid = `dealer-locator-${instance}`;
   const radiusOptions = radii(config);
@@ -190,12 +190,6 @@ export default function decorate(block) {
   const services = splitList(config.services);
   if (services.length) {
     const group = choiceGroup('checkbox', 'service', 'Dealer Services', services);
-    // a rentals feed (rent-a-winnebago: ...&rental=true) starts with "Available Rentals" ticked
-    if (/[?&]rental=true\b/i.test(config['feed-url'] || '')) {
-      group.querySelectorAll('input').forEach((input) => {
-        if (/rental/.test(input.value)) input.checked = true;
-      });
-    }
     form.append(group);
   }
 
@@ -206,8 +200,11 @@ export default function decorate(block) {
   const status = el('p', 'dealer-locator-status');
   status.setAttribute('aria-live', 'polite');
   const results = el('ol', 'dealer-locator-results');
+  const more = el('button', 'button dealer-locator-more', 'Load More');
+  more.type = 'button';
+  more.hidden = true;
 
-  panel.append(intro, form, status, results, extras);
+  panel.append(intro, form, status, results, more, extras);
 
   const showMap = (query) => {
     if (!query) return;
@@ -215,71 +212,156 @@ export default function decorate(block) {
     url.searchParams.set('q', query);
     const iframe = document.createElement('iframe');
     iframe.title = `Map of dealers near ${query}`;
-    iframe.loading = 'lazy';
+    iframe.loading = 'eager';
     iframe.referrerPolicy = 'no-referrer-when-downgrade';
     iframe.src = url.href;
     mapEl.replaceChildren(iframe);
   };
 
-  const search = async () => {
-    const q = loc.value.trim();
-    const maxDistance = Number.parseInt(radius.value, 10);
-    if (!q || !(maxDistance > 0)) {
-      status.textContent = 'Enter your location and choose a search radius.';
-      loc.focus();
-      return;
-    }
-    const params = new URLSearchParams({ q, maxDistance: String(maxDistance) });
-    const vehicle = form.querySelector('input[name="vehicleType"]:checked');
-    if (vehicle) params.set('vehicleType', vehicle.value);
-    form.querySelectorAll('input[name="service"]:checked').forEach((s) => params.append('service', s.value));
+  let initial;
+  let last = null;
+  let shown = [];
+  let controller;
+  let generation = 0;
+  let dirty = false;
+  const mapPlaceholder = [...mapEl.childNodes].map((node) => node.cloneNode(true));
+  const serviceInput = form.querySelector('input[value="service-locations"]');
+  const rentalInput = form.querySelector('input[value="available-rentals"]');
 
-    const pageUrl = new URL(window.location.href);
-    params.forEach((v, k) => pageUrl.searchParams.set(k, v));
-    window.history.replaceState({}, '', pageUrl);
-    showMap(q);
-
-    results.textContent = '';
-    if (!config['feed-url']) {
-      status.textContent = `Showing the map for ${q}.`;
-      return;
+  const restore = () => {
+    const params = new URLSearchParams(window.location.search);
+    initial = config['feed-url']
+      ? dealerOptions(config['feed-url'], params, window.location.href)
+      : { q: params.get('q') || params.get('zip') || '', radius: defaultRadius };
+    if (!params.has('maxDistance') && !params.has('radius')) initial.radius = defaultRadius;
+    if (!radiusOptions.includes(initial.radius)) throw new Error('Choose a supported search radius.');
+    loc.value = initial.q;
+    radius.value = String(initial.radius);
+    form.querySelectorAll('input[name="vehicleType"]').forEach((input) => {
+      input.checked = input.value === toKey(initial.vehicleType || '');
+    });
+    if (serviceInput) {
+      serviceInput.checked = initial.service
+        || splitList(config['default-services']).some((value) => toKey(value) === 'service-locations');
     }
-    status.textContent = 'Searching...';
-    block.classList.add('is-loading');
+    if (rentalInput) rentalInput.checked = initial.group === 106;
+    if (initial.q && config['feed-url']) dealerQuery({ ...initial, service: false });
+  };
+
+  const selection = () => {
+    const type = form.querySelector('input[name="vehicleType"]:checked')?.value || '';
+    return {
+      ...initial,
+      q: loc.value.trim(),
+      radius: Number(radius.value),
+      group: rentalInput?.checked ? 106 : 81,
+      model: rentalInput?.checked ? '' : initial.model,
+      service: Boolean(serviceInput?.checked),
+      vehicleType: type ? `${type[0].toUpperCase()}${type.slice(1)}` : '',
+      page: 1,
+    };
+  };
+
+  const search = async (append = false) => {
+    generation += 1;
+    const requestId = generation;
+    controller?.abort();
+    controller = new AbortController();
+    let options;
     try {
-      const url = new URL(config['feed-url'], window.location.href);
-      params.forEach((v, k) => url.searchParams.append(k, v));
-      const resp = await fetch(url.href);
-      if (!resp.ok) throw new Error(`feed ${resp.status}`);
-      const dealers = normalizeDealers(await resp.json())
-        .filter((d) => !Number.isFinite(Number.parseFloat(d.distance))
-          || Number.parseFloat(d.distance) <= maxDistance);
-      results.append(...dealers.map((d) => renderDealer(d, showMap)));
-      status.textContent = dealers.length
-        ? `${dealers.length} dealers within ${maxDistance} miles of ${q}.`
-        : `No dealers found within ${maxDistance} miles of ${q}. Try a larger radius.`;
-    } catch (e) {
-      status.textContent = 'Dealer search is unavailable right now. Please try again later.';
+      if (!initial) restore();
+      options = append ? { ...last.options, page: last.page + 1 } : selection();
+      if (!config['feed-url']) {
+        if (!options.q) throw new Error('Enter your City, State or ZIP.');
+        showMap(options.q);
+        status.textContent = `Showing the map for ${options.q}; no dealer feed is configured.`;
+        return;
+      }
+      dealerQuery(options);
+      dirty = false;
+      status.textContent = append ? 'Loading more dealers...' : 'Searching...';
+      more.disabled = true;
+      block.classList.add('is-loading');
+      block.setAttribute('aria-busy', 'true');
+      const data = await loadDealerPage(options, window.location.href, controller.signal);
+      if (requestId !== generation) return;
+      const duplicate = append && data.dealers.some((d) => shown.some((old) => old.id === d.id));
+      if (append && (data.total !== last.total || duplicate)) {
+        throw new Error('Dealer results changed. Search again to refresh the list.');
+      }
+      if (!append) {
+        results.replaceChildren();
+        shown = [];
+        showMap(`${data.location.latitude},${data.location.longitude}`);
+        const url = dealerPageURL(window.location.href, options, window.location.href);
+        window.history.replaceState({}, '', url);
+      }
+      results.append(...data.dealers.map((d) => renderDealer(d, showMap)));
+      shown.push(...data.dealers);
+      last = { ...data, options };
+      more.hidden = !data.more;
+      status.textContent = data.total
+        ? `Showing ${shown.length} of ${data.total} dealers within ${options.radius} miles of ${options.q}${options.model ? ` for model ${options.model}` : ''}. Distances are approximate straight-line miles.`
+        : `No dealers found within ${options.radius} miles of ${options.q}. Try a larger radius.`;
+    } catch (error) {
+      if (requestId !== generation) return;
+      if (!append && last) dirty = true;
+      status.textContent = `${error.name === 'TimeoutError' ? 'Dealer search timed out. Please try again.' : error.message}${last ? ' Previous results are still shown.' : ''}`;
+      if (options?.service && !options.vehicleType) {
+        form.querySelector('input[name="vehicleType"]')?.focus();
+      }
     } finally {
-      block.classList.remove('is-loading');
+      if (requestId === generation) {
+        block.classList.remove('is-loading');
+        block.setAttribute('aria-busy', 'false');
+        more.disabled = dirty;
+      }
     }
   };
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    search();
+    search(false);
+  });
+  more.addEventListener('click', () => search(true));
+  form.addEventListener('input', () => {
+    dirty = true;
+    more.disabled = true;
+    if (last || block.classList.contains('is-loading')) {
+      generation += 1;
+      controller?.abort();
+      block.classList.remove('is-loading');
+      block.setAttribute('aria-busy', 'false');
+      status.textContent = 'Filters changed. Select Search to update the results.';
+    }
+  });
+  window.addEventListener('popstate', () => {
+    generation += 1;
+    controller?.abort();
+    block.classList.remove('is-loading');
+    block.setAttribute('aria-busy', 'false');
+    try {
+      restore();
+      if (loc.value) search();
+      else {
+        results.replaceChildren();
+        mapEl.replaceChildren(...mapPlaceholder.map((node) => node.cloneNode(true)));
+        last = null;
+        shown = [];
+        more.hidden = true;
+        status.textContent = '';
+      }
+    } catch (error) {
+      status.textContent = error.message;
+    }
   });
 
   block.replaceChildren(panel, mapEl);
 
-  const params = new URLSearchParams(window.location.search);
-  const initialQ = params.get('q') || params.get('zip');
-  const initialRadius = Number.parseInt(params.get('maxDistance') || params.get('radius'), 10);
-  if (initialRadius > 0 && radiusOptions.includes(initialRadius)) {
-    radius.value = String(initialRadius);
-  }
-  if (initialQ) {
-    loc.value = initialQ;
-    search();
+  try {
+    restore();
+    if (loc.value) search();
+  } catch (error) {
+    status.textContent = error.message;
   }
 }
