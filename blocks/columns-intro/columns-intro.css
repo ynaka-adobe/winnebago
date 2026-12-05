@@ -125,3 +125,217 @@ main .columns-intro .columns-intro-actions a:any-link:focus {
     margin-right: 40px;
   }
 }
+
+main > .section.category-intro {
+  margin: 0;
+  padding-top: 32px;
+}
+
+main > .section.category-intro > .columns-intro-wrapper {
+  max-width: none;
+  padding: 0 10px;
+}
+
+.columns-intro.category {
+  padding: 0 0 55px;
+}
+
+.columns-intro.category .columns-intro-row {
+  display: block;
+  max-width: 758px;
+  margin: auto;
+  padding: 0;
+  text-align: start;
+}
+
+.columns-intro.category .columns-intro-body {
+  margin: 0;
+}
+
+.columns-intro.category .columns-intro-body > h3 {
+  margin: 0 0 20px;
+  font-family: var(--display-font-family);
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 24px;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+}
+
+.columns-intro.category .columns-intro-body > p {
+  margin: 0 0 20px;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.columns-intro.category .columns-intro-actions {
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 0 0 62px;
+}
+
+main .columns-intro.category .columns-intro-actions a:any-link {
+  width: 85%;
+  max-width: none;
+  border: 2px solid transparent;
+  padding: 14px 23.8px;
+  font-size: 14px;
+  letter-spacing: 1.4px;
+  line-height: 20px;
+}
+
+.columns-intro.category .columns-intro-actions p {
+  display: contents;
+}
+
+.columns-intro.category .columns-intro-actions em {
+  display: contents;
+  font-style: normal;
+}
+
+main .columns-intro.category .columns-intro-actions a.secondary:any-link {
+  border-color: #000;
+  background-color: transparent;
+  color: #000;
+}
+
+main .columns-intro.category .columns-intro-actions a.secondary::after {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 0 3px 10px;
+  border-right: 1px solid currentcolor;
+  border-bottom: 1px solid currentcolor;
+  content: '';
+  transform: rotate(45deg);
+}
+
+main .columns-intro.category .columns-intro-actions a.secondary:hover,
+main .columns-intro.category .columns-intro-actions a.secondary:focus-visible {
+  background-color: #000;
+  color: #fff;
+}
+
+.columns-intro.category .columns-intro-actions + h3 {
+  max-width: 200px;
+  margin: 0 auto 24px;
+  font-size: 20px;
+  line-height: 20px;
+  letter-spacing: 1.8px;
+  text-align: center;
+}
+
+.columns-intro.category .columns-intro-body > ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.columns-intro.category .columns-intro-body > ul > li {
+  margin: 0;
+}
+
+.columns-intro.category .columns-intro-body > ul a:any-link {
+  border-bottom: 2px solid var(--brand-charcoal);
+  color: var(--brand-navy);
+  font-family: var(--display-font-family);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+@media (width >= 768px) {
+  main > .section.category-intro {
+    padding-top: 56px;
+  }
+
+  .columns-intro.category .columns-intro-actions {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding-bottom: 47px;
+  }
+
+  main .columns-intro.category .columns-intro-actions a:any-link {
+    width: max-content;
+    padding: 14px 28px;
+    line-height: 12px;
+  }
+
+  main .columns-intro.category .columns-intro-actions a.secondary:any-link {
+    padding: 15px 28px;
+  }
+
+  .columns-intro.category .columns-intro-actions + h3 {
+    max-width: none;
+    margin-left: 0;
+    font-size: 24px;
+    line-height: 24px;
+    text-align: start;
+  }
+
+  .columns-intro.category .columns-intro-body > ul {
+    flex-direction: row;
+    gap: 40px;
+  }
+}
+
+main > .section.category-concierge {
+  margin: 0;
+  background-color: #f1f2f2;
+}
+
+main > .section.category-concierge > .columns-intro-wrapper {
+  max-width: none;
+  padding: 0 24px;
+}
+
+.columns-intro.concierge {
+  padding: 90px 0;
+}
+
+.columns-intro.concierge .columns-intro-row {
+  display: block;
+  max-width: 1280px;
+  margin: auto;
+  padding: 0;
+  text-align: center;
+}
+
+.columns-intro.concierge .columns-intro-body {
+  margin: 0;
+}
+
+.columns-intro.concierge .columns-intro-body > p {
+  margin: 0 0 10px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.columns-intro.concierge .columns-intro-body > h3 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 24px;
+}
+
+.columns-intro.concierge img {
+  width: 143px;
+  height: auto;
+}
+
+.columns-intro.concierge .columns-intro-actions {
+  padding-top: 0;
+}
+
+main .columns-intro.concierge .columns-intro-actions a:any-link {
+  max-width: none;
+  border: 2px solid transparent;
+  padding: 14px 28px;
+  font-size: 14px;
+  letter-spacing: 1.4px;
+  line-height: 12px;
+}

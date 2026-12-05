@@ -292,6 +292,17 @@ main .cards-product.light .cards-product-card-promo a.button:any-link {
   line-height: 24px;
 }
 
+.cards-product.alt.category .cards-product-card-image {
+  height: 395px;
+  aspect-ratio: auto;
+}
+
+.cards-product.alt.category .cards-product-specs img {
+  flex: 0 0 auto;
+  width: 26px;
+  height: auto;
+}
+
 /* floorplan card: name (+ badge) on top, floorplan image, value-over-label stats, centred CTA */
 .cards-product .cards-product-list > li.cards-product-card-floorplan {
   padding: 30px 24px;
@@ -420,5 +431,79 @@ main .cards-product.light .cards-product-card-promo a.button:any-link {
   main .cards-product.alt a.button:any-link,
   main .cards-product.light .cards-product-card-promo a.button:any-link {
     line-height: 12px;
+  }
+}
+
+main > .section.category-models {
+  margin: 0;
+  padding: 60px 0;
+}
+
+main > .section.category-models > .default-content-wrapper {
+  max-width: 1280px;
+  padding: 0;
+  text-align: center;
+}
+
+.category-models .default-content-wrapper > h2 {
+  font-family: var(--display-font-family);
+  font-size: 36px;
+  font-weight: 300;
+  line-height: 36px;
+  text-transform: uppercase;
+  scroll-margin-top: calc(var(--header-height) + 24px);
+}
+
+main > .section.category-models > .cards-product-wrapper {
+  max-width: none;
+  padding: 30px 30px 0;
+}
+
+.cards-product.alt.category .cards-product-list {
+  grid-template-columns: 1fr;
+  gap: 60px;
+}
+
+@media (width >= 768px) {
+  main > .section.category-models {
+    padding-top: 80px;
+  }
+
+  .category-models .default-content-wrapper > h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  main > .section.category-models > .cards-product-wrapper {
+    padding: 0;
+  }
+
+  .cards-product.alt.category {
+    max-width: 1069px;
+    margin: auto;
+    padding-top: 60px;
+  }
+
+  .cards-product.alt.category .cards-product-list {
+    grid-template-columns: repeat(2, minmax(0, 325px));
+    justify-content: center;
+    gap: 40px 30px;
+    padding: 0 15px;
+  }
+
+  .cards-product.alt.category .cards-product-card-image {
+    height: 325px;
+  }
+
+  .cards-product.alt.category .cards-product-card-body > p:not(.cards-product-eyebrow) {
+    min-height: 47px;
+    margin-bottom: 16px;
+  }
+}
+
+@media (width >= 1200px) {
+  .cards-product.alt.category .cards-product-list {
+    grid-template-columns: repeat(3, minmax(0, 325px));
+    justify-content: start;
   }
 }

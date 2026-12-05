@@ -15,6 +15,12 @@ Single block table. Content: per card row: image cell | body cell (optional eyeb
 | Alt | `alt` |
 | Light | `light` |
 | Red | `red` |
+| Category lineup (with Alt) | `category` |
+
+Use `category-models` section metadata for an `alt category` lineup. It preserves
+the source category heading, square desktop image wells, taller mobile wells and
+stacked actions. Spec list items can contain the authoritative fuel/length icon
+images. Keep each model's inventory link model-specific.
 
 ## Universal Editor fields
 
