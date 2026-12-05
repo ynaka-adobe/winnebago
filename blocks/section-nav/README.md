@@ -18,6 +18,10 @@ Single block table. Content: one link per row (or several links in one cell); bo
   labels and no category underline or dividers. Links stack on mobile and form
   a row at 900px and wider. Author actual same-page `#id` targets; Overview
   resolves to the intro block when an explicit heading ID is absent.
+  Non-anchor links are actions: black text, placed at the far right on desktop
+  and after the section links on mobile. Use an authoritative document or
+  request URL, never a placeholder or simulated submission. A direct PDF link
+  does not reproduce a source site's gated brochure-request form.
 
 ## Universal Editor fields
 

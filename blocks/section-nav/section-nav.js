@@ -59,6 +59,9 @@ export default function decorate(block) {
   links.forEach((a) => {
     const li = document.createElement('li');
     li.className = 'section-nav-item';
+    if (block.classList.contains('model') && !a.getAttribute('href')?.startsWith('#')) {
+      li.classList.add('section-nav-action');
+    }
     const strong = a.closest('strong, b') || a.querySelector('strong, b');
     if (strong || isCurrent(a)) {
       li.classList.add('active');
