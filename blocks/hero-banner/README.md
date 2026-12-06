@@ -42,6 +42,16 @@ partially obscured title.
 The introduction body sets its 16px text size on the paragraph because EDS
 flattens unstyled inline spans during authoring-source conversion.
 
+Factory Service Center opts into `factory-service` blocks and `factory-*`
+section styles. Specials and service prices use native accordions, Services
+uses icon cards rather than navigation, and the existing inline video/map and
+appointment/FAQ destinations are preserved. This styling does not change forms
+or their submission wiring.
+The page-scoped stylesheet uses the original Berthold bold face from
+`fonts/BertholdAkzidenzGrotesk-Bold.otf`; other pages neither apply nor request
+this face. Keep the source font's licensing requirements with the existing
+Winnebago font assets.
+
 The opening homepage headline hero followed by a cards-promo block uses the
 source's 120px desktop text inset (1200px and wider), without changing other
 headline heroes or the existing photo crop.
