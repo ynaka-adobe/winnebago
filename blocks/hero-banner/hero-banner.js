@@ -167,6 +167,10 @@ export default function decorate(block) {
     if (!block.classList.contains('series-strip')) {
       // Cover scaling needs the wide source even when the visible mobile box is narrow.
       block.querySelector('picture source')?.removeAttribute('media');
+      const overview = block.closest('main')?.querySelector('.series-intro');
+      if (overview && !overview.id && !document.getElementById('overview')) {
+        overview.id = 'overview';
+      }
     }
     addSeriesVideo(block);
     return;

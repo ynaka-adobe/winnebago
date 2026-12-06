@@ -10,6 +10,7 @@ contains only series block/section opt-ins, including its gallery and model line
 `series series-strip` is an image-only dealer-section strip, not a second masthead.
 The masthead keeps the wide optimized poster on mobile because cover scaling needs
 more pixels than the narrow viewport width.
+It also anchors `series-intro` as Overview when EDS strips an authored paragraph ID.
 
 Solis uses `section-nav (model, series)` with four section anchors plus brochure
 and inventory actions. Download Brochure continues to the official page's real

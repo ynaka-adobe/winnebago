@@ -109,3 +109,21 @@ test('series mobile cover loads the wide poster rather than enlarging the narrow
   );
   await expect.poll(() => page.locator('.hero-banner img').evaluate((img) => img.naturalWidth)).toBe(1920);
 });
+
+test('series Overview targets the intro when transport drops the paragraph ID', async ({ page }) => {
+  await open(
+    page,
+    `<div class="section"><div class="hero-banner-wrapper"><div class="hero-banner series"><h1>Solis Series</h1></div></div></div>
+     <div class="section"><div class="section-nav model series"><div><div><a href="#overview">Overview</a></div></div></div></div>
+     <div class="section series-intro"><div class="default-content-wrapper"><p>From city streets to restful retreats</p></div></div>`,
+    `import hero from '/blocks/hero-banner/hero-banner.js';
+     import nav from '/blocks/section-nav/section-nav.js';
+     hero(document.querySelector('.hero-banner'));
+     nav(document.querySelector('.section-nav'))`,
+  );
+  await expect(page.locator('.series-intro#overview')).toHaveCount(1);
+  await page.getByRole('link', { name: 'Overview' }).focus();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/#overview$/);
+  await expect(page.locator('.hero-banner-wrapper')).not.toHaveAttribute('id');
+});
