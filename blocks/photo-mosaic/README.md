@@ -1,5 +1,9 @@
 # photo-mosaic
 
+Series media tabs can enable the existing lightbox on each photo through
+`enableGallery`. The selected photo opens first; the existing arrow keys,
+previous/next controls and native Escape close remain available.
+
 Custom **cards** block. 
 
 ## Authoring (Document Authoring)

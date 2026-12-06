@@ -1,5 +1,22 @@
 # hero-banner
 
+## Series page
+
+`series` groups a scenic photo in the first row with a heading, subtitle and Watch
+Video link in the second row. A YouTube link is a user-triggered modal with native
+external-link fallback, not an autoplay background. Closing stops playback and
+restores focus. Use `series-hero` section metadata. The `series.css` companion
+contains only series block/section opt-ins, including its gallery and model lineup.
+`series series-strip` is an image-only dealer-section strip, not a second masthead.
+The masthead keeps the wide optimized poster on mobile because cover scaling needs
+more pixels than the narrow viewport width.
+
+Solis uses `section-nav (model, series)` with four section anchors plus brochure
+and inventory actions. Download Brochure continues to the official page's real
+information-request form; it does not simulate submission or bypass it with a PDF.
+Shop Inventory preserves the three-model query; the current demo snapshot has no
+Solis stock. Gallery fragments and the existing dealer proxy remain unchanged.
+
 The opening homepage headline hero followed by a cards-promo block uses the
 source's 120px desktop text inset (1200px and wider), without changing other
 headline heroes or the existing photo crop.

@@ -83,9 +83,9 @@ function buildLightbox() {
   });
   dialog.addEventListener('close', () => stage.replaceChildren());
 
-  const open = (items) => {
+  const open = (items, start = 0) => {
     slides = items;
-    show(0);
+    show(start);
     dialog.showModal();
   };
   return { dialog, open };
@@ -133,6 +133,26 @@ function decorateCategories(block, ul) {
   });
   block.classList.add('categories');
   block.replaceChildren(ul, dialog);
+}
+
+export function enableGallery(block) {
+  const pictures = [...block.querySelectorAll('.photo-mosaic-item picture')];
+  const { dialog, open } = buildLightbox();
+  const slides = pictures.map((picture) => {
+    const img = picture.querySelector('img');
+    return { src: img.currentSrc || img.src, alt: img.alt };
+  });
+  pictures.forEach((picture, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'photo-mosaic-open';
+    button.setAttribute('aria-label', `View ${slides[index].alt || 'gallery'} photo ${index + 1}`);
+    picture.before(button);
+    button.append(picture);
+    button.addEventListener('click', () => open(slides, index));
+  });
+  block.classList.add('gallery');
+  block.append(dialog);
 }
 
 export default function decorate(block) {

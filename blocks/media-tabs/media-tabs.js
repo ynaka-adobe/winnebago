@@ -178,4 +178,19 @@ export default async function decorate(block) {
 
   block.replaceChildren(tablist, panels);
   await Promise.all(loads);
+  if (block.classList.contains('series')) {
+    const { enableGallery } = await import('../photo-mosaic/photo-mosaic.js');
+    panels.querySelectorAll('.photo-mosaic').forEach(enableGallery);
+    tablist.addEventListener('keydown', (event) => {
+      const tabs = [...tablist.querySelectorAll('[role=tab]')];
+      const index = tabs.indexOf(event.target);
+      if (index < 0 || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      let next = (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      if (event.key === 'Home') next = 0;
+      if (event.key === 'End') next = tabs.length - 1;
+      tabs[next].focus();
+      tabs[next].click();
+    });
+  }
 }

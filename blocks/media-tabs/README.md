@@ -1,5 +1,9 @@
 # media-tabs
 
+`series` keeps the existing gallery fragments and enables their photo-mosaic lightbox.
+Tabs additionally support Left/Right/Home/End keys. Author the parent section as
+`series-gallery`, with the `series` hero loading the companion series-only layout.
+
 Custom **custom** block. 
 
 ## Authoring (Document Authoring)

@@ -133,7 +133,44 @@ function markPhotoLayout(block) {
   if (!block.textContent.trim()) block.classList.add('hero-banner-image-only');
 }
 
+function addSeriesVideo(block) {
+  const link = [...block.querySelectorAll('a[href]')].find((a) => VIDEO_RE.test(a.href));
+  if (!link) return;
+  const url = new URL(link.href);
+  if (!['www.youtube.com', 'youtube.com', 'youtu.be'].includes(url.hostname)) return;
+  const id = youtubeId(url);
+  if (!id) return;
+  link.addEventListener('click', async (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const { createModal } = await import('../modal/modal.js');
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+    frame.title = `${block.querySelector('h1')?.textContent.trim() || 'Model'} video`;
+    frame.className = 'hero-banner-series-video';
+    frame.allow = 'autoplay; fullscreen; picture-in-picture';
+    frame.allowFullscreen = true;
+    const { block: modal, showModal } = await createModal([frame]);
+    const dialog = modal.querySelector('dialog');
+    dialog.setAttribute('aria-label', frame.title);
+    dialog.addEventListener('close', () => {
+      frame.removeAttribute('src');
+      link.focus();
+    }, { once: true });
+    showModal();
+  });
+}
+
 export default function decorate(block) {
+  if (block.classList.contains('series')) {
+    block.classList.add('hero-banner-photo');
+    if (!block.classList.contains('series-strip')) {
+      // Cover scaling needs the wide source even when the visible mobile box is narrow.
+      block.querySelector('picture source')?.removeAttribute('media');
+    }
+    addSeriesVideo(block);
+    return;
+  }
   markHeadlineLayout(block);
   const section = block.closest('.section');
   if (block.classList.contains('hero-banner-headline')

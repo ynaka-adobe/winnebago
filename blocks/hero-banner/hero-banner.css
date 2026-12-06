@@ -1,4 +1,6 @@
 /* hero-banner — full-bleed photographic banner with knockout text + yellow CTA */
+@import url("./series.css");
+
 .hero-banner-container .hero-banner-wrapper {
   max-width: unset;
   padding: 0;
