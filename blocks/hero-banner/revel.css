@@ -49,6 +49,10 @@ main > .section.revel-intro > .default-content-wrapper {
   line-height: 30px;
 }
 
+.section.revel-intro .default-content-wrapper p:where(:not(:first-child)) {
+  font-size: 16px;
+}
+
 .revel-intro p > span {
   font-size: 16px;
   line-height: 24px;

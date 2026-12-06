@@ -39,6 +39,9 @@ the newer live source also has a second driving strip. On narrow screens the
 hero title stays below the unchanged header rather than inheriting the source's
 partially obscured title.
 
+The introduction body sets its 16px text size on the paragraph because EDS
+flattens unstyled inline spans during authoring-source conversion.
+
 The opening homepage headline hero followed by a cards-promo block uses the
 source's 120px desktop text inset (1200px and wider), without changing other
 headline heroes or the existing photo crop.
