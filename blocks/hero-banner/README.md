@@ -95,6 +95,8 @@ carousel and two floorplan cards without changing the Revel Series page.
 The colour block uses the opt-in `heading` variation to retain the source
 selected-colour heading. Source disclaimer breaks and superscript line boxes
 are preserved in the feature copy.
+Use separate paragraphs for disclaimer breaks and CSS padding before the
+intro actions; EDS removes empty authoring paragraphs and spans.
 
 The model navigation targets `#overview`, `#gallery`, `#key-features` and
 `#floorplans`; inventory is filtered with `/inventory?model=Revel`.

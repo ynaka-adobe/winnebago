@@ -83,9 +83,8 @@ main > .section.revel-model-intro > .columns-intro-wrapper {
   line-height: 30px;
 }
 
-.columns-intro.revel-model .columns-intro-body p.revel-model-intro-spacer {
-  margin-bottom: 5px;
-  font-size: 20px;
+.columns-intro.revel-model .columns-intro-actions {
+  padding-top: 55px;
 }
 
 .color-selector.revel-model {
@@ -180,11 +179,6 @@ main > .section.revel-model-features > .carousel-feature-wrapper {
   font-size: 14.7px;
   line-height: 14.7px;
   vertical-align: baseline;
-}
-
-.carousel-feature.revel-model .revel-model-feature-gap {
-  display: block;
-  height: 1em;
 }
 
 .carousel-feature.revel-model .carousel-feature-navigation {
@@ -290,6 +284,15 @@ main > .section.revel-model-floorplans > .cards-product-wrapper {
   margin: 0;
   font-size: 20px;
   line-height: 30px;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide-content p:has(+ p) {
+  padding-bottom: 0;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide-content p + p {
+  margin-top: 14px;
+  padding-top: 0;
 }
 
 .cards-product.revel-model .cards-product-card-body > p:first-child {
