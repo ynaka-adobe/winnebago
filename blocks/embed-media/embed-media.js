@@ -66,8 +66,22 @@ function buildPlayer(href, autoplay) {
   return frame;
 }
 
-function loadPlayer(block, href, autoplay) {
+async function loadPlayer(block, href, autoplay) {
   if (block.classList.contains('embed-media-is-loaded')) return;
+  const trigger = block.querySelector('.embed-media-placeholder');
+  if (trigger && (block.classList.contains('modal') || block.closest('.media-tabs.modal'))) {
+    const { createModal } = await import('../modal/modal.js');
+    const player = buildPlayer(href, autoplay);
+    const { block: modal, showModal } = await createModal([player]);
+    const dialog = modal.querySelector('dialog');
+    dialog.setAttribute('aria-label', 'Gallery video');
+    dialog.addEventListener('close', () => {
+      player.remove();
+      trigger.focus();
+    }, { once: true });
+    showModal();
+    return;
+  }
   const stage = block.querySelector('.embed-media-stage');
   stage.replaceChildren(buildPlayer(href, autoplay));
   block.classList.add('embed-media-is-loaded');

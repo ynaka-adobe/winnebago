@@ -16,6 +16,12 @@ Single block table. Content: one cell: optional poster image, video link (YouTub
 | Light | `light` |
 | Red | `red` |
 | Card | `card` |
+| Modal | `modal` |
+
+`modal` opens an explicitly activated poster in the existing video dialog;
+closing removes the player and restores poster-button focus. A `media-tabs
+(series, modal)` parent also opts its loaded gallery-fragment videos into this
+behavior, without modifying those fragments. Default embeds remain inline.
 
 ## Universal Editor fields
 

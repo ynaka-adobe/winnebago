@@ -29,6 +29,16 @@ information-request form; it does not simulate submission or bypass it with a PD
 Shop Inventory preserves the three-model query; the current demo snapshot has no
 Solis stock. Gallery fragments and the existing dealer proxy remain unchanged.
 
+Revel uses `series revel` block options and `series-*, revel-*` section styles
+for its scenic right-aligned hero, gallery, features and two-model lineup.
+`media-tabs (series, modal, revel)` retains the existing gallery fragments and
+opens their video in a dialog. Inventory keeps the source's `model=Revel` query;
+the dealer feed remains `model=15B`. Brochure requests continue on the official
+Revel Series page. The reference's single campsite photo strip is retained;
+the newer live source also has a second driving strip. On narrow screens the
+hero title stays below the unchanged header rather than inheriting the source's
+partially obscured title.
+
 The opening homepage headline hero followed by a cards-promo block uses the
 source's 120px desktop text inset (1200px and wider), without changing other
 headline heroes or the existing photo crop.
