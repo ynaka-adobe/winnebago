@@ -12,6 +12,17 @@ The masthead keeps the wide optimized poster on mobile because cover scaling nee
 more pixels than the narrow viewport width.
 It also anchors `series-intro` as Overview when EDS strips an authored paragraph ID.
 
+Rhapsody uses `series rhapsody` for its left-aligned night masthead and real
+YouTube Watch Video link. The photo starts behind the unchanged shared header,
+as on the source. Its companion `rhapsody.css` applies only to explicit
+Rhapsody block/section options: `columns-intro (rhapsody)`, `section-nav (model,
+rhapsody)`, `carousel-feature (series, rhapsody)` and `cards-product (rhapsody)`.
+Use `series-intro, rhapsody-intro`, `series-features, rhapsody-features`,
+`rhapsody-floorplans` and `series-dealers, rhapsody-dealers` section metadata.
+The introduction remains two authored cells; floorplan statistics use regular
+values followed by bold labels. Keep the existing R251 destination and the
+Rhapsody `model=11U` dealer feed; no linked floorplan migration is implied.
+
 Solis uses `section-nav (model, series)` with four section anchors plus brochure
 and inventory actions. Download Brochure continues to the official page's real
 information-request form; it does not simulate submission or bypass it with a PDF.
