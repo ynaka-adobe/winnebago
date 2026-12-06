@@ -106,6 +106,21 @@ embedded Forms markup and the dealer model `15B`; this layout does not
 implement or submit quote forms. Authoring changes must be reconciled with
 fresh DA source, never uploaded from the optimized local preview fixture.
 
+## Elora / Resa family layout
+
+`elora-resa.css` is scoped to the `elora-resa` block options and section
+styles on `/models/elora-resa-family`. Keep both source hero images in the
+first image cell, desktop first and mobile second. The colour block uses
+`heading`; each of its three rows needs a real colour view and swatch image.
+The gallery retains nine exterior and nine interior photos, plus its video.
+
+Use CSS spacing rather than empty authoring paragraphs. Preserve the fresh
+quote wiring, five feature slides, 19DC/19KC facts and links, and dealer model
+filter `10H,70H`. Download Info Sheet hands off to the official page's
+request flow; it does not bypass that flow or implement a new local form.
+Reconcile fresh DA authoring before any approved publication; never upload
+the transport-derived local preview.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)

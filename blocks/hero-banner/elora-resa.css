@@ -1,0 +1,467 @@
+main > .section.elora-resa-hero {
+  margin-top: calc(-1 * var(--header-height));
+}
+
+main > .section:has(.elora-resa) {
+  letter-spacing: normal;
+}
+
+.hero-banner.hero-banner-photo.series.elora-resa {
+  height: 550px;
+  padding: 128px 0 0;
+  text-align: left;
+}
+
+.hero-banner.hero-banner-photo.series.elora-resa::after {
+  background: transparent;
+}
+
+.hero-banner.elora-resa > div:first-child {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-banner.hero-banner-photo.series.elora-resa > div {
+  width: 100%;
+  max-width: none;
+}
+
+.hero-banner.elora-resa > div:first-child picture:first-child {
+  display: none;
+}
+
+.hero-banner.hero-banner-photo.series.elora-resa h1 {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 0 81.6px;
+  line-height: 35px;
+}
+
+.section-nav.model.elora-resa a.section-nav-link:any-link {
+  min-height: 34px;
+}
+
+.section-nav.model.elora-resa .section-nav-action a.section-nav-link:any-link {
+  padding-block: 10px;
+}
+
+main > .section.elora-resa-nav {
+  border-bottom: 1px solid #eee;
+}
+
+main > .section:is(.elora-resa-intro, .elora-resa-colors) {
+  margin: 0;
+  padding: 0;
+}
+
+main > .section.elora-resa-intro > .columns-intro-wrapper {
+  max-width: none;
+  padding: 0 20px;
+}
+
+.columns-intro.elora-resa {
+  padding: 0 20px 40px;
+}
+
+.columns-intro.elora-resa .columns-intro-row {
+  box-sizing: border-box;
+  max-width: 1120px;
+  margin: auto;
+  padding: 80px 40px 40px;
+  text-align: left;
+}
+
+.elora-resa-dealers .default-content-wrapper {
+  text-align: center;
+}
+
+.elora-resa-dealers .default-content-wrapper h3 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 32px;
+}
+
+.elora-resa-dealers .default-content-wrapper p {
+  margin: 10px 0 20px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.columns-intro.elora-resa .columns-intro-body {
+  padding-top: 24px;
+}
+
+.columns-intro.elora-resa .columns-intro-tagline p {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.columns-intro.elora-resa .columns-intro-body p {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.columns-intro.elora-resa .columns-intro-actions {
+  padding-top: 163px;
+}
+
+.color-selector.elora-resa {
+  border-radius: 0;
+}
+
+.color-selector.elora-resa .color-selector-view img {
+  object-fit: contain;
+}
+
+.media-tabs.elora-resa .media-tabs-tab {
+  border: 0;
+}
+
+.elora-resa-gallery .default-content-wrapper h2 {
+  padding-left: 20px;
+}
+
+main > .section.elora-resa-gallery {
+  padding-top: 80px;
+}
+
+.elora-resa-gallery .embed-media,
+.elora-resa-gallery .embed-media-placeholder {
+  margin: 0;
+}
+
+main > .section.elora-resa-features {
+  margin: 0;
+  padding: 80px 0 40px;
+}
+
+.elora-resa-features .default-content-wrapper h2 {
+  margin-bottom: 30px;
+  padding-left: 5px;
+  font-size: 32px;
+  line-height: 32px;
+}
+
+main > .section.elora-resa-features > .carousel-feature-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.elora-resa-features .default-content-wrapper {
+  max-width: none;
+  padding: 0 20px;
+}
+
+.carousel-feature.elora-resa {
+  padding: 20px 16px;
+}
+
+.carousel-feature.elora-resa .carousel-feature-slides {
+  width: calc(100% + 6px);
+  gap: 0;
+}
+
+.carousel-feature.elora-resa .carousel-feature-slide {
+  box-sizing: border-box;
+  flex-basis: calc(100vw - 26px);
+  padding: 0 10px 0 16px;
+  margin-bottom: 0;
+  overflow: clip;
+}
+
+.carousel-feature.elora-resa .carousel-feature-slide-image {
+  box-sizing: border-box;
+  width: 95vw;
+  padding-left: 10px;
+}
+
+.carousel-feature.elora-resa .carousel-feature-slide-content {
+  padding: 0;
+}
+
+.carousel-feature.elora-resa .carousel-feature-slide-content h3 {
+  margin-left: 25px;
+}
+
+.carousel-feature.elora-resa .carousel-feature-slide-content p {
+  margin: 0 0 3.5px;
+  padding: 25px;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0.25px;
+}
+
+.carousel-feature.elora-resa .carousel-feature-slide-content sup {
+  position: relative;
+  top: -7.35px;
+  font-size: 14.7px;
+  line-height: 14.7px;
+  vertical-align: baseline;
+}
+
+.carousel-feature.elora-resa .carousel-feature-navigation {
+  top: calc(17.1875px + 26.7188vw);
+}
+
+main > .section.elora-resa-floorplans {
+  margin: 0;
+  padding: 80px 0;
+  background-color: #f1f2f2;
+}
+
+main > .section.elora-resa-floorplans > .default-content-wrapper {
+  max-width: none;
+  padding: 0 80px;
+}
+
+.elora-resa-floorplans .default-content-wrapper h2 {
+  margin: 0;
+}
+
+main > .section.elora-resa-floorplans > .cards-product-wrapper {
+  max-width: none;
+  margin-top: 140px;
+  padding: 0;
+}
+
+.cards-product.elora-resa .cards-product-list {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 80px;
+}
+
+.cards-product.elora-resa .cards-product-list > li.cards-product-card-floorplan {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.cards-product.elora-resa .cards-product-card-header {
+  order: 1;
+  justify-content: start;
+  min-height: 0;
+  margin-bottom: 20px;
+}
+
+.cards-product.elora-resa .cards-product-card-header :is(h2, h3, h4) {
+  font-size: 26px;
+  font-weight: 300;
+  line-height: 26px;
+}
+
+.cards-product.elora-resa .cards-product-card-body {
+  display: contents;
+  padding: 0;
+}
+
+.cards-product.elora-resa .cards-product-card-image {
+  order: 3;
+  min-height: 240px;
+  margin-bottom: 20px;
+  background: transparent;
+}
+
+.elora-resa-gallery .photo-mosaic.gallery .photo-mosaic-item img {
+  aspect-ratio: 16 / 9;
+}
+
+.cards-product.elora-resa .cards-product-list > li.cards-product-card-floorplan .cards-product-card-image img {
+  width: 100%;
+  height: 240px;
+  max-height: none;
+  object-fit: contain;
+}
+
+.cards-product.elora-resa .cards-product-card-image a,
+.cards-product.elora-resa .cards-product-card-image p {
+  display: block;
+  margin: 0;
+  line-height: 0;
+}
+
+.cards-product.elora-resa .cards-product-specs.cards-product-stats {
+  order: 4;
+  justify-content: space-between;
+  gap: 0;
+  margin: 0;
+  padding: 20px;
+}
+
+.cards-product.elora-resa .cards-product-specs.cards-product-stats li {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 60px;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.cards-product.elora-resa .cards-product-specs.cards-product-stats span,
+.cards-product.elora-resa .cards-product-specs.cards-product-stats strong {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.cards-product.elora-resa .cards-product-card-body p {
+  order: 5;
+  margin: 0;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.cards-product.elora-resa .cards-product-card-actions {
+  order: 6;
+  justify-content: center;
+  margin-top: 0;
+  padding-top: 20px;
+  padding-bottom: 4px;
+}
+
+.cards-product.elora-resa .cards-product-card-actions a:any-link {
+  margin: 0;
+  line-height: 20px;
+}
+
+main > .section.elora-resa-dealers {
+  margin: 0;
+  padding: 60px 24px;
+}
+
+.elora-resa-dealers .dealer-search-hint,
+.elora-resa-dealers .dealer-search label {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
+.hero-banner.hero-banner-photo.series.elora-resa p {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 24px 96px 0;
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
+.hero-banner.elora-resa p small {
+  font-size: 14.7px;
+  font-weight: 200;
+  line-height: 14.7px;
+}
+
+@media (width >= 900px) {
+  .section-nav.model.elora-resa .section-nav-action a.section-nav-link:any-link {
+    padding-block: 5px;
+  }
+
+  .hero-banner.hero-banner-photo.series.elora-resa {
+    padding-top: 208px;
+  }
+
+  .hero-banner.elora-resa > div:first-child picture:first-child {
+    display: block;
+  }
+
+  .hero-banner.elora-resa > div:first-child picture:last-child {
+    display: none;
+  }
+
+  .hero-banner.hero-banner-photo.series.elora-resa > div:nth-child(2) {
+    position: relative;
+    left: -10px;
+  }
+
+  .hero-banner.hero-banner-photo.series.elora-resa h1 {
+    padding-inline: 95.2px;
+  }
+
+  .columns-intro.elora-resa {
+    padding: 0 40px 40px;
+  }
+
+  .columns-intro.elora-resa .columns-intro-row {
+    padding: 90px 20px 40px;
+    gap: 30px;
+  }
+
+  .columns-intro.elora-resa .columns-intro-tagline,
+  .columns-intro.elora-resa .columns-intro-body {
+    flex: 1 1 0;
+    margin-right: 40px;
+  }
+
+  .elora-resa-gallery .photo-mosaic.gallery .photo-mosaic-list {
+    grid-template-columns: repeat(3, 33vw);
+  }
+
+  .elora-resa-gallery .default-content-wrapper h2 {
+    padding-left: 0;
+  }
+
+  main > .section.elora-resa-gallery {
+    padding-top: 60px;
+  }
+
+  main > .section.elora-resa-features {
+    padding-top: 60px;
+  }
+
+  .elora-resa-features .default-content-wrapper h2 {
+    padding-left: 60px;
+  }
+
+  .elora-resa-features .default-content-wrapper h2,
+  .elora-resa-dealers .default-content-wrapper h3 {
+    font-size: 40px;
+    line-height: 40px;
+  }
+
+  .carousel-feature.elora-resa .carousel-feature-slide {
+    flex-basis: calc(100vw / 3 - 12px);
+  }
+
+  .carousel-feature.elora-resa .carousel-feature-slide-image {
+    width: calc(30vw + 10px);
+  }
+
+  .carousel-feature.elora-resa .carousel-feature-slide-content {
+    width: 30vw;
+  }
+
+  .carousel-feature.elora-resa .carousel-feature-slide-content h3 {
+    margin-left: 50px;
+  }
+
+  .carousel-feature.elora-resa .carousel-feature-slide-content p {
+    margin-left: 30px;
+    padding: 20px;
+  }
+
+  main > .section.elora-resa-floorplans > .cards-product-wrapper {
+    max-width: 798px;
+    margin-top: 120px;
+    padding: 0 20px;
+  }
+
+  .cards-product.elora-resa .cards-product-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+
+  .cards-product.elora-resa .cards-product-card-actions {
+    padding-top: 80px;
+    padding-bottom: 0;
+  }
+}
