@@ -36,7 +36,7 @@ export default function decorate(block) {
   const colors = [...block.children].map(parseRow).filter(Boolean);
   const stage = document.createElement('div');
   stage.className = 'color-selector-stage';
-  const label = document.createElement('p');
+  const label = document.createElement(block.classList.contains('heading') ? 'h4' : 'p');
   label.className = 'color-selector-name';
   label.setAttribute('aria-live', 'polite');
 

@@ -1,0 +1,407 @@
+main > .section.revel-model-hero {
+  margin-top: calc(-1 * var(--header-height));
+}
+
+main > .section:has(.revel-model) {
+  letter-spacing: normal;
+}
+
+.hero-banner.hero-banner-photo.series.revel-model {
+  height: 550px;
+  padding: 139px 20px 0;
+  text-align: left;
+}
+
+.hero-banner.hero-banner-photo.series.revel-model::after {
+  background: transparent;
+}
+
+.hero-banner.hero-banner-photo.series.revel-model > div {
+  width: 75%;
+  max-width: 472.5px;
+}
+
+.hero-banner.hero-banner-photo.series.revel-model h1 {
+  margin: 0;
+  line-height: 35px;
+}
+
+.section-nav.model.revel-model a.section-nav-link:any-link {
+  min-height: 34px;
+}
+
+.section-nav.model.revel-model .section-nav-action a.section-nav-link:any-link {
+  padding-block: 5px;
+}
+
+main > .section.revel-model-nav {
+  border-bottom: 1px solid #eee;
+}
+
+main > .section:is(.revel-model-intro, .revel-model-colors) {
+  margin: 0;
+  padding: 0;
+}
+
+main > .section.revel-model-intro > .columns-intro-wrapper {
+  max-width: none;
+  padding: 0 20px;
+}
+
+.columns-intro.revel-model {
+  padding: 0 20px 40px;
+}
+
+.columns-intro.revel-model .columns-intro-row {
+  box-sizing: border-box;
+  max-width: 1120px;
+  margin: auto;
+  padding: 100px 40px 40px;
+  text-align: left;
+}
+
+.revel-model-dealers .default-content-wrapper h3 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 32px;
+}
+
+.revel-model-dealers .default-content-wrapper p {
+  margin: 10px 0 20px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.columns-intro.revel-model .columns-intro-tagline p {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.columns-intro.revel-model .columns-intro-body p {
+  font-size: 16px;
+  line-height: 30px;
+}
+
+.columns-intro.revel-model .columns-intro-body p.revel-model-intro-spacer {
+  margin-bottom: 5px;
+  font-size: 20px;
+}
+
+.color-selector.revel-model {
+  border-radius: 0;
+}
+
+.color-selector.revel-model .color-selector-view img {
+  object-fit: contain;
+}
+
+.media-tabs.revel-model .media-tabs-tab {
+  border: 0;
+}
+
+.revel-model-gallery .default-content-wrapper h2 {
+  padding-left: 20px;
+}
+
+main > .section.revel-model-gallery {
+  padding-top: 80px;
+}
+
+.revel-model-gallery .embed-media,
+.revel-model-gallery .embed-media-placeholder {
+  margin: 0;
+}
+
+main > .section.revel-model-features {
+  margin: 0;
+  padding: 80px 0 40px;
+}
+
+.revel-model-features .default-content-wrapper h2 {
+  margin-bottom: 30px;
+  padding-left: 5px;
+  font-size: 32px;
+  line-height: 32px;
+}
+
+main > .section.revel-model-features > .carousel-feature-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.revel-model-features .default-content-wrapper {
+  max-width: none;
+  padding: 0 20px;
+}
+
+.carousel-feature.revel-model {
+  padding: 20px 16px;
+}
+
+.carousel-feature.revel-model .carousel-feature-slides {
+  width: calc(100% + 6px);
+  gap: 0;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide {
+  box-sizing: border-box;
+  flex-basis: calc(100vw - 26px);
+  padding: 0 10px 0 16px;
+  margin-bottom: 0;
+  overflow: clip;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide-image {
+  box-sizing: border-box;
+  width: 95vw;
+  padding-left: 10px;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide-content {
+  padding: 0;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide-content h3 {
+  margin-left: 25px;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide-content p {
+  margin: 0 0 3.5px;
+  padding: 25px;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0.25px;
+}
+
+.carousel-feature.revel-model .carousel-feature-slide-content sup {
+  position: relative;
+  top: -7.35px;
+  font-size: 14.7px;
+  line-height: 14.7px;
+  vertical-align: baseline;
+}
+
+.carousel-feature.revel-model .revel-model-feature-gap {
+  display: block;
+  height: 1em;
+}
+
+.carousel-feature.revel-model .carousel-feature-navigation {
+  top: calc(17.1875px + 26.7188vw);
+}
+
+main > .section.revel-model-floorplans {
+  margin: 0;
+  padding: 80px 0;
+  background-color: #f1f2f2;
+}
+
+main > .section.revel-model-floorplans > .default-content-wrapper {
+  max-width: none;
+  padding: 0 80px;
+}
+
+.revel-model-floorplans .default-content-wrapper h2 {
+  margin: 0;
+}
+
+main > .section.revel-model-floorplans > .cards-product-wrapper {
+  max-width: none;
+  margin-top: 140px;
+  padding: 0;
+}
+
+.cards-product.revel-model .cards-product-list {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 80px;
+}
+
+.cards-product.revel-model .cards-product-list > li.cards-product-card-floorplan {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.cards-product.revel-model .cards-product-card-header {
+  order: 1;
+  justify-content: start;
+  min-height: 0;
+  margin-bottom: 20px;
+}
+
+.cards-product.revel-model .cards-product-card-header :is(h2, h3, h4) {
+  font-size: 26px;
+  font-weight: 300;
+  line-height: 26px;
+}
+
+.cards-product.revel-model .cards-product-card-body {
+  display: contents;
+  padding: 0;
+}
+
+.cards-product.revel-model .cards-product-card-image {
+  order: 3;
+  min-height: 240px;
+  margin-bottom: 20px;
+  background: transparent;
+}
+
+.cards-product.revel-model .cards-product-list > li.cards-product-card-floorplan .cards-product-card-image img {
+  width: 100%;
+  height: 240px;
+  max-height: none;
+  object-fit: contain;
+}
+
+.cards-product.revel-model .cards-product-card-image a,
+.cards-product.revel-model .cards-product-card-image p {
+  display: block;
+  margin: 0;
+  line-height: 0;
+}
+
+.cards-product.revel-model .cards-product-specs.cards-product-stats {
+  order: 4;
+  justify-content: space-between;
+  gap: 0;
+  margin: 0;
+  padding: 20px;
+}
+
+.cards-product.revel-model .cards-product-specs.cards-product-stats li {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 60px;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.cards-product.revel-model .cards-product-card-body p {
+  order: 5;
+  margin: 0;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.cards-product.revel-model .cards-product-card-body > p:first-child {
+  order: 2;
+  margin: 0;
+}
+
+.cards-product.revel-model .cards-product-card-actions {
+  order: 6;
+  justify-content: center;
+  margin-top: 0;
+  padding-top: 20px;
+}
+
+.cards-product.revel-model .cards-product-card-actions a:any-link {
+  margin: 0;
+}
+
+main > .section.revel-model-dealers {
+  margin: 0;
+  padding-top: 70px;
+}
+
+.hero-banner.hero-banner-photo.series.revel-model p {
+  margin: 0;
+  padding: 24px 0;
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
+@media (width >= 900px) {
+  main > .section.revel-model-features {
+    padding-top: 60px;
+  }
+
+  .hero-banner.hero-banner-photo.series.revel-model {
+    padding-inline: max(30px, calc((100vw - 1280px) / 2 + 30px));
+  }
+
+  .columns-intro.revel-model {
+    padding: 0 40px 40px;
+  }
+
+  .columns-intro.revel-model .columns-intro-row {
+    padding: 90px 20px 40px;
+    gap: 30px;
+  }
+
+  .revel-model-features .default-content-wrapper h2 {
+    padding-left: 60px;
+  }
+
+  .columns-intro.revel-model .columns-intro-tagline,
+  .columns-intro.revel-model .columns-intro-body {
+    flex: 1 1 0;
+    margin-right: 40px;
+  }
+
+  .revel-model-gallery .photo-mosaic.gallery .photo-mosaic-list {
+    grid-template-columns: repeat(3, 33vw);
+  }
+
+  .revel-model-gallery .default-content-wrapper h2 {
+    padding-left: 0;
+  }
+
+  main > .section.revel-model-gallery {
+    padding-top: 60px;
+  }
+
+  .revel-model-features .default-content-wrapper h2,
+  .revel-model-dealers .default-content-wrapper h3 {
+    font-size: 40px;
+    line-height: 40px;
+  }
+
+  .carousel-feature.revel-model .carousel-feature-slide {
+    flex-basis: calc(100vw / 3 - 12px);
+  }
+
+  .carousel-feature.revel-model .carousel-feature-slide-image {
+    width: calc(30vw + 10px);
+  }
+
+  .carousel-feature.revel-model .carousel-feature-slide-content {
+    width: 30vw;
+  }
+
+  .carousel-feature.revel-model .carousel-feature-slide-content h3 {
+    margin-left: 50px;
+  }
+
+  .carousel-feature.revel-model .carousel-feature-slide-content p {
+    margin-left: 30px;
+    padding: 20px;
+  }
+
+  main > .section.revel-model-floorplans > .cards-product-wrapper {
+    max-width: 798px;
+    margin-top: 120px;
+    padding: 0 20px;
+  }
+
+  .cards-product.revel-model .cards-product-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+
+  .cards-product.revel-model .cards-product-card-actions {
+    padding-top: 80px;
+  }
+}

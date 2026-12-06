@@ -10,7 +10,10 @@ Single block table. Content: one row per colour: [swatch image] [colour name] [m
 
 ## Supported variations
 
-No variations.
+`heading` renders the selected colour name as an `h4`, for model pages whose
+source includes that heading in its document outline. Without the variation,
+the name remains a paragraph. Both retain the live announcement and swatch
+selection behavior.
 
 ## Universal Editor fields
 

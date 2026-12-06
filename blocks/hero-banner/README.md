@@ -86,6 +86,24 @@ media URLs instead of the original site's dynamic `GetImage.ashx` endpoint,
 whose image import failed on ARKA. On desktop the opening hero extends behind
 the opaque header, matching the source; on mobile it starts below the header.
 
+## Individual Revel model layout
+
+`revel-model.css` applies only to the authored `revel-model` block options and
+`revel-model-*` section styles on `/models/revel-series/revel`. It preserves
+the source hero, two-column introduction, colour band, gallery, feature
+carousel and two floorplan cards without changing the Revel Series page.
+The colour block uses the opt-in `heading` variation to retain the source
+selected-colour heading. Source disclaimer breaks and superscript line boxes
+are preserved in the feature copy.
+
+The model navigation targets `#overview`, `#gallery`, `#key-features` and
+`#floorplans`; inventory is filtered with `/inventory?model=Revel`.
+Download Brochure hands off to the original model page's brochure request,
+not an undocumented PDF bypass. Preserve the fresh quote destination or
+embedded Forms markup and the dealer model `15B`; this layout does not
+implement or submit quote forms. Authoring changes must be reconciled with
+fresh DA source, never uploaded from the optimized local preview fixture.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)

@@ -3,6 +3,7 @@
 @import url("./rhapsody.css");
 @import url("./revel.css");
 @import url("./factory-service.css");
+@import url("./revel-model.css");
 
 .hero-banner-container .hero-banner-wrapper {
   max-width: unset;
