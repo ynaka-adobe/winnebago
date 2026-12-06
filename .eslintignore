@@ -1,3 +1,10 @@
 helix-importer-ui
 # Adobe's distributed, minified Target SDK is not maintained source.
 deps/at/vendor-at.js
+# Pinned Adobe Forms runtime and editor dependencies are vendor-maintained.
+blocks/form/rules/formula/*
+blocks/form/rules/model/*
+blocks/form/rules/functions.js
+scripts/editor-support.js
+scripts/editor-support-rte.js
+scripts/dompurify.min.js

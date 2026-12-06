@@ -29,6 +29,21 @@
           "...": "./blocks/*.json#/definitions"
         }
       ]
+    },
+    {
+      "title": "Adaptive Form Components",
+      "id": "adaptive-forms",
+      "components": [
+        {
+          "...": "../../blocks/form/_form.json#/definitions"
+        },
+        {
+          "...": "../../blocks/form/components/range/_range.json#/definitions"
+        },
+        {
+          "...": "../../blocks/embed-adaptive-form/_embed-adaptive-form.json#/definitions"
+        }
+      ]
     }
   ]
 }

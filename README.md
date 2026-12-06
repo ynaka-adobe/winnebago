@@ -6,6 +6,36 @@ This project provides a foundation for starting an AEM Edge Delivery Services pr
 
 This specific repo has been _slightly_ modified to be compatible with DA's live preview.
 
+## AEM Forms Universal Editor
+
+The licensed Adaptive Forms runtime and editor support are selectively vendored
+from `adobe-rnd/aem-boilerplate-forms` revision
+`2e68e4c2d39082d594dbeba4177d049fbe98ebd9`, following the same-author Hitachi
+integration. The Adaptive Forms block requires an AEM Forms Edge Delivery
+Services enterprise license; see `blocks/form/LICENSE`. The existing DA root
+mountpoint is unchanged.
+
+The repository-served `paths.json` uses the legacy flat mapping format, exposing
+only `/content/forms/af/` under `/forms/`. The form's AEM Edge Delivery
+configuration must select this repository, the `main` branch, this mapping URL,
+and `auxiliaryScripts: module:scripts/editor-support.js`. Do not replace the DA
+mountpoint or substitute the Configuration Service's nested `paths` format.
+
+Form components are merged from their source JSON files with `npm run build:json`,
+preserving the existing DA component models and filters. The runtime supports
+both document-based sheet forms and Adaptive Forms definitions. Existing
+two-link sheet forms retain their direct submit endpoint and `{ data: ... }`
+payload without the submission-service identifier. Their confirmation settings
+still require verification.
+
+Confirm each actual `/content/forms/af/<name>` resource in AEM before adding a
+form-specific mapping. Names with repeated hyphens can require an explicit
+mapping to a normalized `/forms/<name>` URL, placed after the folder mapping.
+A mapping HTTP 200 does not verify the editor, form rendering, or submission.
+Validate the authenticated UE canvas and save/preview flow, then the configured
+submit action independently. Deploying this code does not publish an AEM form,
+change its business submission settings, or publish a DA embed.
+
 ## Demo privacy and analytics
 
 The demo uses a first-party Privacy Settings drawer, not the production
