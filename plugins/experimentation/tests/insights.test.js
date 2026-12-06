@@ -7,10 +7,37 @@ const root = path.resolve(__dirname, '../../..');
 const origin = 'https://winnebago.xsc.demo.adobe.com';
 
 test.beforeEach(async ({ page }) => {
+  let bootstrap = false;
   await page.route('**/site/**', async (route) => {
     const filename = new URL(route.request().url()).pathname.slice('/site/'.length);
+    const bootstrapMocks = {
+      'scripts/aem.js': `
+        const noop = () => {};
+        export const buildBlock = noop, loadHeader = noop, loadFooter = noop,
+          decorateButtons = noop, decorateIcons = noop, decorateBlocks = noop,
+          decorateTemplateAndTheme = noop, waitForFirstImage = noop,
+          readBlockConfig = () => ({}), toClassName = value => value,
+          toCamelCase = value => value, getMetadata = () => '', sampleRUM = noop;
+        sampleRUM.enhance = noop;
+        export async function loadSection(section) { section.style.display = ''; }
+        export async function loadSections(main) {
+          main.querySelectorAll('.section').forEach(section => { section.style.display = ''; });
+        }
+        export function loadCSS(href) {
+          return new Promise(resolve => {
+            const link = document.createElement('link');
+            link.rel = 'stylesheet'; link.href = href; link.onload = resolve;
+            document.head.append(link);
+          });
+        }`,
+      'scripts/target.js': 'export const isUePreviewHost = () => false, loadTarget = async () => {}, applyTargetHeroMboxIfConfigured = async () => {};',
+      'scripts/experimentation.js': 'export const runExperimentation = async () => {}, showExperimentationOverlay = () => {};',
+      'ue/scripts/ue-utils.js': 'export const moveInstrumentation = () => {};',
+      'tools/sidekick/aem-genai-variations.js': '',
+    };
     await route.fulfill({
-      body: await readFile(path.join(root, filename)),
+      body: bootstrap && Object.hasOwn(bootstrapMocks, filename)
+        ? bootstrapMocks[filename] : await readFile(path.join(root, filename)),
       contentType: filename.endsWith('.js') ? 'text/javascript' : 'text/css',
     });
   });
@@ -24,10 +51,12 @@ test.beforeEach(async ({ page }) => {
     (url) => url.pathname === '/insights-fixture'
     || /^\/(owners|discover)(\/|$)/.test(url.pathname)
     || ['/owners-club', '/discoveries', '/models/owners', '/models', '/inventory'].includes(url.pathname),
-    (route) => route.fulfill({
-      contentType: 'text/html',
-      status: route.request().url().includes('/missing') ? 404 : 200,
-      body: `<head>${persona}<link rel="canonical" href="${origin}${new URL(route.request().url()).pathname}"></head>
+    (route) => {
+      bootstrap ||= new URL(route.request().url()).searchParams.has('bootstrap');
+      return route.fulfill({
+        contentType: 'text/html',
+        status: route.request().url().includes('/missing') ? 404 : 200,
+        body: `<head>${persona}<link rel="canonical" href="${origin}${new URL(route.request().url()).pathname}"></head>
       <header><a href="/models?email=private@example.invalid#secret">Private label</a>
         <a href="/models" role="button" onclick="event.preventDefault()">Products</a>
         <div class="nav-menu-item"><a class="nav-menu-link" href="/shopping-tools">Shopping Tools</a>
@@ -48,13 +77,14 @@ test.beforeEach(async ({ page }) => {
       </main><footer></footer><aem-sidekick></aem-sidekick>
       <script type="module">
         window.hlx = { codeBasePath: '/site' };
-        await import('/site/scripts/delayed.js');
+        await import('/site/scripts/${bootstrap ? 'scripts' : 'delayed'}.js');
         await import('/site/scripts/sidekick.js');
         const { notifyPersonaChange } = await import('/site/scripts/persona-profile.js');
         window.testPersonaNotify = notifyPersonaChange;
         window.ready = true;
       </script>`,
-    }),
+      });
+    },
   );
 });
 
@@ -79,6 +109,10 @@ async function snapshot(page) {
   })()`);
 }
 
+async function observing(page) {
+  await page.waitForFunction(() => window.winnebagoInsightsActive === true);
+}
+
 test('off means no debug modules, diagnostics, profile request, or Google loader', async ({ page }) => {
   const requests = [];
   page.on('request', (request) => requests.push(request.url()));
@@ -93,7 +127,7 @@ test('explicit opening does not grant either consent or sample browser/location'
   const requests = [];
   page.on('request', (request) => requests.push(request.url()));
   await open(page);
-  await expect(page.getByRole('button', { name: 'Start local session' })).toBeDisabled();
+  await expect(page.getByRole('button', { name: 'Stop and clear session' })).toBeDisabled();
   await expect(page.getByRole('button', { name: 'Show coarse CDN location' })).toBeDisabled();
   await expect(page.locator('#winnebago-insights')).toContainText('Not sampled');
   expect(requests.some((url) => /visitor-profile|googletagmanager/.test(url))).toBe(false);
@@ -102,7 +136,7 @@ test('explicit opening does not grant either consent or sample browser/location'
 
 test('local observations use safe bounded output and never become GA events', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await expect.poll(async () => (await snapshot(page)).components.length).toBeGreaterThan(0);
   await page.evaluate(() => {
     const link = document.querySelector('main a');
@@ -124,7 +158,7 @@ test('local observations use safe bounded output and never become GA events', as
 
 test('close/reopen and navigation keep consented tab activation; counters reset per document', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.getByRole('button', { name: 'Close Insights booklet' }).click();
   await expect(page.getByRole('button', { name: 'Open Insights booklet' })).toBeVisible();
   await page.getByRole('button', { name: 'Open Insights booklet' }).press('Enter');
@@ -151,10 +185,95 @@ async function holdLinks(page) {
   });
 }
 
+[1440, 390].forEach((width) => {
+  test(`production bootstrap captures immediate trusted navigation and reload at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await open(page, '?insights=1&bootstrap=1', { functional: true, analytics: false });
+    await expect(page.locator('body')).toHaveClass(/appear/);
+    expect(await page.evaluate(() => window.winnebagoInsightsActive)).toBe(true);
+    await page.getByRole('button', { name: 'Close Insights booklet' }).click();
+    await page.locator('main a').first().click({ noWaitAfter: true });
+    await page.waitForURL('**/inventory?phone=5555555555#secret');
+    await expect(page.locator('body')).toHaveClass(/appear/);
+    expect(await page.evaluate(() => window.winnebagoInsightsActive)).toBe(true);
+    await expect(page.locator('#winnebago-insights')).toBeHidden();
+    await page.locator('header a').first().press('Enter', { noWaitAfter: true });
+    await page.waitForURL('**/models?email=private@example.invalid#secret');
+    await expect(page.locator('body')).toHaveClass(/appear/);
+    expect(await page.evaluate(() => window.winnebagoInsightsActive)).toBe(true);
+    await page.locator('main a').first().click({ noWaitAfter: true });
+    await page.waitForURL('**/inventory?phone=5555555555#secret');
+    await expect(page.locator('body')).toHaveClass(/appear/);
+    const entries = (await snapshot(page)).journey;
+    expect(entries).toHaveLength(3);
+    expect(JSON.stringify(entries)).not.toMatch(/private|secret|phone=|email=/);
+    await page.reload();
+    await expect(page.locator('body')).toHaveClass(/appear/);
+    expect((await snapshot(page)).journey).toEqual(entries);
+    await page.getByRole('button', { name: 'Open Insights booklet' }).click();
+    await expect(page.locator('.insights-journey time')).toHaveCount(3);
+    expect((await snapshot(page)).clicks).toBe(0);
+    expect(await page.evaluate(() => window.dataLayer || [])).toEqual([]);
+  });
+});
+
+test('explicit Stop survives production navigation/reload until an intentional Resume', async ({ page }) => {
+  await open(page, '?insights=1&bootstrap=1', { functional: true, analytics: false });
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  await holdLinks(page);
+  await page.locator('main a').first().click();
+  expect((await snapshot(page)).journey).toHaveLength(1);
+  await page.getByRole('button', { name: 'Stop and clear session' }).click();
+  await page.goto(`${origin}/owners`);
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  expect(await page.evaluate(() => window.winnebagoInsightsActive)).toBe(false);
+  await page.locator('main a').first().click({ noWaitAfter: true });
+  await page.waitForURL('**/inventory?phone=5555555555#secret');
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  await page.reload();
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  expect((await snapshot(page)).active).toBe(false);
+  expect((await snapshot(page)).journey).toEqual([]);
+  expect(await page.evaluate(() => sessionStorage.getItem('winnebago-insights-journey'))).toBeNull();
+  await page.getByRole('button', { name: 'Resume local session' }).click();
+  await holdLinks(page);
+  await page.locator('main a').first().click();
+  expect((await snapshot(page)).journey).toHaveLength(1);
+});
+
+test('production scope excludes unrelated Functional-enabled visits and clears disable before fast navigation', async ({ page }) => {
+  const requests = [];
+  page.on('request', (request) => requests.push(request.url()));
+  await open(page, '?bootstrap=1', { functional: true, analytics: false });
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  await page.locator('main a').first().click({ noWaitAfter: true });
+  await page.waitForURL('**/inventory?phone=5555555555#secret');
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  expect(requests.some((url) => /scripts\/insights/.test(url))).toBe(false);
+  expect(await page.evaluate(() => window.winnebagoInsightsActive === true)).toBe(false);
+  await page.goto(`${origin}/owners?insights=1`);
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  await page.getByRole('button', { name: 'Close Insights booklet' }).click();
+  await page.locator('main a').first().click({ noWaitAfter: true });
+  await page.waitForURL('**/inventory?phone=5555555555#secret');
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  expect((await snapshot(page)).journey).toHaveLength(1);
+  await page.goto(`${origin}/owners?insights=0`);
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  await expect(page.locator('#winnebago-insights')).toHaveCount(0);
+  await page.locator('main a').first().click({ noWaitAfter: true });
+  await page.waitForURL('**/inventory?phone=5555555555#secret');
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  await expect(page.locator('#winnebago-insights')).toHaveCount(0);
+  expect(await page.evaluate(() => [
+    'winnebago-insights', 'winnebago-insights-observing', 'winnebago-insights-journey',
+  ].map((key) => sessionStorage.getItem(key)))).toEqual([null, null, null]);
+});
+
 test('Session journey survives real navigation, keyboard activation, reload and history', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
   await page.goto(`${origin}/owners?insights=1`);
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.getByRole('button', { name: 'Close Insights booklet' }).click();
   await page.locator('main a').first().click();
   await page.waitForURL('**/inventory?phone=5555555555#secret');
@@ -194,7 +313,7 @@ test('Session journey survives real navigation, keyboard activation, reload and 
 test('journey is bounded and safe; Clear erases it synchronously without stopping observation', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: true });
   await page.waitForFunction(() => window.gaTestLoads === 1);
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await holdLinks(page);
   await page.evaluate(() => {
     window.history.replaceState({}, '', '/owners/private-name?email=private@example.invalid');
@@ -229,7 +348,7 @@ test('journey is bounded and safe; Clear erases it synchronously without stoppin
 
 test('Functional withdrawal clears the journey even when the next page has no Insights module', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await holdLinks(page);
   await page.locator('main a').first().click();
   await page.locator('#winnebago-insights [data-site-preferences]').click();
@@ -247,17 +366,53 @@ test('Functional withdrawal clears the journey even when the next page has no In
   expect(await page.evaluate(() => sessionStorage.getItem('winnebago-insights-journey'))).toBeNull();
 });
 
-test('opening without Start cannot collect or restore a journey', async ({ page }) => {
+test('Functional withdrawal while booklet styles load cannot display or resume an old journey', async ({ page }) => {
+  let pending;
+  await page.route('**/site/styles/insights.css', (route) => { pending = route; });
+  await page.addInitScript(() => {
+    sessionStorage.setItem('winnebago-insights', 'open');
+    sessionStorage.setItem('winnebago-insights-observing', 'yes');
+    sessionStorage.setItem('winnebago-insights-journey', JSON.stringify({
+      version: 1,
+      entries: [{
+        source: '/owners', label: 'Owners', destination: '/inventory', time: Date.now(),
+      }],
+    }));
+  });
   await open(page, '?insights=1', { functional: true, analytics: false });
+  await expect.poll(() => Boolean(pending)).toBe(true);
+  await page.locator('[data-site-preferences]').first().click();
+  await page.locator('.site-preferences-panel:not([hidden])')
+    .getByRole('switch', { name: 'Functional', exact: true }).uncheck();
+  await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
+  await pending.fulfill({
+    contentType: 'text/css', body: await readFile(path.join(root, 'styles/insights.css')),
+  });
+  await expect(page.locator('#winnebago-insights')).toBeVisible();
+  expect((await snapshot(page)).active).toBe(false);
+  expect((await snapshot(page)).journey).toEqual([]);
+  await expect(page.locator('.insights-journey time')).toHaveCount(0);
+});
+
+test('Functional enabling starts an activated session automatically, but Functional off records nothing', async ({ page }) => {
+  await open(page);
   await holdLinks(page);
   await page.locator('main a').first().click();
   expect((await snapshot(page)).journey).toEqual([]);
   expect(await page.evaluate(() => sessionStorage.getItem('winnebago-insights-journey'))).toBeNull();
+  await page.locator('#winnebago-insights [data-site-preferences]').click();
+  await page.locator('.site-preferences-panel:not([hidden])')
+    .getByRole('switch', { name: 'Functional', exact: true }).check();
+  await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
+  await observing(page);
+  await page.locator('main a').first().click();
+  expect((await snapshot(page)).journey).toHaveLength(1);
+  expect(await page.evaluate(() => window.dataLayer || [])).toEqual([]);
 });
 
 test('menu controls and form links are excluded; approved public link labels are retained', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await holdLinks(page);
   await page.getByRole('button', { name: 'Products', exact: true }).click();
   await page.locator('form a').click();
@@ -288,9 +443,9 @@ test('menu controls and form links are excluded; approved public link labels are
   });
 });
 
-test('write failure removes old tab continuation and keeps only an explicitly started local journey', async ({ page }) => {
+test('write failure removes old tab continuation and keeps only the activated local journey', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await holdLinks(page);
   await page.locator('main a').first().click();
   await page.evaluate(() => {
@@ -310,16 +465,16 @@ test('write failure removes old tab continuation and keeps only an explicitly st
   await expect(page.locator('#winnebago-insights')).toHaveCount(0);
 });
 
-test('a failed Start persistence cannot later write an orphaned journey after storage recovers', async ({ page }) => {
-  await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.evaluate(() => {
+test('failed automatic activation persistence cannot later write an orphaned journey', async ({ page }) => {
+  await page.addInitScript(() => {
     const original = Storage.prototype.setItem;
     Storage.prototype.setItem = function setItem(key, value) {
       if (key === 'winnebago-insights-observing') throw new DOMException('Full', 'QuotaExceededError');
       return original.call(this, key, value);
     };
   });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await open(page, '?insights=1', { functional: true, analytics: false });
+  await observing(page);
   await holdLinks(page);
   await page.locator('main a').first().click();
   expect((await snapshot(page)).journey).toHaveLength(1);
@@ -331,7 +486,7 @@ test('a failed Start persistence cannot later write an orphaned journey after st
 
 test('cached-page restore reads the latest tab journey and consent instead of reviving stale data', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await holdLinks(page);
   await page.locator('main a').first().click();
   const latest = await page.evaluate(() => {
@@ -369,7 +524,7 @@ test('profile is explicit, coarse, and erased on close or withdrawal', async ({ 
     });
   });
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   expect(requests).toBe(0);
   await page.getByRole('button', { name: 'Show coarse CDN location' }).click();
   await expect(page.locator('#winnebago-insights')).toContainText('Chicago');
@@ -389,7 +544,7 @@ test('profile is explicit, coarse, and erased on close or withdrawal', async ({ 
 
 test('Google queue is observed accurately without reloading SDK or adding interaction events', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.locator('#winnebago-insights [data-site-preferences]').click();
   await page.locator('.site-preferences-panel:not([hidden])').getByRole('switch', { name: 'Analytics', exact: true }).check();
   await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
@@ -398,7 +553,7 @@ test('Google queue is observed accurately without reloading SDK or adding intera
   await expect(page.locator('#winnebago-insights')).toContainText('report receipt');
   const before = await page.evaluate(() => window.dataLayer.length);
   await page.getByRole('button', { name: 'Stop and clear session' }).click();
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await page.getByRole('button', { name: 'Resume local session' }).click();
   expect(await page.evaluate(() => window.dataLayer.length)).toBe(before);
   expect(await page.evaluate(() => window.gaTestLoads)).toBe(1);
   expect(await page.evaluate(() => window.dataLayer.filter((entry) => entry[0] === 'event').length)).toBe(1);
@@ -433,13 +588,13 @@ test('Google queue is observed accurately without reloading SDK or adding intera
   });
 });
 
-test('new Functional choice and explicit Start persist activation across navigation', async ({ page }) => {
+test('new Functional choice automatically persists activation across navigation', async ({ page }) => {
   await open(page);
   await page.locator('#winnebago-insights [data-site-preferences]').click();
   await page.locator('.site-preferences-panel:not([hidden])')
     .getByRole('switch', { name: 'Functional', exact: true }).check();
   await page.getByRole('button', { name: 'Save Settings', exact: true }).click();
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.goto(`${origin}/insights-fixture`);
   await expect(page.locator('#winnebago-insights')).toBeVisible();
   await expect.poll(async () => (await snapshot(page)).active).toBe(true);
@@ -453,7 +608,7 @@ test('unavailable tab storage keeps an explicit session local to this document',
     });
   });
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await expect(page.locator('#winnebago-insights')).toContainText('Tab storage unavailable');
   expect((await snapshot(page)).active).toBe(true);
   await page.goto(`${origin}/insights-fixture`);
@@ -469,7 +624,7 @@ test('Sidekick activates lazily without granting consent; Escape restores focus'
     document.querySelector('aem-sidekick').dispatchEvent(new CustomEvent('custom:insights'));
   });
   await expect(page.locator('#winnebago-insights')).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Start local session' })).toBeDisabled();
+  await expect(page.getByRole('button', { name: 'Stop and clear session' })).toBeDisabled();
   await page.getByRole('button', { name: 'Close Insights booklet' }).press('Escape');
   await expect(page.locator('#winnebago-insights')).toBeHidden();
   await expect(page.locator('header a').first()).toBeFocused();
@@ -479,14 +634,14 @@ test('Sidekick activates lazily without granting consent; Escape restores focus'
 test('missing visibility API never invents component sightings', async ({ page }) => {
   await page.addInitScript(() => { window.IntersectionObserver = undefined; });
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await expect(page.locator('#winnebago-insights')).toContainText('IntersectionObserver unavailable');
   expect((await snapshot(page)).components).toEqual([]);
 });
 
 test('deeper link paths cannot retain names or identifiers', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.evaluate(() => {
     document.addEventListener('click', (event) => event.preventDefault(), { capture: true });
     const link = document.querySelector('main a');
@@ -501,7 +656,7 @@ test('closing during an explicit profile lookup discards late private fields', a
   let pending;
   await page.route('**/api/visitor-profile', (route) => { pending = route; });
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.getByRole('button', { name: 'Show coarse CDN location' }).click();
   await expect.poll(() => Boolean(pending)).toBe(true);
   await page.getByRole('button', { name: 'Close Insights booklet' }).click();
@@ -541,7 +696,7 @@ test('saved persona is eligible only with Functional and Analytics consent', asy
 test('withdrawal clears hidden buffers and regrant cannot retain a reset persona', async ({ page }) => {
   await open(page, '?insights=1&audience=owner', { functional: true, analytics: true });
   await page.waitForFunction(() => window.gaTestLoads === 1);
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.getByRole('button', { name: 'Close Insights booklet' }).click();
   await page.locator('[data-site-preferences]').first().click();
   await page.locator('.site-preferences-panel:not([hidden])')
@@ -583,6 +738,24 @@ async function navigateFixture(page, pathValue) {
   await page.goto(`${origin}${pathValue}`);
   await page.waitForFunction(() => window.ready && window.gaTestLoads === 1);
 }
+
+test('early consented bootstrap preserves one Google page view and existing classification events', async ({ page }) => {
+  await open(page, '?insights=1&bootstrap=1&audience=owner', { functional: true, analytics: true });
+  await expect(page.locator('body')).toHaveClass(/appear/);
+  await page.waitForFunction(() => window.gaTestLoads === 1);
+  expect(await queuedEvents(page)).toEqual(['page_view']);
+  await page.evaluate(() => {
+    document.querySelector('main a').target = '_blank';
+    document.addEventListener('click', (event) => event.preventDefault());
+  });
+  await page.locator('main a').first().click();
+  expect((await snapshot(page)).journey).toHaveLength(1);
+  expect(await classification(page)).toBe('upgrader');
+  await page.waitForFunction(() => performance.getEntriesByType('resource')
+    .some((entry) => entry.name.endsWith('/scripts/delayed.js')));
+  expect(await page.evaluate(() => window.gaTestLoads)).toBe(1);
+  expect(await queuedEvents(page)).toEqual(['page_view', 'demo_classification_change']);
+});
 
 test('latest successful section wins, persists in this tab, and does not change EDS persona', async ({ page }) => {
   await open(page, '?audience=shopper', { functional: false, analytics: true });
@@ -802,7 +975,7 @@ test('Google loader failure does not erase a consented section interest for the 
 
 test('GA observation metadata rejects inherited and non-string stage names', async ({ page }) => {
   await open(page, '?insights=1', { functional: true, analytics: false });
-  await page.getByRole('button', { name: 'Start local session' }).click();
+  await observing(page);
   await page.evaluate(() => {
     ['toString', '__proto__', ['page_view_queued']].forEach((stage) => {
       window.dispatchEvent(new CustomEvent('winnebago:analytics-observation', {
@@ -810,7 +983,7 @@ test('GA observation metadata rejects inherited and non-string stage names', asy
       }));
     });
   });
-  await expect(page.locator('#winnebago-insights')).toContainText('No GA activity observed since Start.');
+  await expect(page.locator('#winnebago-insights')).toContainText('No GA activity observed during local recording.');
   await expect(page.locator('#winnebago-insights')).not.toContainText('private email');
 });
 

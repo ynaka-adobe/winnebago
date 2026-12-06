@@ -22,6 +22,7 @@ export default function createSession(force = false) {
   const explicit = flags.length === 1 && flags[0] === '1';
   let stored;
   let started = false;
+  let paused = false;
   let unavailable = false;
   let journey = [];
   function storageFailure() {
@@ -64,16 +65,17 @@ export default function createSession(force = false) {
   if (getSitePreferences().functional) {
     try {
       stored = sessionStorage.getItem(SESSION_KEY);
-      started = sessionStorage.getItem(STARTED_KEY) === 'yes';
+      paused = sessionStorage.getItem(STARTED_KEY) === 'no';
     } catch { storageFailure(); }
   }
   const active = force || explicit || (!flags.length && ['open', 'closed'].includes(stored));
-  started = active && started;
+  started = active && getSitePreferences().functional && !paused;
   restoreJourney();
   return {
     active,
     open: force || explicit || stored === 'open',
     get started() { return started; },
+    get paused() { return paused; },
     get unavailable() { return unavailable; },
     journey: () => journey.map((entry) => ({ ...entry })),
     clearJourney,
@@ -95,8 +97,8 @@ export default function createSession(force = false) {
       }
       try {
         stored = sessionStorage.getItem(SESSION_KEY);
-        started = ['open', 'closed'].includes(stored)
-          && sessionStorage.getItem(STARTED_KEY) === 'yes';
+        paused = sessionStorage.getItem(STARTED_KEY) === 'no';
+        started = ['open', 'closed'].includes(stored) && !paused;
       } catch {
         storageFailure();
         started = false;
@@ -117,15 +119,19 @@ export default function createSession(force = false) {
     setStarted(value) {
       if (value && !getSitePreferences().functional) return;
       started = value;
+      paused = !value;
       if (!value) clearJourney();
-      if (value && unavailable) return;
+      if (unavailable) return;
       try {
         if (value) sessionStorage.setItem(STARTED_KEY, 'yes');
-        else sessionStorage.removeItem(STARTED_KEY);
+        else if (getSitePreferences().functional && ['open', 'closed'].includes(stored)) {
+          sessionStorage.setItem(STARTED_KEY, 'no');
+        } else sessionStorage.removeItem(STARTED_KEY);
       } catch { storageFailure(); }
     },
     clear() {
       started = false;
+      paused = false;
       stored = null;
       clearJourney();
       try {

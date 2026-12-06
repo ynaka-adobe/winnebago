@@ -81,7 +81,7 @@ async function buildInsights(force) {
   const privacy = element('button', 'Privacy Settings');
   privacy.type = 'button';
   privacy.setAttribute('data-site-preferences', '');
-  const start = element('button', 'Start local session', 'insights-start');
+  const start = element('button', 'Stop and clear session', 'insights-start');
   start.type = 'button';
   const actions = element('div', undefined, 'insights-actions');
   actions.append(start, privacy);
@@ -102,13 +102,13 @@ async function buildInsights(force) {
   const locationFields = element('dl');
   const location = element('button', 'Show coarse CDN location');
   location.type = 'button';
-  visitor.append(element('p', 'Browser fields are sampled only after Start. Location requires a separate click; city/country only, never sent to GA.'), browser, locationStatus, locationFields, location);
+  visitor.append(element('p', 'Browser fields are sampled only while Functional-consented local recording is on. Location requires a separate click; city/country only, never sent to GA.'), browser, locationStatus, locationFields, location);
   const personalization = element('dl');
   section('Personalization', true).append(element('p', 'Demo audience choices, not authenticated identity or GA audience reporting.'), personalization);
   const components = element('ul');
   section('Components seen', true).append(element('p', 'Loaded blocks at least 10% visible. Local observations, not GA events.'), components);
   const links = element('ul');
-  section('Links clicked', true).append(element('p', 'Stable component labels only; no form text, addresses, or query strings.'), links);
+  section('Links clicked on this page', true).append(element('p', 'Per-document counts. Session journey below retains clicks across pages. Stable component labels only; no form text, addresses, or query strings.'), links);
   const activity = element('ol');
   section('Local activity').append(activity);
   const journey = element('dl');
@@ -134,7 +134,7 @@ async function buildInsights(force) {
   reporting.href = 'https://analytics.google.com/analytics/web/#/a418099022p566728539/realtime/overview';
   reporting.target = '_blank';
   reporting.rel = 'noopener noreferrer';
-  footer.append(element('p', 'Observed here, not Google reporting. Counters are per document; Session journey continues in this tab. Close hides the booklet; Stop clears the session.'), reporting);
+  footer.append(element('p', 'Observed here, not Google reporting. Counters are per document; Session journey continues in this tab. Close hides the booklet; Stop clears and pauses recording.'), reporting);
   panel.append(header, content, footer);
   const reopen = element('button', 'Insights', 'insights-reopen');
   reopen.type = 'button';
@@ -142,7 +142,9 @@ async function buildInsights(force) {
   reopen.setAttribute('aria-label', 'Open Insights booklet');
   document.body.append(panel, reopen);
   let consent = getSitePreferences();
+  if (!consent.functional) session.clear();
   let started = false;
+  window.winnebagoInsightsActive = false;
   let browserFields = [];
   let gaRecords = [];
   let profile;
@@ -209,11 +211,15 @@ async function buildInsights(force) {
     let analyticsBasis = 'Off / unavailable';
     if (consent.analyticsSource === 'default-policy') analyticsBasis = 'Default policy; not affirmative opt-in';
     else if (consent.analyticsSource === 'saved-choice') analyticsBasis = 'Saved choice';
-    status.textContent = started ? 'Local observations on. Booklet observations are not GA events.' : 'Local observations off. Allow Functional, then choose Start local session.';
+    status.textContent = started ? 'Local observations on. Booklet observations are not GA events.'
+      : 'Local observations off. Allow Functional to start automatically.';
+    if (!started && consent.functional) {
+      status.textContent = 'Local session stopped. Choose Resume local session to restart.';
+    }
     if (session.unavailable) status.textContent += ' Tab storage unavailable; this document only.';
-    start.textContent = started ? 'Stop and clear session' : 'Start local session';
+    start.textContent = started || !consent.functional ? 'Stop and clear session' : 'Resume local session';
     start.disabled = !started && !consent.functional;
-    rows(summary, [['Components', local.components.length], ['Clicks', local.clicks], ['Scroll', `${local.maximum}%`], ['GA queued here', gaRecords.filter((record) => record.stage === 'page_view_queued').length]]);
+    rows(summary, [['Components', local.components.length], ['Clicks on this page', local.clicks], ['Scroll', `${local.maximum}%`], ['GA queued here', gaRecords.filter((record) => record.stage === 'page_view_queued').length]]);
     rows(browser, started ? [...browserFields, ['Viewport', `${window.innerWidth} x ${window.innerHeight} CSS px`]] : [['Browser details', 'Not sampled']]);
     const audience = started ? resolveAudience(
       new URLSearchParams(window.location.search),
@@ -267,7 +273,7 @@ async function buildInsights(force) {
       item.append(details);
       return item;
     }));
-    if (!stream.children.length) stream.append(element('li', 'No GA activity observed since Start.'));
+    if (!stream.children.length) stream.append(element('li', 'No GA activity observed during local recording.'));
     location.disabled = !started || !consent.functional || Boolean(profileAbort);
     location.textContent = profile ? 'Hide coarse CDN location' : 'Show coarse CDN location';
     rows(locationFields, profile ? [['City (approximate)', profile.city], ['Country', profile.country], ['Source', 'CDN; not GPS']] : []);
@@ -286,8 +292,9 @@ async function buildInsights(force) {
     const next = getSitePreferences();
     const revoked = (consent.functional && !next.functional)
       || (consent.analytics && !next.analytics);
+    const enabled = !consent.functional && next.functional;
     consent = next;
-    if (revoked) { stop(); session.clear(); }
+    if (revoked) { stop(); session.clear(); } else if (enabled && !session.paused) begin();
     render();
   });
   window.addEventListener('winnebago:analytics-observation', (event) => {

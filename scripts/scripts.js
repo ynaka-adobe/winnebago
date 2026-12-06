@@ -24,6 +24,7 @@ import {
 import { describeGenericTextLinks } from './link-context.js';
 import { normalizeInventoryLinks } from './inventory-links.js';
 import { runExperimentation, showExperimentationOverlay } from './experimentation.js';
+import initSitePreferences, { getSitePreferences } from './site-preferences.js';
 
 export { moveInstrumentation } from '../ue/scripts/ue-utils.js';
 
@@ -224,7 +225,37 @@ async function loadSidekick() {
   });
 }
 
+async function resumeInsights() {
+  const flags = new URLSearchParams(window.location.search).getAll('insights');
+  let activate = flags.length === 1 && flags[0] === '1';
+  try {
+    if (flags.length === 1 && flags[0] === '0') {
+      ['winnebago-insights', 'winnebago-insights-observing', 'winnebago-insights-journey']
+        .forEach((key) => sessionStorage.removeItem(key));
+      return;
+    }
+    if (!getSitePreferences().functional) return;
+    if (!flags.length) {
+      activate = ['open', 'closed'].includes(sessionStorage.getItem('winnebago-insights'));
+    }
+  } catch {
+    // eslint-disable-next-line no-console
+    console.warn('Insights tab state is unavailable; activate with ?insights=1 or Sidekick.');
+  }
+  if (!activate || !getSitePreferences().functional) return;
+  try {
+    await initSitePreferences();
+    const { default: initialize } = await import('./insights.js');
+    await initialize();
+  } catch (error) {
+    // eslint-disable-next-line no-console
+    console.error('Insights could not resume before page navigation.', error);
+  }
+}
+
 async function loadPage() {
+  // Restore capture before decoration exposes links, not in the delayed phase.
+  await resumeInsights();
   await loadEager(document);
   await loadLazy(document);
   await loadTarget();
