@@ -125,6 +125,21 @@ request flow; it does not bypass that flow or implement a new local form.
 Reconcile fresh DA authoring before any approved publication; never upload
 the transport-derived local preview.
 
+## EKKO Series layout
+
+`ekko.css` is scoped to the `ekko` block option and `ekko-*` section styles
+on `/models/ekko`. Preserve the original hero and four feature photos,
+bold hero caption, alternating desktop rows and stacked mobile rows.
+Empty source headings and paragraphs are represented by CSS spacing.
+
+Keep the two model cards and their original `GroupID=GROUP274` links,
+the `ChooseYourEKKO` target, source floorplan-link accessible name and
+superscript winter-use disclaimer. Preserve the existing descriptive
+screen-reader context on View Details links. This series page does not
+add model-detail pages, a gallery, a dealer block or a form.
+Reconcile real DA authoring before approved publication; local fixtures
+move authored metadata to the document head and are never DA uploads.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)

@@ -1,0 +1,316 @@
+/* stylelint-disable no-descending-specificity -- These rules target separate, scoped sections. */
+main > .section.ekko-hero,
+main > .section.ekko-intro,
+main > .section.ekko-features,
+main > .section.ekko-models {
+  margin: 0;
+  letter-spacing: normal;
+}
+
+.hero-banner.hero-banner-photo.series.ekko {
+  height: 550px;
+  justify-content: center;
+  padding: 10px 30px 20px;
+}
+
+.hero-banner.hero-banner-photo.series.ekko::after {
+  background: transparent;
+}
+
+.hero-banner.ekko > div:first-child {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-banner.hero-banner-photo.series.ekko h1 {
+  max-width: 610px;
+  margin: 0;
+  font-size: 48px;
+  line-height: 1.15;
+}
+
+.hero-banner.hero-banner-photo.series.ekko p {
+  box-sizing: border-box;
+  max-width: 550px;
+  margin: 0;
+  padding: 10px 0 24px;
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.hero-banner.hero-banner-photo.series.ekko p strong {
+  display: inline;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font-weight: 700;
+}
+
+main > .section.ekko-intro {
+  padding: 92px 40px 60px;
+  text-align: center;
+}
+
+.ekko-intro > .default-content-wrapper {
+  max-width: 800px;
+  padding: 0;
+}
+
+.ekko-intro h3,
+.ekko-features > .default-content-wrapper h3 {
+  margin: 0 0 20px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 32px;
+}
+
+.ekko-intro .default-content-wrapper p {
+  margin: 0 0 24px;
+  padding: 0;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.ekko-intro .default-content-wrapper p.button-container {
+  display: block;
+  margin: 0;
+  padding-top: 50px;
+}
+
+main .ekko-intro a.button:any-link {
+  box-sizing: border-box;
+  display: inline-block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 42px;
+  padding: 14px 23.8px;
+  background-color: black;
+  color: white;
+  font-family: var(--display-font-family);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.section.ekko-features > .default-content-wrapper {
+  box-sizing: border-box;
+  max-width: 1280px;
+  padding: 0 10px;
+}
+
+.ekko-features > .default-content-wrapper h3 {
+  margin-bottom: 50px;
+}
+
+.section.ekko-features > .columns-media-wrapper {
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 1280px;
+}
+
+.columns-media.wide-image.ekko {
+  margin: 0;
+  padding: 20px 10px;
+}
+
+.columns-media.wide-image.ekko > div {
+  align-items: center;
+  padding: 0 40px;
+}
+
+.columns-media.wide-image.ekko > div > .columns-media-img-col {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.columns-media.wide-image.ekko .columns-media-img-col img {
+  height: auto;
+  aspect-ratio: 1472 / 769;
+  object-fit: fill;
+}
+
+.columns-media.wide-image.ekko.columns-media-reverse .columns-media-img-col img {
+  aspect-ratio: 1469 / 769;
+}
+
+.columns-media.wide-image.ekko > div > .columns-media-content-col {
+  width: 100%;
+}
+
+.columns-media.wide-image.ekko .columns-media-content-col h3 {
+  margin: 0 0 20px;
+  padding: 0;
+  color: var(--text-color);
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 20px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.columns-media.wide-image.ekko .columns-media-content-col p {
+  margin: 0 0 3.5px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+main > .section.ekko-models {
+  padding: 70px 10px 0;
+}
+
+.ekko-models > .default-content-wrapper,
+.ekko-models > .cards-product-wrapper {
+  max-width: 1240px;
+  padding: 0;
+}
+
+.ekko-models h2 {
+  margin: 0 0 60px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 32px;
+  scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+.ekko-models .ekko-anchor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.cards-product.ekko .cards-product-card-image {
+  border-radius: 0;
+}
+
+.cards-product.ekko .cards-product-card-body p {
+  margin-bottom: 5px;
+}
+
+.cards-product.ekko .cards-product-card-body p.cards-product-eyebrow {
+  margin: 0;
+  line-height: 24px;
+}
+
+.cards-product.ekko .cards-product-card-actions {
+  align-items: flex-start;
+  padding-top: 20px;
+}
+
+main .cards-product.ekko a.button:any-link {
+  width: calc(100% - 7px);
+}
+
+.cards-product.ekko .cards-product-card-actions p.button-container {
+  width: 100%;
+  margin: 0;
+}
+
+.ekko-models > .default-content-wrapper:last-child p {
+  margin: 40px 0 5px;
+  font-size: 20px;
+  line-height: 30px;
+  text-align: center;
+}
+
+.ekko-models > .default-content-wrapper:last-child sup {
+  font-size: 14.7px;
+  line-height: 14.7px;
+}
+
+@media (width >= 900px) {
+  .hero-banner.hero-banner-photo.series.ekko {
+    padding: 10px 120px 0;
+  }
+
+  .hero-banner.hero-banner-photo.series.ekko h1 {
+    font-size: 56px;
+  }
+
+  main > .section.ekko-intro {
+    padding-top: 100px;
+  }
+
+  .ekko-intro h3,
+  .ekko-features > .default-content-wrapper h3 {
+    font-size: 40px;
+    line-height: 40px;
+  }
+
+  .ekko-intro .default-content-wrapper p:not(.button-container) {
+    padding-inline: 120px;
+  }
+
+  main .ekko-intro a.button:any-link {
+    width: auto;
+  }
+
+  .section.ekko-features > .default-content-wrapper {
+    padding-inline: 20px;
+  }
+
+  .section.ekko-features > .columns-media-wrapper {
+    width: 100%;
+  }
+
+  .columns-media.wide-image.ekko {
+    margin-bottom: 64px;
+    padding: 20px;
+  }
+
+  .columns-media.wide-image.ekko > div {
+    padding: 0;
+  }
+
+  .columns-media.wide-image.ekko > div > .columns-media-img-col {
+    flex: 0 0 calc(70% + 13px);
+    margin: 0;
+    padding: 0 20px 40px;
+  }
+
+  .columns-media.wide-image.ekko .columns-media-img-col img,
+  .columns-media.wide-image.ekko.columns-media-reverse .columns-media-img-col img {
+    height: auto;
+    aspect-ratio: 841 / 471;
+  }
+
+  .columns-media.wide-image.ekko > div > .columns-media-content-col {
+    flex: 1;
+  }
+
+  .columns-media.wide-image.ekko .columns-media-content-col h3 {
+    font-size: 24px;
+    line-height: 24px;
+  }
+
+  .columns-media.wide-image.ekko .columns-media-content-col p {
+    margin: 0 0 4px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  main > .section.ekko-models {
+    padding: 149px 20px 0;
+  }
+
+  .cards-product.ekko .cards-product-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  main .cards-product.ekko a.button:any-link {
+    width: auto;
+  }
+
+  .ekko-models > .default-content-wrapper:last-child p {
+    margin-top: 119px;
+  }
+}
