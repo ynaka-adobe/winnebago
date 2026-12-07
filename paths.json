@@ -1,6 +1,8 @@
 {
   "mappings": [
-    "/content/forms/af/:/forms/"
+    "/content/forms/af/:/forms/",
+    "/content/forms/af/factory-service-appointment-request:/forms/factory-service-appointment-request",
+    "/content/forms/af/dealer-quote---inventory-inquiry:/forms/dealer-quote-inventory-inquiry"
   ],
   "includes": [
     "/content/forms/af/"
