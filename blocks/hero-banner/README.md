@@ -114,8 +114,12 @@ first image cell, desktop first and mobile second. The colour block uses
 `heading`; each of its three rows needs a real colour view and swatch image.
 The gallery retains nine exterior and nine interior photos, plus its video.
 
-Use CSS spacing rather than empty authoring paragraphs. Preserve the fresh
-quote wiring, five feature slides, 19DC/19KC facts and links, and dealer model
+Use CSS spacing rather than empty authoring paragraphs. Keep the
+hero caption as paragraph text; EDS removes `<small>`, so caption typography
+is applied directly to its paragraph. Use original image files instead of
+dynamic image-handler URLs when EDS cannot ingest those renditions.
+
+Preserve the fresh quote wiring, five feature slides, 19DC/19KC facts and links, and dealer model
 filter `10H,70H`. Download Info Sheet hands off to the official page's
 request flow; it does not bypass that flow or implement a new local form.
 Reconcile fresh DA authoring before any approved publication; never upload
