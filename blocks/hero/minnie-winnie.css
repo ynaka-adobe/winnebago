@@ -1,0 +1,459 @@
+/* stylelint-disable no-descending-specificity -- Independent legacy product sections. */
+@font-face {
+  font-family: Minnie-Winnie-Nav-Bold;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../fonts/BertholdAkzidenzGrotesk-Bold.otf") format("opentype");
+}
+
+main > .section:is(.minnie-winnie-hero, .minnie-winnie-nav, .minnie-winnie-intro,
+.minnie-winnie-tools, .minnie-winnie-related, .minnie-winnie-life, .minnie-winnie-dealers) {
+  margin: 0;
+  letter-spacing: normal;
+}
+
+main > .section.minnie-winnie-hero {
+  padding-top: 20px;
+}
+
+.hero.minnie-winnie {
+  display: block;
+  height: 410px;
+}
+
+.hero.minnie-winnie > div > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero.minnie-winnie > div > div > p {
+  display: contents;
+}
+
+.hero.minnie-winnie picture {
+  flex: 0 0 auto;
+  height: 360px;
+}
+
+.hero.minnie-winnie h1 {
+  width: max-content;
+  max-width: calc(100vw + 0.33em);
+  margin: 0 -0.33em 20px 0;
+  padding: 0;
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 30px;
+  letter-spacing: 6px;
+  word-spacing: -8.6px;
+  transform: translateY(-0.33em);
+}
+
+main > .section.minnie-winnie-nav > .section-nav-wrapper {
+  max-width: none;
+  padding: 0 20px 20px;
+}
+
+.section-nav.minnie-winnie .section-nav-item {
+  padding: 0 15px;
+  font-size: 20px;
+  line-height: 42px;
+}
+
+.section-nav.minnie-winnie .section-nav-item:first-child {
+  padding-left: 0;
+}
+
+.section-nav.minnie-winnie a.section-nav-link:any-link {
+  display: block;
+}
+
+.section-nav.minnie-winnie .section-nav-item.active a {
+  font-family: Minnie-Winnie-Nav-Bold, arial, sans-serif;
+  font-weight: 400;
+}
+
+main > .section.minnie-winnie-intro {
+  padding: 50px 0 110px;
+}
+
+main > .section.minnie-winnie-intro > .default-content-wrapper {
+  box-sizing: border-box;
+  max-width: 700px;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.minnie-winnie-intro .default-content-wrapper p {
+  margin: 0 0 24px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.minnie-winnie-intro .default-content-wrapper p:nth-child(2) {
+  margin-bottom: 5px;
+}
+
+.minnie-winnie-intro .default-content-wrapper p:nth-child(3) {
+  margin: 0;
+  padding: 10px 0;
+}
+
+.minnie-winnie-intro .default-content-wrapper sup {
+  position: relative;
+  top: -7.35px;
+  font-size: 14.7px;
+  line-height: 14.7px;
+  vertical-align: baseline;
+}
+
+.minnie-winnie-intro .default-content-wrapper p:has(a) {
+  display: block;
+  margin: 16px 0 0;
+  line-height: 0;
+}
+
+main .minnie-winnie-intro .default-content-wrapper a.button:any-link {
+  box-sizing: border-box;
+  display: block;
+  width: calc(100% - 10px);
+  margin: 0;
+  border: 2px solid transparent;
+  border-radius: 48px;
+  padding: 12px 28px;
+  background: #2a2a2a;
+  color: white;
+  font-family: var(--display-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+main .minnie-winnie-intro .default-content-wrapper p:last-child a.button:any-link {
+  margin-left: 8px;
+  border-color: #2a2a2a;
+  background: transparent;
+  color: #2a2a2a;
+}
+
+main .minnie-winnie-intro .default-content-wrapper a.button:any-link:is(:hover, :focus) {
+  border-color: var(--brand-red);
+  background: var(--brand-red);
+  color: white;
+}
+
+.cards-callouts.minnie-winnie {
+  max-width: none;
+}
+
+.cards-callouts.minnie-winnie ul:has(> li > .cards-callouts-card-body) {
+  padding: 0;
+}
+
+.cards-callouts.minnie-winnie li:has(> .cards-callouts-card-body) {
+  padding-top: 39px;
+  padding-bottom: 43px;
+  border-bottom: 1px solid white;
+}
+
+main > .section.minnie-winnie-related {
+  padding: 160px 0 190px;
+}
+
+main > .section.minnie-winnie-related > .default-content-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.minnie-winnie-related .default-content-wrapper h2 {
+  margin: 0 0 20px;
+  color: var(--brand-red);
+  font-size: 34px;
+  font-weight: 300;
+  line-height: 34px;
+  letter-spacing: 15px;
+  text-align: center;
+}
+
+main > .section.minnie-winnie-related > .cards-product-wrapper {
+  max-width: none;
+  padding: 10px 10px 0;
+}
+
+.cards-product.minnie-winnie .cards-product-list {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.cards-product.minnie-winnie .cards-product-list > li {
+  border: 1px solid #eee;
+  border-bottom: 0;
+  background: #f1f2f2;
+}
+
+.cards-product.minnie-winnie .cards-product-card-image {
+  margin-top: 16px;
+  margin-bottom: 20px;
+  border-radius: 0;
+}
+
+.cards-product.minnie-winnie .cards-product-card-body {
+  flex: none;
+  padding: 0 5px;
+  text-align: center;
+}
+
+.cards-product.minnie-winnie .cards-product-card-body h3 {
+  height: 32px;
+  margin: 0 0 15px;
+  font-family: var(--display-font-family);
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 30px;
+  letter-spacing: 9px;
+  text-transform: uppercase;
+}
+
+.cards-product.minnie-winnie .cards-product-card-body h3 a:any-link {
+  color: var(--brand-red);
+  font-size: 24px;
+  font-weight: 300;
+}
+
+.cards-product.minnie-winnie .cards-product-card-body > p {
+  margin: 0 0 4.55px;
+  color: #333;
+  font-family: var(--heading-font-family);
+  font-size: 18.2px;
+  font-weight: 700;
+  line-height: 25.48px;
+}
+
+.cards-product.minnie-winnie .cards-product-card-actions {
+  box-sizing: border-box;
+  flex-flow: row nowrap;
+  align-items: start;
+  margin: 0 -6px;
+  gap: 0;
+  height: 100px;
+  border-top: 1px solid #eee;
+  padding: 0;
+}
+
+.cards-product.minnie-winnie .cards-product-card-actions p.button-container {
+  flex: 1 1 0;
+}
+
+main .cards-product.minnie-winnie .cards-product-card-actions a.button:any-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 0 0 20px;
+  border: 0;
+  border-radius: 0;
+  padding: 16px;
+  background: none;
+  color: var(--brand-navy);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 5px;
+  text-decoration: none;
+}
+
+main .cards-product.minnie-winnie .cards-product-card-actions .icon,
+main .cards-product.minnie-winnie .cards-product-card-actions .icon img {
+  display: block;
+  width: 30px;
+  height: 42px;
+  object-fit: contain;
+}
+
+main > .section.minnie-winnie-life > .cards-category-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.cards-category.minnie-winnie.mosaic .cards-category-feature {
+  min-height: 400px;
+}
+
+.cards-category.minnie-winnie.mosaic .cards-category-card-image p,
+.cards-category.minnie-winnie.mosaic .cards-category-card-image a {
+  display: block;
+  height: 100%;
+  margin: 0;
+}
+
+.cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body {
+  position: relative;
+  inset: auto;
+  left: 50%;
+  width: calc((100vw - 20px) * 0.65);
+  margin-top: 220px;
+  padding-bottom: 70px;
+  transform: translateX(-50%);
+}
+
+.cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body h2 {
+  width: 100%;
+  margin-bottom: 4.4px;
+  font-size: 22px;
+  line-height: 22px;
+}
+
+.cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .button-container {
+  align-self: stretch;
+  margin: 20px 0 0;
+  padding-top: 16px;
+  line-height: 0;
+}
+
+main .cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) a.button:any-link {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  border: 2px solid transparent;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+main > .section.minnie-winnie-dealers {
+  padding: 10px 10px 60px;
+}
+
+main > .section.minnie-winnie-dealers > .default-content-wrapper {
+  max-width: 1260px;
+  padding: 0;
+  text-align: center;
+}
+
+.minnie-winnie-dealers .default-content-wrapper h3 {
+  margin: 32px 0 0;
+  font-size: 32px;
+  line-height: 32px;
+}
+
+.minnie-winnie-dealers .default-content-wrapper p {
+  margin: 10px 0 20px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+@media (width >= 900px) {
+  main > .section.minnie-winnie-hero {
+    margin-top: -1px;
+    padding-top: 0;
+  }
+
+  .hero.minnie-winnie {
+    height: calc(37.5vw + 60px);
+  }
+
+  .hero.minnie-winnie picture {
+    height: 37.5vw;
+  }
+
+  .hero.minnie-winnie h1 {
+    font-size: 70px;
+    line-height: 52.5px;
+    letter-spacing: 21px;
+  }
+
+  main > .section.minnie-winnie-nav > .section-nav-wrapper {
+    box-sizing: border-box;
+    max-width: 1240px;
+    padding: 0 10px;
+  }
+
+  .section-nav.minnie-winnie .section-nav-item,
+  .section-nav.minnie-winnie .section-nav-item:first-child {
+    padding: 2px 0;
+    line-height: 30px;
+  }
+
+  .minnie-winnie-intro .default-content-wrapper p:has(a) {
+    display: inline-block;
+    margin-right: 8px;
+    transform: translateX(-5px);
+  }
+
+  main > .section.minnie-winnie-intro {
+    padding-bottom: 65px;
+  }
+
+  .minnie-winnie-intro .default-content-wrapper p:last-child {
+    margin-right: 0;
+    margin-left: 13.42px;
+  }
+
+  main .minnie-winnie-intro .default-content-wrapper a.button:any-link {
+    width: auto;
+    line-height: 20px;
+  }
+
+  main .minnie-winnie-intro .default-content-wrapper p:last-child a.button:any-link {
+    margin-left: 0;
+  }
+
+  .cards-callouts.minnie-winnie li:has(> .cards-callouts-card-body) {
+    flex: 0 0 calc(100% / 3);
+    box-sizing: border-box;
+    padding: 40px 0 57px;
+    border-bottom: 0;
+  }
+
+  main > .section.minnie-winnie-related {
+    padding-top: 140px;
+  }
+
+  .minnie-winnie-related .default-content-wrapper h2 {
+    font-size: 80px;
+    line-height: 80px;
+  }
+
+  .cards-product.minnie-winnie .cards-product-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cards-product.minnie-winnie .cards-product-card-actions {
+    height: 175px;
+    padding: 30px 0;
+  }
+
+  .cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body {
+    position: absolute;
+    inset: auto auto 0 0;
+    width: 468px;
+    margin-top: 0;
+    padding-bottom: 40px;
+    transform: none;
+  }
+
+  .cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .cards-category-card-body h2 {
+    margin-bottom: 6px;
+    font-size: 30px;
+    line-height: 30px;
+  }
+
+  .cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) .button-container {
+    align-self: flex-start;
+  }
+
+  main .cards-category.minnie-winnie.mosaic li.cards-category-feature:is(*, :hover, :focus-within) a.button:any-link {
+    width: auto;
+    line-height: 12px;
+  }
+
+  .minnie-winnie-dealers .default-content-wrapper h3 {
+    margin-top: 40px;
+    font-size: 40px;
+    line-height: 40px;
+  }
+}
