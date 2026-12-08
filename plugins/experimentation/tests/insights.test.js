@@ -203,8 +203,8 @@ async function holdLinks(page) {
     expect(first.journey).toHaveLength(1);
     await page.evaluate(() => {
       document.querySelector('main').style.minHeight = '3200px';
-      window.scrollTo(0, document.documentElement.scrollHeight);
     });
+    await page.keyboard.press('End');
     await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
     await page.locator('header a').first().evaluate((link) => { link.href = '/models?short=1'; });
     await page.locator('header a').first().press('Enter', { noWaitAfter: true });
@@ -217,8 +217,8 @@ async function holdLinks(page) {
     expect(next.journey[0]).toEqual(first.journey[0]);
     await page.evaluate(() => {
       document.querySelector('main').style.minHeight = '3200px';
-      window.scrollTo(0, document.documentElement.scrollHeight);
     });
+    await page.keyboard.press('End');
     await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
     await page.reload();
     await page.waitForFunction(() => window.ready);
@@ -253,6 +253,8 @@ test('cached page views reset only scroll, including pending samples; same-page 
   expect(restored.records.filter((record) => record.type === 'link'))
     .toEqual(before.records.filter((record) => record.type === 'link'));
   expect(restored.records.filter((record) => record.type === 'scroll')).toEqual([]);
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+  await page.keyboard.press('Shift');
   await page.evaluate(() => window.scrollTo(
     0,
     (document.documentElement.scrollHeight - window.innerHeight) / 2,
@@ -263,6 +265,55 @@ test('cached page views reset only scroll, including pending samples; same-page 
   expect((await snapshot(page)).maximum).toBe(50);
   expect((await snapshot(page)).journey).toEqual(before.journey);
   expect(await page.evaluate(() => window.dataLayer || [])).toEqual([]);
+});
+
+test('late browser restoration and layout sampling do not revive the previous view scroll', async ({ page }) => {
+  await open(page, '?insights=1', { functional: true, analytics: false });
+  await observing(page);
+  await page.getByRole('button', { name: 'Close Insights booklet' }).click();
+  await holdLinks(page);
+  await page.locator('main a').first().click();
+  await page.keyboard.press('End');
+  await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
+  const before = await snapshot(page);
+  await page.evaluate(() => {
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: false }));
+    window.scrollTo(0, 0);
+  });
+  await page.evaluate(() => new Promise((resolve) => {
+    requestAnimationFrame(() => requestAnimationFrame(resolve));
+  }));
+  await page.evaluate(() => {
+    window.scrollTo(0, document.documentElement.scrollHeight);
+    window.dispatchEvent(new Event('resize'));
+  });
+  await page.evaluate(() => new Promise((resolve) => {
+    requestAnimationFrame(() => requestAnimationFrame(resolve));
+  }));
+  const restored = await snapshot(page);
+  expect(restored.maximum).toBe(0);
+  expect(restored.journey).toEqual(before.journey);
+  expect(restored.links).toEqual(before.links);
+  await page.getByRole('button', { name: 'Open Insights booklet' }).click();
+  await page.keyboard.press('Shift');
+  await page.evaluate(() => window.dispatchEvent(new Event('resize')));
+  await page.evaluate(() => new Promise((resolve) => {
+    requestAnimationFrame(() => requestAnimationFrame(resolve));
+  }));
+  expect((await snapshot(page)).maximum).toBe(0);
+  await page.getByRole('button', { name: 'Close Insights booklet' }).click();
+  await page.keyboard.press('End');
+  await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
+  expect(await page.evaluate(() => window.dataLayer || [])).toEqual([]);
+});
+
+test('real wheel input enables new-view scroll tracking', async ({ page }) => {
+  await open(page, '?insights=1', { functional: true, analytics: false });
+  await observing(page);
+  await page.getByRole('button', { name: 'Close Insights booklet' }).click();
+  await page.mouse.move(20, 400);
+  await page.mouse.wheel(0, 10000);
+  await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
 });
 
 [1440, 390].forEach((width) => {

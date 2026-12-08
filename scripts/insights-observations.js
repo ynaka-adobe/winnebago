@@ -1,5 +1,6 @@
 const ROOTS = ['models', 'shopping-tools', 'inventory', 'owners', 'lifestyle', 'discover', 'news',
   'privacy-policy', 'sitemap', 'accessibility', 'contact-us', 'terms-of-use', 'signature-sales-event'];
+const SCROLL_INPUTS = ['pointerdown', 'keydown', 'wheel', 'touchmove'];
 
 export const JOURNEY_LABELS = ['Shop Local Inventory', 'View Details', 'Contact Dealer',
   'Request Dealer Quote', 'Learn More', 'Discover', 'Owners', 'Privacy Policy',
@@ -42,6 +43,7 @@ export default function createObservations(onChange, onLink) {
   let records = [];
   let clicks = 0;
   let maximum = 0;
+  let scrollEnabled = false;
   const visibilityAvailable = typeof IntersectionObserver === 'function';
   function record(type, detail) {
     if (!active) return;
@@ -51,7 +53,7 @@ export default function createObservations(onChange, onLink) {
   }
   function scroll() {
     frame = undefined;
-    if (!active) return;
+    if (!active || !scrollEnabled) return;
     const distance = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
     const value = distance
       ? Math.round(Math.min(1, Math.max(0, window.scrollY / distance)) * 100) : 0;
@@ -61,6 +63,18 @@ export default function createObservations(onChange, onLink) {
   }
   function scheduleScroll() {
     if (active && !frame) frame = requestAnimationFrame(scroll);
+  }
+  function enableScroll(event) {
+    if (!event.isTrusted) return;
+    const ui = event.target instanceof Element
+      ? event.target.closest('[data-insights-ui], .site-preferences, aem-sidekick') : null;
+    const scrollFromReopen = ui?.classList.contains('insights-reopen')
+      && (['wheel', 'touchmove'].includes(event.type)
+        || (event.type === 'keydown'
+          && ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)));
+    if (ui && !ui.hidden && ui.getClientRects().length && !scrollFromReopen) return;
+    scrollEnabled = true;
+    scheduleScroll();
   }
   function register(block) {
     if (!intersection || registered.has(block) || registered.size >= 200
@@ -138,6 +152,9 @@ export default function createObservations(onChange, onLink) {
       document.addEventListener('click', click, true);
       window.addEventListener('scroll', scheduleScroll, { passive: true });
       window.addEventListener('resize', scheduleScroll);
+      SCROLL_INPUTS.forEach((type) => window.addEventListener(type, enableScroll, {
+        capture: true, passive: true,
+      }));
       scheduleScroll();
       onChange();
     },
@@ -145,6 +162,7 @@ export default function createObservations(onChange, onLink) {
       if (frame) cancelAnimationFrame(frame);
       frame = undefined;
       maximum = 0;
+      scrollEnabled = false;
       records = records.filter((entry) => entry.type !== 'scroll');
       onChange();
     },
@@ -155,6 +173,7 @@ export default function createObservations(onChange, onLink) {
       document.removeEventListener('click', click, true);
       window.removeEventListener('scroll', scheduleScroll);
       window.removeEventListener('resize', scheduleScroll);
+      SCROLL_INPUTS.forEach((type) => window.removeEventListener(type, enableScroll, true));
       if (frame) cancelAnimationFrame(frame);
       frame = undefined;
       sequence = 0;
@@ -166,6 +185,7 @@ export default function createObservations(onChange, onLink) {
       records = [];
       clicks = 0;
       maximum = 0;
+      scrollEnabled = false;
       onChange();
     },
     snapshot() {

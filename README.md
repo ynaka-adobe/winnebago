@@ -103,7 +103,10 @@ to zero on every page view, including navigation, reload and cached-page restore
 A page that is not yet scrollable does not count as fully scrolled. Returning
 toward the top, changing a fragment or reopening the booklet on the same page
 does not lower its observed maximum. This reset leaves click history and the
-tab-session journey intact. **Session journey** retains up to
+tab-session journey intact. Automatic layout changes and browser-restored scroll
+positions do not count until a trusted page interaction (pointer, keyboard,
+wheel or touch); interacting only with Insights or Privacy Settings does not
+enable page-scroll sampling. **Session journey** retains up to
 40 trusted link activations in tab-session storage, only with Functional
 consent and Insights activation. It shows safe source/destination page categories,
 time, and approved public labels; other labels become **Site link**. Deep paths,
