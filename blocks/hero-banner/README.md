@@ -140,6 +140,33 @@ add model-detail pages, a gallery, a dealer block or a form.
 Reconcile real DA authoring before approved publication; local fixtures
 move authored metadata to the document head and are never DA uploads.
 
+## Access layout
+
+The existing `/models/access` page uses the `access` option with `hero-banner
+(series)`, `section-nav (model, series)`, `columns-intro`, `color-selector
+(heading)`, `media-tabs (series, modal)`, `carousel-feature (series)` and
+`cards-product`. Separate them with `access-hero`, `access-nav`, `access-intro`,
+`access-colors`, `access-gallery`, `access-features`, `access-floorplans` and
+`access-dealers` section styles. The `access.css` import is page-scoped and does
+not change other model layouts.
+
+Retain the Single Axle/Tandem Axle labels and corresponding exterior views,
+six photos in each gallery, six feature slides and all twelve floorplans in
+their authored order. Use the verified public source originals for unavailable
+private colour assets and unstable rendition URLs. Keep floorplan facts,
+stock artwork and local detail links intact; this variation does not migrate
+the linked detail pages.
+
+The tagline uses its original 24px inline text. Keep the price and 12px italic
+disclaimer in the same paragraph, separated by two line breaks. Feature
+descriptions containing a second disclaimer paragraph retain their unpadded
+first paragraph rather than applying the single-paragraph card spacing.
+
+Preserve the exact fresh quote/Forms markup, dealer filter `11B` and metadata.
+Inventory uses `/inventory?model=Access`; Download Brochure honestly hands off
+to the source request flow. Reconcile real DA authoring before approved
+publication and never upload the local transport fixture.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)

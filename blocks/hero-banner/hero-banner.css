@@ -6,6 +6,7 @@
 @import url("./revel-model.css");
 @import url("./elora-resa.css");
 @import url("./ekko.css");
+@import url("./access.css");
 
 .hero-banner-container .hero-banner-wrapper {
   max-width: unset;
