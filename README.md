@@ -98,7 +98,12 @@ not displayed or retained. Location is cleared when the booklet closes.
 
 Local buffers are in memory: at most 200 watched blocks, 60 component summaries,
 30 link summaries, 40 local activity entries, and 30 GA observations. Counters
-are per document, not aggregate GA metrics. **Session journey** retains up to
+are per document, not aggregate GA metrics. Scroll depth and its milestones reset
+to zero on every page view, including navigation, reload and cached-page restore.
+A page that is not yet scrollable does not count as fully scrolled. Returning
+toward the top, changing a fragment or reopening the booklet on the same page
+does not lower its observed maximum. This reset leaves click history and the
+tab-session journey intact. **Session journey** retains up to
 40 trusted link activations in tab-session storage, only with Functional
 consent and Insights activation. It shows safe source/destination page categories,
 time, and approved public labels; other labels become **Site link**. Deep paths,

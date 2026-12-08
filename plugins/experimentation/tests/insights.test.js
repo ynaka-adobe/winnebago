@@ -53,6 +53,7 @@ test.beforeEach(async ({ page }) => {
     || ['/owners-club', '/discoveries', '/models/owners', '/models', '/inventory'].includes(url.pathname),
     (route) => {
       bootstrap ||= new URL(route.request().url()).searchParams.has('bootstrap');
+      const height = new URL(route.request().url()).searchParams.has('short') ? 0 : 2400;
       return route.fulfill({
         contentType: 'text/html',
         status: route.request().url().includes('/missing') ? 404 : 200,
@@ -68,7 +69,7 @@ test.beforeEach(async ({ page }) => {
           </div>
         </div>
       </header>
-      <main class="${route.request().url().includes('/missing') ? 'error' : ''}" style="min-height:2400px">
+      <main class="${route.request().url().includes('/missing') ? 'error' : ''}" style="min-height:${height}px">
         <div class="block" data-block-name="hero-banner" data-block-status="loaded" style="height:300px">
           <h1>Test page</h1><a href="/inventory?phone=5555555555#secret">Private customer text</a>
           <a href="mailto:private@example.invalid">Private address</a>
@@ -184,6 +185,85 @@ async function holdLinks(page) {
     }, { capture: true });
   });
 }
+
+[1440, 390].forEach((width) => {
+  test(`scroll resets on short-page bootstrap, navigation and reload at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await open(page, '?insights=1&bootstrap=1&short=1', { functional: true, analytics: false });
+    await expect(page.locator('body')).toHaveClass(/appear/);
+    await page.evaluate(() => new Promise((resolve) => {
+      requestAnimationFrame(() => requestAnimationFrame(resolve));
+    }));
+    expect(await page.evaluate(() => document.documentElement.scrollHeight)).toBe(900);
+    expect((await snapshot(page)).maximum).toBe(0);
+    await page.getByRole('button', { name: 'Close Insights booklet' }).click();
+    await holdLinks(page);
+    await page.locator('main a').first().click();
+    const first = await snapshot(page);
+    expect(first.journey).toHaveLength(1);
+    await page.evaluate(() => {
+      document.querySelector('main').style.minHeight = '3200px';
+      window.scrollTo(0, document.documentElement.scrollHeight);
+    });
+    await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
+    await page.locator('header a').first().evaluate((link) => { link.href = '/models?short=1'; });
+    await page.locator('header a').first().press('Enter', { noWaitAfter: true });
+    await page.waitForURL('**/models?short=1');
+    await page.waitForFunction(() => window.ready);
+    const next = await snapshot(page);
+    expect(next.maximum).toBe(0);
+    expect(next.clicks).toBe(0);
+    expect(next.journey).toHaveLength(2);
+    expect(next.journey[0]).toEqual(first.journey[0]);
+    await page.evaluate(() => {
+      document.querySelector('main').style.minHeight = '3200px';
+      window.scrollTo(0, document.documentElement.scrollHeight);
+    });
+    await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
+    await page.reload();
+    await page.waitForFunction(() => window.ready);
+    const reloaded = await snapshot(page);
+    expect(reloaded.maximum).toBe(0);
+    expect(reloaded.journey).toEqual(next.journey);
+    expect(await page.evaluate(() => window.dataLayer || [])).toEqual([]);
+  });
+});
+
+test('cached page views reset only scroll, including pending samples; same-page maxima remain', async ({ page }) => {
+  await open(page, '?insights=1', { functional: true, analytics: false });
+  await observing(page);
+  await page.getByRole('button', { name: 'Close Insights booklet' }).click();
+  await holdLinks(page);
+  await page.locator('main a').first().click();
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await expect.poll(async () => (await snapshot(page)).maximum).toBe(100);
+  const before = await snapshot(page);
+  await page.evaluate(() => {
+    window.dispatchEvent(new Event('scroll'));
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+  });
+  await page.evaluate(() => new Promise((resolve) => {
+    requestAnimationFrame(() => requestAnimationFrame(resolve));
+  }));
+  const restored = await snapshot(page);
+  expect(restored.maximum).toBe(0);
+  expect(restored.clicks).toBe(before.clicks);
+  expect(restored.links).toEqual(before.links);
+  expect(restored.journey).toEqual(before.journey);
+  expect(restored.records.filter((record) => record.type === 'link'))
+    .toEqual(before.records.filter((record) => record.type === 'link'));
+  expect(restored.records.filter((record) => record.type === 'scroll')).toEqual([]);
+  await page.evaluate(() => window.scrollTo(
+    0,
+    (document.documentElement.scrollHeight - window.innerHeight) / 2,
+  ));
+  await expect.poll(async () => (await snapshot(page)).maximum).toBe(50);
+  await page.evaluate(() => { window.scrollTo(0, 0); window.location.hash = 'same-page'; });
+  await page.getByRole('button', { name: 'Open Insights booklet' }).click();
+  expect((await snapshot(page)).maximum).toBe(50);
+  expect((await snapshot(page)).journey).toEqual(before.journey);
+  expect(await page.evaluate(() => window.dataLayer || [])).toEqual([]);
+});
 
 [1440, 390].forEach((width) => {
   test(`production bootstrap captures immediate trusted navigation and reload at ${width}px`, async ({ page }) => {

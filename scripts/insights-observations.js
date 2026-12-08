@@ -54,7 +54,7 @@ export default function createObservations(onChange, onLink) {
     if (!active) return;
     const distance = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
     const value = distance
-      ? Math.round(Math.min(1, Math.max(0, window.scrollY / distance)) * 100) : 100;
+      ? Math.round(Math.min(1, Math.max(0, window.scrollY / distance)) * 100) : 0;
     if (Math.floor(value / 25) > Math.floor(maximum / 25)) record('scroll', { percent: Math.floor(value / 25) * 25 });
     maximum = Math.max(maximum, value);
     onChange();
@@ -139,6 +139,13 @@ export default function createObservations(onChange, onLink) {
       window.addEventListener('scroll', scheduleScroll, { passive: true });
       window.addEventListener('resize', scheduleScroll);
       scheduleScroll();
+      onChange();
+    },
+    resetScroll() {
+      if (frame) cancelAnimationFrame(frame);
+      frame = undefined;
+      maximum = 0;
+      records = records.filter((entry) => entry.type !== 'scroll');
       onChange();
     },
     stop() {

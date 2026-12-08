@@ -314,6 +314,7 @@ async function buildInsights(force) {
   });
   window.addEventListener('resize', scheduleRender);
   window.addEventListener('pageshow', (event) => {
+    observations.resetScroll();
     if (!event.persisted) return;
     clearProfile();
     if (session.refresh()) {
