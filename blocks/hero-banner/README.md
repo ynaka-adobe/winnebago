@@ -194,6 +194,29 @@ the official model request flow without inventing a form or PDF bypass.
 Reconcile real DA authoring before approved publication. Never upload the
 transport-derived local preview fixture.
 
+## Thrive layout
+
+The existing `/models/thrive` uses the `thrive` block option and matching
+`thrive-*` section styles for its hero, navigation, intro, colour band,
+gallery, floorplans and dealer section. Its page-local aliases load existing
+brand fonts independently of the global first-visit mobile font behavior.
+
+Keep the source campsite/awards artwork and hero caption `strong` wrapper.
+The hero Watch Video and introduction's documentary link use the real
+`M5807cBoj5o` video; the hero reuses the existing series video dialog.
+Preserve separate price and disclaimer paragraphs with the source's blank
+paragraph represented by price spacing. `color-selector (heading, show-single,
+thrive)` retains the actual White swatch and exterior cutout.
+
+Retain Exterior/Interior/Video gallery tabs, all nine floorplans in authored
+order, their facts, three New badges and local detail links. Thrive has no
+feature carousel. Preserve fresh quote/Forms markup, dealer filter `11U`,
+later sections and metadata. Inventory filters to Thrive; Download Brochure
+hands off to the official model request flow without inventing a form.
+
+Reconcile real DA authoring before approved publication. Never upload the
+transport-derived local preview fixture.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)

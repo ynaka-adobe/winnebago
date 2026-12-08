@@ -1,0 +1,428 @@
+/* stylelint-disable no-descending-specificity -- Independent Thrive model sections. */
+@font-face {
+  font-family: Thrive-Berthold;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../fonts/BertholdAkzidenzGrotesk-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: Thrive-Heavy;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../fonts/UnitedSansRgHv.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Thrive-Black;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../fonts/UnitedSansRgBk.woff2") format("woff2");
+}
+
+main > .section:is(.thrive-hero, .thrive-nav, .thrive-intro, .thrive-colors,
+.thrive-gallery, .thrive-floorplans, .thrive-dealers) {
+  --body-font-family: "Thrive-Berthold", arial, helvetica, sans-serif;
+  --heading-font-family: "Thrive-Heavy", arial, helvetica, sans-serif;
+  --display-font-family: "Thrive-Black", arial, helvetica, sans-serif;
+  --button-font-family: var(--display-font-family);
+
+  margin: 0;
+  font-family: var(--body-font-family);
+  letter-spacing: normal;
+}
+
+main > .section.series-hero.thrive-hero {
+  margin-top: calc(-1 * var(--header-height));
+}
+
+.hero-banner.hero-banner-photo.series.thrive {
+  height: 550px;
+  padding: 189px 20px 0;
+}
+
+.hero-banner.hero-banner-photo.series.thrive::after {
+  background: transparent;
+}
+
+.hero-banner.thrive > div:first-child {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero-banner.hero-banner-photo.series.thrive h1 {
+  box-sizing: border-box;
+  width: 262.5px;
+  margin: 0;
+  font-size: 48px;
+  line-height: 35px;
+  text-align: left;
+}
+
+.hero-banner.hero-banner-photo.series.thrive p {
+  box-sizing: border-box;
+  width: 262.5px;
+  margin: 0;
+  padding: 24px 0;
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: normal;
+  text-align: left;
+}
+
+.hero-banner.hero-banner-photo.series.thrive p strong {
+  display: inline;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 14.7px;
+  font-weight: 200;
+  line-height: 14.7px;
+}
+
+.hero-banner.hero-banner-photo.series.thrive p.button-container {
+  display: block;
+  margin-top: 20px;
+  padding: 0;
+}
+
+main .hero-banner.hero-banner-photo.series.thrive a.button:any-link {
+  width: 100%;
+  border-width: 3px;
+  padding: 14px 23.8px;
+  font-weight: 500;
+}
+
+main > .section.thrive-nav {
+  border-bottom: 1px solid #eee;
+}
+
+main > .section.thrive-intro > .columns-intro-wrapper {
+  max-width: none;
+  padding: 0 40px;
+}
+
+.columns-intro.thrive {
+  padding: 0 20px 30px;
+  scroll-margin-top: calc(var(--header-height) + 50px);
+}
+
+.columns-intro.thrive .columns-intro-row {
+  box-sizing: border-box;
+  max-width: 1120px;
+  margin: auto;
+  padding: 80px 20px 0;
+  text-align: left;
+}
+
+.columns-intro.thrive .columns-intro-tagline p {
+  margin-bottom: 5px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  text-align: center;
+}
+
+.columns-intro.thrive .columns-intro-tagline strong {
+  font-weight: 400;
+}
+
+.columns-intro.thrive .columns-intro-body p {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.columns-intro.thrive .columns-intro-body p.columns-intro-price {
+  margin-bottom: 78px;
+  text-align: center;
+}
+
+.columns-intro.thrive .columns-intro-body p.columns-intro-disclaimer {
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.columns-intro.thrive .columns-intro-body p em {
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.columns-intro.thrive .columns-intro-body a:not(.button) {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.columns-intro.thrive .columns-intro-actions {
+  padding-top: 20px;
+}
+
+.columns-intro.thrive .columns-intro-actions p {
+  padding: 12px 28px;
+  border-radius: 48px;
+  background-color: #000;
+}
+
+main .columns-intro.thrive .columns-intro-actions a.button:any-link {
+  display: block;
+  padding: 3px;
+  border-radius: 0;
+  background: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+main .columns-intro.thrive .columns-intro-actions a.button:any-link:is(:hover, :focus) {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.color-selector.thrive {
+  padding-top: 70px;
+  border-radius: 0;
+}
+
+.color-selector.thrive .color-selector-view img {
+  object-fit: contain;
+}
+
+main > .section.thrive-gallery {
+  padding-top: 80px;
+  padding-bottom: 20px;
+}
+
+.media-tabs.thrive .media-tabs-tab {
+  border: 0;
+}
+
+.thrive-gallery .photo-mosaic.gallery .photo-mosaic-item img {
+  height: auto;
+  aspect-ratio: auto;
+}
+
+main > .section.thrive-floorplans {
+  margin-bottom: 20px;
+  padding: 80px 0;
+  background-color: #f1f2f2;
+}
+
+main > .section.thrive-floorplans > .default-content-wrapper {
+  max-width: none;
+  padding: 0 80px;
+}
+
+.thrive-floorplans .default-content-wrapper h2 {
+  margin: 0;
+}
+
+main > .section.thrive-floorplans > .cards-product-wrapper {
+  max-width: none;
+  margin-top: 140px;
+  padding: 0;
+}
+
+.cards-product.thrive .cards-product-list {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 80px;
+}
+
+.cards-product.thrive .cards-product-list > li.cards-product-card-floorplan {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.cards-product.thrive .cards-product-card-header {
+  order: 1;
+  justify-content: start;
+  min-height: 0;
+  margin-bottom: 20px;
+}
+
+.cards-product.thrive .cards-product-card-header :is(h2, h3, h4) {
+  width: 100%;
+  font-size: 26px;
+  font-weight: 300;
+  line-height: 26px;
+}
+
+.cards-product.thrive .cards-product-card-header p.cards-product-badge {
+  top: -45px;
+  transform: none;
+  padding: 2px 10px;
+  border-radius: 5px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.cards-product.thrive .cards-product-card-body {
+  display: contents;
+  padding: 0;
+}
+
+.cards-product.thrive .cards-product-card-image {
+  order: 3;
+  min-height: 240px;
+  margin-bottom: 20px;
+  background: transparent;
+}
+
+.cards-product.thrive .cards-product-list > li.cards-product-card-floorplan .cards-product-card-image img {
+  width: 100%;
+  height: 240px;
+  max-height: none;
+  object-fit: contain;
+}
+
+.cards-product.thrive .cards-product-card-image a,
+.cards-product.thrive .cards-product-card-image p {
+  display: block;
+  margin: 0;
+  line-height: 0;
+}
+
+.cards-product.thrive .cards-product-specs.cards-product-stats {
+  order: 4;
+  justify-content: space-between;
+  gap: 0;
+  margin: 0;
+  padding: 20px;
+}
+
+.cards-product.thrive .cards-product-specs.cards-product-stats li {
+  flex: 0 0 auto;
+  min-width: 0;
+  min-height: 60px;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.cards-product.thrive .cards-product-specs.cards-product-stats :is(span, strong) {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.cards-product.thrive .cards-product-card-actions {
+  order: 6;
+  justify-content: center;
+  margin-top: 0;
+  padding: 20px 0 0;
+}
+
+.cards-product.thrive .cards-product-card-actions a:any-link {
+  width: 100%;
+  margin: 0;
+  line-height: 20px;
+}
+
+main > .section.thrive-dealers {
+  padding: 75px 35px 60px;
+}
+
+main > .section.thrive-dealers > .default-content-wrapper {
+  max-width: none;
+  padding: 0;
+  text-align: center;
+}
+
+.thrive-dealers .default-content-wrapper h3 {
+  margin: 32px 0 0;
+  font-size: 32px;
+  line-height: 32px;
+}
+
+.thrive-dealers .default-content-wrapper p {
+  margin: 10px 0 20px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.thrive-dealers .dealer-search-hint,
+.thrive-dealers .dealer-search label {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
+@media (width >= 900px) {
+  .hero-banner.hero-banner-photo.series.thrive {
+    padding: 189px 110px 0;
+  }
+
+  .hero-banner.hero-banner-photo.series.thrive h1 {
+    font-size: 56px;
+  }
+
+  .hero-banner.hero-banner-photo.series.thrive h1,
+  .hero-banner.hero-banner-photo.series.thrive p {
+    width: 472.5px;
+  }
+
+  main .hero-banner.hero-banner-photo.series.thrive a.button:any-link {
+    width: auto;
+  }
+
+  main .columns-intro.thrive .columns-intro-actions a.button:any-link {
+    line-height: 20px;
+  }
+
+  .columns-intro.thrive .columns-intro-tagline p,
+  .columns-intro.thrive .columns-intro-body p.columns-intro-price,
+  .columns-intro.thrive .columns-intro-body p.columns-intro-disclaimer {
+    text-align: left;
+  }
+
+  main > .section.thrive-gallery {
+    padding-top: 60px;
+    padding-bottom: 0;
+  }
+
+  .thrive-gallery .photo-mosaic.gallery .photo-mosaic-list {
+    grid-template-columns: repeat(3, 33vw);
+  }
+
+  main > .section.thrive-floorplans > .cards-product-wrapper {
+    box-sizing: border-box;
+    width: calc(100% - 160px);
+    max-width: 1280px;
+    margin-top: 120px;
+    padding: 0;
+  }
+
+  .cards-product.thrive .cards-product-list {
+    width: 100%;
+    margin-left: 15px;
+    grid-template-columns: repeat(3, minmax(0, 30%));
+    gap: 80px 30px;
+  }
+
+  .cards-product.thrive .cards-product-card-actions a:any-link {
+    width: auto;
+  }
+
+  .thrive-dealers .default-content-wrapper h3 {
+    margin-top: 40px;
+    font-size: 40px;
+    line-height: 40px;
+  }
+
+  main > .section.thrive-dealers {
+    padding-inline: max(35px, calc((100vw - 1210px) / 2));
+  }
+}
