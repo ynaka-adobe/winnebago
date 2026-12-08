@@ -15,6 +15,11 @@ source includes that heading in its document outline. Without the variation,
 the name remains a paragraph. Both retain the live announcement and swatch
 selection behavior.
 
+`show-single` retains the authored swatch button when there is exactly one
+colour, for source pages that expose that control. By default a single-colour
+block renders only the image and name. Multiple-colour blocks always retain
+their swatches; an empty block never gains a swatch group.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)

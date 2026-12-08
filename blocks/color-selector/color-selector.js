@@ -5,7 +5,7 @@ import { createOptimizedPicture } from '../../scripts/aem.js';
  * Authoring: one row per colour - [swatch image] [colour name] [model image in that colour].
  * With only one image in a row, that image is the model image and the swatch shows the name.
  * Swatches are a single-select button group; the selected colour's image and name are shown.
- * A block with a single colour renders the image and name without swatches.
+ * A single colour omits swatches unless the show-single option is authored.
  * @param {Element} block the block element
  */
 
@@ -75,7 +75,7 @@ export default function decorate(block) {
   });
 
   block.replaceChildren(stage, label);
-  if (colors.length > 1) block.append(swatches);
+  if (colors.length > 1 || (colors.length === 1 && block.classList.contains('show-single'))) block.append(swatches);
   else block.classList.add('color-selector-single');
   if (colors.length) select(0);
 }

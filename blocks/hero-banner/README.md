@@ -169,6 +169,31 @@ Inventory uses `/inventory?model=Access`; Download Brochure honestly hands off
 to the source request flow. Reconcile real DA authoring before approved
 publication and never upload the local transport fixture.
 
+## Micro Minnie layout
+
+The existing `/models/micro-minnie` uses `micro-minnie` block options and
+matching `micro-minnie-*` section styles for its hero, navigation, intro,
+colour band, gallery, features, floorplans and dealer section.
+The page-local font aliases use existing brand assets without relying on the
+global font stylesheet being loaded on a first mobile visit.
+
+Keep the hero's source artwork and caption `strong` wrapper, and the tagline
+in a paragraph. Preserve the separate price and disclaimer paragraphs; the
+price's bottom spacing represents the source's empty rich-text paragraph.
+Use `color-selector (heading, show-single, micro-minnie)` to retain the real
+White swatch, original exterior cutout and selected-colour heading.
+
+Retain six exterior and six interior photos, five feature slides and eleven
+floorplans in their authored order, including all facts, three New badges,
+dealer-stock artwork and original local detail links. Do not migrate linked
+floorplan pages as part of this layout variation.
+
+Preserve fresh quote/Forms markup, dealer filter `11M`, later sections and
+metadata. Inventory filters to Micro Minnie; Download Brochure hands off to
+the official model request flow without inventing a form or PDF bypass.
+Reconcile real DA authoring before approved publication. Never upload the
+transport-derived local preview fixture.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)
