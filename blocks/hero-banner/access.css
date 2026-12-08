@@ -1,7 +1,37 @@
 /* stylelint-disable no-descending-specificity -- Independent Access model sections. */
+@font-face {
+  font-family: Access-Berthold;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../fonts/BertholdAkzidenzGrotesk-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: Access-Heavy;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../fonts/UnitedSansRgHv.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Access-Black;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../fonts/UnitedSansRgBk.woff2") format("woff2");
+}
+
 main > .section:is(.access-hero, .access-nav, .access-intro, .access-colors,
 .access-gallery, .access-features, .access-floorplans, .access-dealers) {
+  --body-font-family: "Access-Berthold", arial, helvetica, sans-serif;
+  --heading-font-family: "Access-Heavy", arial, helvetica, sans-serif;
+  --display-font-family: "Access-Black", arial, helvetica, sans-serif;
+  --button-font-family: var(--display-font-family);
+
   margin: 0;
+  font-family: var(--body-font-family);
   letter-spacing: normal;
 }
 

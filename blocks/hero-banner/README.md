@@ -161,6 +161,8 @@ The tagline uses its original 24px inline text. Keep the price and 12px italic
 disclaimer in the same paragraph, separated by two line breaks. Feature
 descriptions containing a second disclaimer paragraph retain their unpadded
 first paragraph rather than applying the single-paragraph card spacing.
+Page-local font aliases load the existing brand faces even on a first mobile
+visit, where the global font stylesheet is not requested.
 
 Preserve the exact fresh quote/Forms markup, dealer filter `11B` and metadata.
 Inventory uses `/inventory?model=Access`; Download Brochure honestly hands off
